@@ -1,17 +1,17 @@
 [
   {
-    "bracket_name": "Houston",
-    "espn_id": "248",
-    "displayName": "Houston Cougars",
-    "location": "Houston",
-    "region": "East",
-    "seed": 1
-  },
-  {
     "bracket_name": "Illinois",
     "espn_id": "356",
     "displayName": "Illinois Fighting Illini",
     "location": "Illinois",
+    "region": "East",
+    "seed": 1
+  },
+  {
+    "bracket_name": "Houston",
+    "espn_id": "248",
+    "displayName": "Houston Cougars",
+    "location": "Houston",
     "region": "West",
     "seed": 1
   },
@@ -96,19 +96,11 @@
     "seed": 3
   },
   {
-    "bracket_name": "Alabama",
-    "espn_id": "333",
-    "displayName": "Alabama Crimson Tide",
-    "location": "Alabama",
-    "region": "Midwest",
-    "seed": 4
-  },
-  {
     "bracket_name": "Texas A&M",
     "espn_id": "245",
     "displayName": "Texas A&M Aggies",
     "location": "Texas A&M",
-    "region": "South",
+    "region": "Midwest",
     "seed": 4
   },
   {
@@ -116,7 +108,23 @@
     "espn_id": "2641",
     "displayName": "Texas Tech Red Raiders",
     "location": "Texas Tech",
+    "region": "South",
+    "seed": 4
+  },
+  {
+    "bracket_name": "Miami",
+    "espn_id": "2390",
+    "displayName": "Miami Hurricanes",
+    "location": "Miami",
     "region": "West",
+    "seed": 4
+  },
+  {
+    "bracket_name": "Alabama",
+    "espn_id": "333",
+    "displayName": "Alabama Crimson Tide",
+    "location": "Alabama",
+    "region": "East",
     "seed": 4
   },
   {
@@ -125,22 +133,22 @@
     "displayName": "Michigan State Spartans",
     "location": "Michigan State",
     "region": "East",
-    "seed": 4
+    "seed": 5
+  },
+  {
+    "bracket_name": "Louisville",
+    "espn_id": "97",
+    "displayName": "Louisville Cardinals",
+    "location": "Louisville",
+    "region": "West",
+    "seed": 5
   },
   {
     "bracket_name": "Gonzaga",
     "espn_id": "2250",
     "displayName": "Gonzaga Bulldogs",
     "location": "Gonzaga",
-    "region": "East",
-    "seed": 5
-  },
-  {
-    "bracket_name": "Miami",
-    "espn_id": "2390",
-    "displayName": "Miami Hurricanes",
-    "location": "Miami",
-    "region": "West",
+    "region": "South",
     "seed": 5
   },
   {
@@ -148,14 +156,6 @@
     "espn_id": "66",
     "displayName": "Iowa State Cyclones",
     "location": "Iowa State",
-    "region": "South",
-    "seed": 5
-  },
-  {
-    "bracket_name": "LSU",
-    "espn_id": "99",
-    "displayName": "LSU Tigers",
-    "location": "LSU",
     "region": "Midwest",
     "seed": 5
   },
@@ -176,11 +176,19 @@
     "seed": 6
   },
   {
+    "bracket_name": "LSU",
+    "espn_id": "99",
+    "displayName": "LSU Tigers",
+    "location": "LSU",
+    "region": "West",
+    "seed": 6
+  },
+  {
     "bracket_name": "Indiana",
     "espn_id": "84",
     "displayName": "Indiana Hoosiers",
     "location": "Indiana",
-    "region": "West",
+    "region": "East",
     "seed": 6
   },
   {
@@ -189,29 +197,21 @@
     "displayName": "Utah State Aggies",
     "location": "Utah State",
     "region": "East",
-    "seed": 6
+    "seed": 7
   },
   {
     "bracket_name": "Cincinnati",
     "espn_id": "2132",
     "displayName": "Cincinnati Bearcats",
     "location": "Cincinnati",
-    "region": "East",
-    "seed": 7
-  },
-  {
-    "bracket_name": "Louisville",
-    "espn_id": "97",
-    "displayName": "Louisville Cardinals",
-    "location": "Louisville",
     "region": "West",
     "seed": 7
   },
   {
-    "bracket_name": "Tennessee",
-    "espn_id": "2633",
-    "displayName": "Tennessee Volunteers",
-    "location": "Tennessee",
+    "bracket_name": "BYU",
+    "espn_id": "252",
+    "displayName": "BYU Cougars",
+    "location": "BYU",
     "region": "South",
     "seed": 7
   },
@@ -224,19 +224,11 @@
     "seed": 7
   },
   {
-    "bracket_name": "BYU",
-    "espn_id": "252",
-    "displayName": "BYU Cougars",
-    "location": "BYU",
-    "region": "Midwest",
-    "seed": 8
-  },
-  {
     "bracket_name": "Iowa",
     "espn_id": "2294",
     "displayName": "Iowa Hawkeyes",
     "location": "Iowa",
-    "region": "South",
+    "region": "Midwest",
     "seed": 8
   },
   {
@@ -244,7 +236,7 @@
     "espn_id": "197",
     "displayName": "Oklahoma State Cowboys",
     "location": "Oklahoma State",
-    "region": "West",
+    "region": "South",
     "seed": 8
   },
   {
@@ -252,7 +244,7 @@
     "espn_id": "142",
     "displayName": "Missouri Tigers",
     "location": "Missouri",
-    "region": "East",
+    "region": "West",
     "seed": 8
   },
   {
@@ -261,14 +253,14 @@
     "displayName": "Minnesota Golden Gophers",
     "location": "Minnesota",
     "region": "East",
-    "seed": 9
+    "seed": 8
   },
   {
     "bracket_name": "Marquette",
     "espn_id": "269",
     "displayName": "Marquette Golden Eagles",
     "location": "Marquette",
-    "region": "West",
+    "region": "East",
     "seed": 9
   },
   {
@@ -276,14 +268,22 @@
     "espn_id": "2",
     "displayName": "Auburn Tigers",
     "location": "Auburn",
+    "region": "West",
+    "seed": 9
+  },
+  {
+    "bracket_name": "Tennessee",
+    "espn_id": "2633",
+    "displayName": "Tennessee Volunteers",
+    "location": "Tennessee",
     "region": "South",
     "seed": 9
   },
   {
-    "bracket_name": "Baylor",
-    "espn_id": "239",
-    "displayName": "Baylor Bears",
-    "location": "Baylor",
+    "bracket_name": "Creighton",
+    "espn_id": "156",
+    "displayName": "Creighton Bluejays",
+    "location": "Creighton",
     "region": "Midwest",
     "seed": 9
   },
@@ -296,10 +296,10 @@
     "seed": 10
   },
   {
-    "bracket_name": "Creighton",
-    "espn_id": "156",
-    "displayName": "Creighton Bluejays",
-    "location": "Creighton",
+    "bracket_name": "West Virginia",
+    "espn_id": "277",
+    "displayName": "West Virginia Mountaineers",
+    "location": "West Virginia",
     "region": "South",
     "seed": 10
   },
@@ -328,10 +328,10 @@
     "seed": 11
   },
   {
-    "bracket_name": "Memphis",
-    "espn_id": "235",
-    "displayName": "Memphis Tigers",
-    "location": "Memphis",
+    "bracket_name": "Wichita St",
+    "espn_id": "2724",
+    "displayName": "Wichita State Shockers",
+    "location": "Wichita State",
     "region": "West",
     "seed": 11
   },
@@ -360,19 +360,11 @@
     "seed": 12
   },
   {
-    "bracket_name": "Western KY",
-    "espn_id": "98",
-    "displayName": "Western Kentucky Hilltoppers",
-    "location": "Western Kentucky",
-    "region": "South",
-    "seed": 12
-  },
-  {
     "bracket_name": "Miami OH",
     "espn_id": "193",
     "displayName": "Miami (OH) RedHawks",
     "location": "Miami (OH)",
-    "region": "West",
+    "region": "South",
     "seed": 12
   },
   {
@@ -380,6 +372,14 @@
     "espn_id": "2750",
     "displayName": "Wright State Raiders",
     "location": "Wright State",
+    "region": "West",
+    "seed": 12
+  },
+  {
+    "bracket_name": "Western KY",
+    "espn_id": "98",
+    "displayName": "Western Kentucky Hilltoppers",
+    "location": "Western Kentucky",
     "region": "East",
     "seed": 12
   },
@@ -400,34 +400,34 @@
     "seed": 13
   },
   {
-    "bracket_name": "Furman",
-    "espn_id": "231",
-    "displayName": "Furman Paladins",
-    "location": "Furman",
-    "region": "South",
-    "seed": 13
-  },
-  {
     "bracket_name": "James Madison",
     "espn_id": "256",
     "displayName": "James Madison Dukes",
     "location": "James Madison",
-    "region": "Midwest",
+    "region": "South",
     "seed": 13
   },
   {
-    "bracket_name": "Columbia",
-    "espn_id": "171",
-    "displayName": "Columbia Lions",
-    "location": "Columbia",
+    "bracket_name": "Furman",
+    "espn_id": "231",
+    "displayName": "Furman Paladins",
+    "location": "Furman",
     "region": "Midwest",
-    "seed": 14
+    "seed": 13
   },
   {
     "bracket_name": "C Arkansas",
     "espn_id": "2110",
     "displayName": "Central Arkansas Bears",
     "location": "Central Arkansas",
+    "region": "Midwest",
+    "seed": 14
+  },
+  {
+    "bracket_name": "Columbia",
+    "espn_id": "171",
+    "displayName": "Columbia Lions",
+    "location": "Columbia",
     "region": "South",
     "seed": 14
   },

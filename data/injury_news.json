@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-28T00:55:06.540000+00:00",
+  "generated_at": "2026-11-28T14:41:49.034166+00:00",
   "flagged_teams": 5,
   "teams": {
     "127": {
       "bracket_name": "Michigan St",
       "region": "East",
-      "seed": 4,
+      "seed": 5,
       "articles": [
         {
           "headline": "Michigan State's Jordan Scott injures right shoulder in win over Northern Iowa",
@@ -28,22 +28,22 @@
         }
       ]
     },
-    "248": {
-      "bracket_name": "Houston",
+    "41": {
+      "bracket_name": "UConn",
       "region": "East",
-      "seed": 1,
+      "seed": 3,
       "articles": [
         {
-          "headline": "Gators' Boogie Fland aggravates shoulder injury, status vs. Houston in question",
-          "description": "Boogie Fland left the Gators' 86-78 win over Notre Dame after aggravating a right shoulder injury, and his availability for the Houston game is uncertain.",
-          "published": "2026-11-18",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50515779/gators-boogie-fland-aggravates-shoulder-injury"
+          "headline": "Solo Ball is ahead of schedule just in time for UConn",
+          "description": "Solo Ball was thought to be out for the season, but his injury recovery has progressed faster than expected.",
+          "published": "2026-11-25",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50592508/uconn-solo-ball-injury-return"
         },
         {
-          "headline": "Gators' Boogie Fland aggravates shoulder injury, status vs. Houston in question",
-          "description": "Boogie Fland left the Gators' 86-78 win over Notre Dame after aggravating a right shoulder injury, and his availability for the Houston game is uncertain.",
-          "published": "2026-11-18",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50515779/gators-boogie-fland-aggravates-shoulder-injury"
+          "headline": "UConn's Solo Ball nearing surprise return amid rehab from wrist surgery",
+          "description": "UConn guard Solo Ball has been cleared for a return to full-contact practice after offseason wrist surgery, with the expectation that he'll return to game action this season.",
+          "published": "2026-11-16",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50503592/uconn-ball-cleared-full-contact-practice-ahead-return"
         }
       ]
     },
@@ -52,12 +52,6 @@
       "region": "South",
       "seed": 1,
       "articles": [
-        {
-          "headline": "Gators' Boogie Fland aggravates shoulder injury, status vs. Houston in question",
-          "description": "Boogie Fland left the Gators' 86-78 win over Notre Dame after aggravating a right shoulder injury, and his availability for the Houston game is uncertain.",
-          "published": "2026-11-18",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50515779/gators-boogie-fland-aggravates-shoulder-injury"
-        },
         {
           "headline": "Gators PG Boogie Fland starts vs. Houston despite injury",
           "description": "Florida guard Boogie Fland started against Houston on Wednesday despite being considered a game-time decision.",
@@ -78,22 +72,16 @@
         }
       ]
     },
-    "41": {
-      "bracket_name": "UConn",
-      "region": "East",
-      "seed": 3,
+    "248": {
+      "bracket_name": "Houston",
+      "region": "West",
+      "seed": 1,
       "articles": [
         {
-          "headline": "Solo Ball is ahead of schedule just in time for UConn",
-          "description": "Solo Ball was thought to be out for the season, but his injury recovery has progressed faster than expected.",
-          "published": "2026-11-25",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50592508/uconn-solo-ball-injury-return"
-        },
-        {
-          "headline": "UConn's Solo Ball nearing surprise return amid rehab from wrist surgery",
-          "description": "UConn guard Solo Ball has been cleared for a return to full-contact practice after offseason wrist surgery, with the expectation that he'll return to game action this season.",
-          "published": "2026-11-16",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50503592/uconn-ball-cleared-full-contact-practice-ahead-return"
+          "headline": "Gators' Boogie Fland aggravates shoulder injury, status vs. Houston in question",
+          "description": "Boogie Fland left the Gators' 86-78 win over Notre Dame after aggravating a right shoulder injury, and his availability for the Houston game is uncertain.",
+          "published": "2026-11-18",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50515779/gators-boogie-fland-aggravates-shoulder-injury"
         }
       ]
     }
