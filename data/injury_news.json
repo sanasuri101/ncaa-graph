@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T14:41:49.034166+00:00",
-  "flagged_teams": 5,
+  "generated_at": "2026-11-28T23:11:10.332586+00:00",
+  "flagged_teams": 6,
   "teams": {
     "127": {
       "bracket_name": "Michigan St",
@@ -12,6 +12,19 @@
           "description": "Jordan Scott injured his right shoulder as No. 5 Michigan State beat Northern Iowa 106-72 on Friday night.",
           "published": "2026-11-14",
           "url": "https://www.espn.com/mens-college-basketball/story/_/id/50476961/michigan-state-forward-jordan-scott-injures-right-shoulder-win-vs-northern-iowa"
+        }
+      ]
+    },
+    "158": {
+      "bracket_name": "Nebraska",
+      "region": "Midwest",
+      "seed": 3,
+      "articles": [
+        {
+          "headline": "No. 21 Nebraska loses freshman Jacob Lanier to MCL sprain",
+          "description": "Promising freshman Jacob Lanier of No. 21 Nebraska will miss extended time with a sprained MCL in his right knee.",
+          "published": "2026-11-28",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50624161/no-21-nebraska-loses-freshman-jacob-lanier-mcl-sprain"
         }
       ]
     },
@@ -74,7 +87,7 @@
     },
     "248": {
       "bracket_name": "Houston",
-      "region": "West",
+      "region": "East",
       "seed": 1,
       "articles": [
         {

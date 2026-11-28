@@ -1,5 +1,35 @@
 [
   {
+    "id": "401920514",
+    "date": "2026-11-18",
+    "name": "Houston Cougars at Florida Gators",
+    "team1_id": "57",
+    "team1_name": "Florida Gators",
+    "team1_score": "76",
+    "team1_winner": false,
+    "team2_id": "248",
+    "team2_name": "Houston Cougars",
+    "team2_score": "86",
+    "team2_winner": true,
+    "neutral": true,
+    "venue": "Michelob ULTRA Arena"
+  },
+  {
+    "id": "401920518",
+    "date": "2026-11-20",
+    "name": "Houston Cougars at Kansas Jayhawks",
+    "team1_id": "2305",
+    "team1_name": "Kansas Jayhawks",
+    "team1_score": "83",
+    "team1_winner": false,
+    "team2_id": "248",
+    "team2_name": "Houston Cougars",
+    "team2_score": "92",
+    "team2_winner": true,
+    "neutral": true,
+    "venue": "Michelob ULTRA Arena"
+  },
+  {
     "id": "401913527",
     "date": "2026-11-11",
     "name": "Illinois Fighting Illini at Texas Tech Red Raiders",
@@ -43,36 +73,6 @@
     "team2_winner": false,
     "neutral": false,
     "venue": "State Farm Center"
-  },
-  {
-    "id": "401920514",
-    "date": "2026-11-18",
-    "name": "Houston Cougars at Florida Gators",
-    "team1_id": "57",
-    "team1_name": "Florida Gators",
-    "team1_score": "76",
-    "team1_winner": false,
-    "team2_id": "248",
-    "team2_name": "Houston Cougars",
-    "team2_score": "86",
-    "team2_winner": true,
-    "neutral": true,
-    "venue": "Michelob ULTRA Arena"
-  },
-  {
-    "id": "401920518",
-    "date": "2026-11-20",
-    "name": "Houston Cougars at Kansas Jayhawks",
-    "team1_id": "2305",
-    "team1_name": "Kansas Jayhawks",
-    "team1_score": "83",
-    "team1_winner": false,
-    "team2_id": "248",
-    "team2_name": "Houston Cougars",
-    "team2_score": "92",
-    "team2_winner": true,
-    "neutral": true,
-    "venue": "Michelob ULTRA Arena"
   },
   {
     "id": "401906769",
@@ -495,36 +495,6 @@
     "venue": "Imperial Arena"
   },
   {
-    "id": "401921133",
-    "date": "2026-11-06",
-    "name": "Bethune-Cookman Wildcats at Texas Tech Red Raiders",
-    "team1_id": "2641",
-    "team1_name": "Texas Tech Red Raiders",
-    "team1_score": "76",
-    "team1_winner": true,
-    "team2_id": "2065",
-    "team2_name": "Bethune-Cookman Wildcats",
-    "team2_score": "58",
-    "team2_winner": false,
-    "neutral": false,
-    "venue": "United Supermarkets Arena"
-  },
-  {
-    "id": "401915942",
-    "date": "2026-11-25",
-    "name": "Texas Tech Red Raiders at Louisville Cardinals",
-    "team1_id": "97",
-    "team1_name": "Louisville Cardinals",
-    "team1_score": "72",
-    "team1_winner": true,
-    "team2_id": "2641",
-    "team2_name": "Texas Tech Red Raiders",
-    "team2_score": "64",
-    "team2_winner": false,
-    "neutral": true,
-    "venue": "Michelob ULTRA Arena"
-  },
-  {
     "id": "401915941",
     "date": "2026-11-24",
     "name": "Miami Hurricanes at TCU Horned Frogs",
@@ -568,6 +538,36 @@
     "team2_winner": true,
     "neutral": true,
     "venue": "T-Mobile Arena"
+  },
+  {
+    "id": "401921133",
+    "date": "2026-11-06",
+    "name": "Bethune-Cookman Wildcats at Texas Tech Red Raiders",
+    "team1_id": "2641",
+    "team1_name": "Texas Tech Red Raiders",
+    "team1_score": "76",
+    "team1_winner": true,
+    "team2_id": "2065",
+    "team2_name": "Bethune-Cookman Wildcats",
+    "team2_score": "58",
+    "team2_winner": false,
+    "neutral": false,
+    "venue": "United Supermarkets Arena"
+  },
+  {
+    "id": "401915942",
+    "date": "2026-11-25",
+    "name": "Texas Tech Red Raiders at Louisville Cardinals",
+    "team1_id": "97",
+    "team1_name": "Louisville Cardinals",
+    "team1_score": "72",
+    "team1_winner": true,
+    "team2_id": "2641",
+    "team2_name": "Texas Tech Red Raiders",
+    "team2_score": "64",
+    "team2_winner": false,
+    "neutral": true,
+    "venue": "Michelob ULTRA Arena"
   },
   {
     "id": "401906762",
@@ -705,6 +705,21 @@
     "venue": "Michelob ULTRA Arena"
   },
   {
+    "id": "401917547",
+    "date": "2026-11-26",
+    "name": "UCLA Bruins at Saint Mary's Gaels",
+    "team1_id": "2608",
+    "team1_name": "Saint Mary's Gaels",
+    "team1_score": "85",
+    "team1_winner": true,
+    "team2_id": "26",
+    "team2_name": "UCLA Bruins",
+    "team2_score": "70",
+    "team2_winner": false,
+    "neutral": true,
+    "venue": "Jenny Craig Pavilion"
+  },
+  {
     "id": "401919029",
     "date": "2026-11-09",
     "name": "Wichita State Shockers at USC Trojans",
@@ -735,21 +750,6 @@
     "venue": "Acrisure Arena"
   },
   {
-    "id": "401917547",
-    "date": "2026-11-26",
-    "name": "UCLA Bruins at Saint Mary's Gaels",
-    "team1_id": "2608",
-    "team1_name": "Saint Mary's Gaels",
-    "team1_score": "85",
-    "team1_winner": true,
-    "team2_id": "26",
-    "team2_name": "UCLA Bruins",
-    "team2_score": "70",
-    "team2_winner": false,
-    "neutral": true,
-    "venue": "Jenny Craig Pavilion"
-  },
-  {
     "id": "401916289",
     "date": "2026-11-18",
     "name": "Arkansas Razorbacks at Indiana Hoosiers",
@@ -763,36 +763,6 @@
     "team2_winner": false,
     "neutral": true,
     "venue": "Madison Square Garden"
-  },
-  {
-    "id": "401916305",
-    "date": "2026-11-10",
-    "name": "Minnesota Golden Gophers at Cincinnati Bearcats",
-    "team1_id": "2132",
-    "team1_name": "Cincinnati Bearcats",
-    "team1_score": "61",
-    "team1_winner": false,
-    "team2_id": "135",
-    "team2_name": "Minnesota Golden Gophers",
-    "team2_score": "63",
-    "team2_winner": true,
-    "neutral": false,
-    "venue": "Fifth Third Arena (OH)"
-  },
-  {
-    "id": "401921748",
-    "date": "2026-11-22",
-    "name": "UMass Lowell River Hawks at Cincinnati Bearcats",
-    "team1_id": "2132",
-    "team1_name": "Cincinnati Bearcats",
-    "team1_score": "78",
-    "team1_winner": true,
-    "team2_id": "2349",
-    "team2_name": "UMass Lowell River Hawks",
-    "team2_score": "68",
-    "team2_winner": false,
-    "neutral": false,
-    "venue": "Fifth Third Arena (OH)"
   },
   {
     "id": "401916313",
@@ -853,6 +823,21 @@
     "team2_winner": true,
     "neutral": true,
     "venue": "Lahaina Civic Center"
+  },
+  {
+    "id": "401916305",
+    "date": "2026-11-10",
+    "name": "Minnesota Golden Gophers at Cincinnati Bearcats",
+    "team1_id": "2132",
+    "team1_name": "Cincinnati Bearcats",
+    "team1_score": "61",
+    "team1_winner": false,
+    "team2_id": "135",
+    "team2_name": "Minnesota Golden Gophers",
+    "team2_score": "63",
+    "team2_winner": true,
+    "neutral": false,
+    "venue": "Fifth Third Arena (OH)"
   },
   {
     "id": "401917914",
@@ -930,19 +915,19 @@
     "venue": "TD Arena"
   },
   {
-    "id": "401911249",
-    "date": "2026-11-07",
-    "name": "Saint Louis Billikens at Missouri Tigers",
-    "team1_id": "142",
-    "team1_name": "Missouri Tigers",
+    "id": "401909524",
+    "date": "2026-11-12",
+    "name": "Marquette Golden Eagles at Michigan Wolverines",
+    "team1_id": "130",
+    "team1_name": "Michigan Wolverines",
     "team1_score": "84",
-    "team1_winner": false,
-    "team2_id": "139",
-    "team2_name": "Saint Louis Billikens",
-    "team2_score": "90",
-    "team2_winner": true,
-    "neutral": true,
-    "venue": "Enterprise Center"
+    "team1_winner": true,
+    "team2_id": "269",
+    "team2_name": "Marquette Golden Eagles",
+    "team2_score": "70",
+    "team2_winner": false,
+    "neutral": false,
+    "venue": "Crisler Center"
   },
   {
     "id": "401909525",
@@ -960,6 +945,21 @@
     "venue": "United Center"
   },
   {
+    "id": "401911249",
+    "date": "2026-11-07",
+    "name": "Saint Louis Billikens at Missouri Tigers",
+    "team1_id": "142",
+    "team1_name": "Missouri Tigers",
+    "team1_score": "84",
+    "team1_winner": false,
+    "team2_id": "139",
+    "team2_name": "Saint Louis Billikens",
+    "team2_score": "90",
+    "team2_winner": true,
+    "neutral": true,
+    "venue": "Enterprise Center"
+  },
+  {
     "id": "401916304",
     "date": "2026-11-07",
     "name": "St. Thomas Tommies at Minnesota Golden Gophers",
@@ -973,21 +973,6 @@
     "team2_winner": false,
     "neutral": false,
     "venue": "The Barn by Blue Cross and Blue Shield of Minnesota"
-  },
-  {
-    "id": "401909524",
-    "date": "2026-11-12",
-    "name": "Marquette Golden Eagles at Michigan Wolverines",
-    "team1_id": "130",
-    "team1_name": "Michigan Wolverines",
-    "team1_score": "84",
-    "team1_winner": true,
-    "team2_id": "269",
-    "team2_name": "Marquette Golden Eagles",
-    "team2_score": "70",
-    "team2_winner": false,
-    "neutral": false,
-    "venue": "Crisler Center"
   },
   {
     "id": "401920512",
@@ -1046,6 +1031,21 @@
     "team2_name": "TCU Horned Frogs",
     "team2_score": "87",
     "team2_winner": false,
+    "neutral": true,
+    "venue": "T-Mobile Arena"
+  },
+  {
+    "id": "401920542",
+    "date": "2026-11-27",
+    "name": "TCU Horned Frogs at Baylor Bears",
+    "team1_id": "239",
+    "team1_name": "Baylor Bears",
+    "team1_score": "69",
+    "team1_winner": false,
+    "team2_id": "2628",
+    "team2_name": "TCU Horned Frogs",
+    "team2_score": "88",
+    "team2_winner": true,
     "neutral": true,
     "venue": "T-Mobile Arena"
   },
@@ -1140,36 +1140,6 @@
     "venue": "Atlantic Union Bank Center"
   },
   {
-    "id": "401919808",
-    "date": "2026-11-19",
-    "name": "UNC Wilmington Seahawks at Long Island University Sharks",
-    "team1_id": "112358",
-    "team1_name": "Long Island University Sharks",
-    "team1_score": "115",
-    "team1_winner": true,
-    "team2_id": "350",
-    "team2_name": "UNC Wilmington Seahawks",
-    "team2_score": "114",
-    "team2_winner": false,
-    "neutral": false,
-    "venue": "Brooklyn Athletic Center"
-  },
-  {
-    "id": "401920847",
-    "date": "2026-11-26",
-    "name": "St. Thomas Tommies at UNC Wilmington Seahawks",
-    "team1_id": "350",
-    "team1_name": "UNC Wilmington Seahawks",
-    "team1_score": "86",
-    "team1_winner": true,
-    "team2_id": "2900",
-    "team2_name": "St. Thomas Tommies",
-    "team2_score": "77",
-    "team2_winner": false,
-    "neutral": false,
-    "venue": "Trask Coliseum"
-  },
-  {
     "id": "401921424",
     "date": "2026-11-03",
     "name": "Furman Paladins at Bethune-Cookman Wildcats",
@@ -1215,18 +1185,33 @@
     "venue": "Brooklyn Athletic Center"
   },
   {
-    "id": "401920542",
-    "date": "2026-11-27",
-    "name": "TCU Horned Frogs at Baylor Bears",
-    "team1_id": "239",
-    "team1_name": "Baylor Bears",
-    "team1_score": "69",
-    "team1_winner": false,
-    "team2_id": "2628",
-    "team2_name": "TCU Horned Frogs",
-    "team2_score": "88",
-    "team2_winner": true,
+    "id": "401920775",
+    "date": "2026-11-28",
+    "name": "Vermont Catamounts at Colgate Raiders",
+    "team1_id": "2142",
+    "team1_name": "Colgate Raiders",
+    "team1_score": "63",
+    "team1_winner": true,
+    "team2_id": "261",
+    "team2_name": "Vermont Catamounts",
+    "team2_score": "58",
+    "team2_winner": false,
     "neutral": true,
-    "venue": "T-Mobile Arena"
+    "venue": "David S. Mack Sports and Exhibition Complex"
+  },
+  {
+    "id": "401920695",
+    "date": "2026-11-25",
+    "name": "Vermont Catamounts at Siena Saints",
+    "team1_id": "2561",
+    "team1_name": "Siena Saints",
+    "team1_score": "98",
+    "team1_winner": true,
+    "team2_id": "261",
+    "team2_name": "Vermont Catamounts",
+    "team2_score": "88",
+    "team2_winner": false,
+    "neutral": false,
+    "venue": "MVP Arena"
   }
 ]
