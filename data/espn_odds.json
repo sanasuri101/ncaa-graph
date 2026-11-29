@@ -1,7 +1,24 @@
 {
-  "generated_at": "2026-11-28T23:10:43.325088+00:00",
+  "generated_at": "2026-11-29T14:41:06.859572+00:00",
   "games": {},
   "futures": {
+    "grand canyon": {
+      "espn_id": "2253",
+      "markets": {
+        "mountain_west_conference_winner": {
+          "moneyline": "-124",
+          "implied_pct": 55.4
+        },
+        "ncaa(b)_-_to_make_the_final_4": {
+          "moneyline": "+9000",
+          "implied_pct": 1.1
+        },
+        "championship": {
+          "moneyline": "+30000",
+          "implied_pct": 0.3
+        }
+      }
+    },
     "western ky": {
       "espn_id": "98",
       "markets": {
@@ -66,8 +83,8 @@
           "implied_pct": 28.6
         },
         "atlantic_coast_conference_winner": {
-          "moneyline": "+134",
-          "implied_pct": 42.7
+          "moneyline": "+144",
+          "implied_pct": 41.0
         },
         "championship": {
           "moneyline": "+1100",
@@ -100,8 +117,8 @@
           "implied_pct": 22.7
         },
         "championship": {
-          "moneyline": "+1500",
-          "implied_pct": 6.2
+          "moneyline": "+1700",
+          "implied_pct": 5.6
         }
       }
     },
@@ -117,8 +134,25 @@
           "implied_pct": 27.0
         },
         "championship": {
-          "moneyline": "+1400",
-          "implied_pct": 6.7
+          "moneyline": "+1550",
+          "implied_pct": 6.1
+        }
+      }
+    },
+    "louisville": {
+      "espn_id": "97",
+      "markets": {
+        "ncaa(b)_-_to_make_the_final_4": {
+          "moneyline": "+400",
+          "implied_pct": 20.0
+        },
+        "atlantic_coast_conference_winner": {
+          "moneyline": "+475",
+          "implied_pct": 17.4
+        },
+        "championship": {
+          "moneyline": "+2000",
+          "implied_pct": 4.8
         }
       }
     },
@@ -173,23 +207,6 @@
         }
       }
     },
-    "louisville": {
-      "espn_id": "97",
-      "markets": {
-        "ncaa(b)_-_to_make_the_final_4": {
-          "moneyline": "+550",
-          "implied_pct": 15.4
-        },
-        "atlantic_coast_conference_winner": {
-          "moneyline": "+700",
-          "implied_pct": 12.5
-        },
-        "championship": {
-          "moneyline": "+2800",
-          "implied_pct": 3.4
-        }
-      }
-    },
     "vanderbilt": {
       "espn_id": "238",
       "markets": {
@@ -232,8 +249,8 @@
           "implied_pct": 12.5
         },
         "atlantic_coast_conference_winner": {
-          "moneyline": "+345",
-          "implied_pct": 22.5
+          "moneyline": "+370",
+          "implied_pct": 21.3
         },
         "championship": {
           "moneyline": "+2800",
@@ -279,8 +296,8 @@
           "implied_pct": 10.0
         },
         "atlantic_coast_conference_winner": {
-          "moneyline": "+435",
-          "implied_pct": 18.7
+          "moneyline": "+500",
+          "implied_pct": 16.7
         },
         "championship": {
           "moneyline": "+4200",
@@ -502,20 +519,20 @@
         }
       }
     },
-    "creighton": {
-      "espn_id": "156",
+    "west virginia": {
+      "espn_id": "277",
       "markets": {
         "ncaa(b)_-_to_make_the_final_4": {
-          "moneyline": "+3400",
-          "implied_pct": 2.9
+          "moneyline": "+3200",
+          "implied_pct": 3.0
         },
-        "big_east_conference_winner": {
-          "moneyline": "+1200",
-          "implied_pct": 7.7
+        "big_12_conference_winner": {
+          "moneyline": "+4200",
+          "implied_pct": 2.3
         },
         "championship": {
-          "moneyline": "+18000",
-          "implied_pct": 0.6
+          "moneyline": "+12000",
+          "implied_pct": 0.8
         }
       }
     },
@@ -640,19 +657,6 @@
         "championship": {
           "moneyline": "+25000",
           "implied_pct": 0.4
-        }
-      }
-    },
-    "grand canyon": {
-      "espn_id": "2253",
-      "markets": {
-        "ncaa(b)_-_to_make_the_final_4": {
-          "moneyline": "+9000",
-          "implied_pct": 1.1
-        },
-        "championship": {
-          "moneyline": "+30000",
-          "implied_pct": 0.3
         }
       }
     },
