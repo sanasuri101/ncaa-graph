@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T23:33:55.973092+00:00",
+  "generated_at": "2026-11-30T17:38:57.392790+00:00",
   "games": {},
   "futures": {
     "grand canyon": {
@@ -300,19 +300,6 @@
         }
       }
     },
-    "gonzaga": {
-      "espn_id": "2250",
-      "markets": {
-        "ncaa(b)_-_to_make_the_final_4": {
-          "moneyline": "+1100",
-          "implied_pct": 8.3
-        },
-        "championship": {
-          "moneyline": "+4200",
-          "implied_pct": 2.3
-        }
-      }
-    },
     "tennessee": {
       "espn_id": "2633",
       "markets": {
@@ -330,20 +317,16 @@
         }
       }
     },
-    "usc": {
-      "espn_id": "30",
+    "gonzaga": {
+      "espn_id": "2250",
       "markets": {
         "ncaa(b)_-_to_make_the_final_4": {
           "moneyline": "+1100",
           "implied_pct": 8.3
         },
-        "big_ten_conference_winner": {
-          "moneyline": "+1475",
-          "implied_pct": 6.3
-        },
         "championship": {
-          "moneyline": "+4400",
-          "implied_pct": 2.2
+          "moneyline": "+4200",
+          "implied_pct": 2.3
         }
       }
     },
@@ -361,6 +344,23 @@
         "championship": {
           "moneyline": "+5500",
           "implied_pct": 1.8
+        }
+      }
+    },
+    "usc": {
+      "espn_id": "30",
+      "markets": {
+        "ncaa(b)_-_to_make_the_final_4": {
+          "moneyline": "+1100",
+          "implied_pct": 8.3
+        },
+        "big_ten_conference_winner": {
+          "moneyline": "+1475",
+          "implied_pct": 6.3
+        },
+        "championship": {
+          "moneyline": "+4400",
+          "implied_pct": 2.2
         }
       }
     },

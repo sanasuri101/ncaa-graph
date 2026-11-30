@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T23:34:31.227728+00:00",
+  "generated_at": "2026-11-30T17:39:31.752838+00:00",
   "teams": {
     "57": {
       "bracket_name": "Florida",
@@ -21,88 +21,6 @@
           "description": "\u2014 Urban Klavzar scored 24 points off the bench and No. 1 Florida beat Notre Dame 86-78 on Tuesday in the opening round of the Players Era 8 tournament despite losing Boogie Fland to an injury in the f",
           "published": "2026-11-18",
           "url": "http://www.espn.com/ncb/recap?gameId=401906773"
-        },
-        {
-          "headline": "Gators' Boogie Fland aggravates shoulder injury, status vs. Houston in question",
-          "description": "Boogie Fland left the Gators' 86-78 win over Notre Dame after aggravating a right shoulder injury, and his availability for the Houston game is uncertain.",
-          "published": "2026-11-18",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50515779/gators-boogie-fland-aggravates-shoulder-injury"
-        }
-      ],
-      "has_override": false,
-      "has_news_flag": true
-    },
-    "2305": {
-      "bracket_name": "Kansas",
-      "region": "West",
-      "seed": 2,
-      "adj_em_penalty": 0,
-      "players": [],
-      "notes": "",
-      "override_date": "",
-      "news_flags": [
-        {
-          "headline": "Jayhawks' Tyran Stokes sits due to bone bruise; status vs. Houston up in air",
-          "description": "Kansas freshman Tyran Stokes suffered a bone bruise in his knee during the Jayhawks' game a night earlier and is day-to-day.",
-          "published": "2026-11-19",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50524441/kansas-says-tyran-stokes-game-call-vs-west-virginia"
-        }
-      ],
-      "has_override": false,
-      "has_news_flag": true
-    },
-    "127": {
-      "bracket_name": "Michigan St",
-      "region": "East",
-      "seed": 5,
-      "adj_em_penalty": 0,
-      "players": [],
-      "notes": "",
-      "override_date": "",
-      "news_flags": [
-        {
-          "headline": "Michigan State's Jordan Scott injures right shoulder in win over Northern Iowa",
-          "description": "Jordan Scott injured his right shoulder as No. 5 Michigan State beat Northern Iowa 106-72 on Friday night.",
-          "published": "2026-11-14",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50476961/michigan-state-forward-jordan-scott-injures-right-shoulder-win-vs-northern-iowa"
-        }
-      ],
-      "has_override": false,
-      "has_news_flag": true
-    },
-    "248": {
-      "bracket_name": "Houston",
-      "region": "East",
-      "seed": 1,
-      "adj_em_penalty": 0,
-      "players": [],
-      "notes": "",
-      "override_date": "",
-      "news_flags": [
-        {
-          "headline": "Gators' Boogie Fland aggravates shoulder injury, status vs. Houston in question",
-          "description": "Boogie Fland left the Gators' 86-78 win over Notre Dame after aggravating a right shoulder injury, and his availability for the Houston game is uncertain.",
-          "published": "2026-11-18",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50515779/gators-boogie-fland-aggravates-shoulder-injury"
-        }
-      ],
-      "has_override": false,
-      "has_news_flag": true
-    },
-    "158": {
-      "bracket_name": "Nebraska",
-      "region": "Midwest",
-      "seed": 4,
-      "adj_em_penalty": 0,
-      "players": [],
-      "notes": "",
-      "override_date": "",
-      "news_flags": [
-        {
-          "headline": "No. 21 Nebraska loses freshman Jacob Lanier to MCL sprain",
-          "description": "Promising freshman Jacob Lanier of No. 21 Nebraska will miss extended time with a sprained MCL in his right knee.",
-          "published": "2026-11-28",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50624161/no-21-nebraska-loses-freshman-jacob-lanier-mcl-sprain"
         }
       ],
       "has_override": false,
@@ -128,6 +46,63 @@
           "description": "UConn guard Solo Ball has been cleared for a return to full-contact practice after offseason wrist surgery, with the expectation that he'll return to game action this season.",
           "published": "2026-11-16",
           "url": "https://www.espn.com/mens-college-basketball/story/_/id/50503592/uconn-ball-cleared-full-contact-practice-ahead-return"
+        }
+      ],
+      "has_override": false,
+      "has_news_flag": true
+    },
+    "158": {
+      "bracket_name": "Nebraska",
+      "region": "Midwest",
+      "seed": 4,
+      "adj_em_penalty": 0,
+      "players": [],
+      "notes": "",
+      "override_date": "",
+      "news_flags": [
+        {
+          "headline": "No. 21 Nebraska loses freshman Jacob Lanier to MCL sprain",
+          "description": "Promising freshman Jacob Lanier of No. 21 Nebraska will miss extended time with a sprained MCL in his right knee.",
+          "published": "2026-11-28",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50624161/no-21-nebraska-loses-freshman-jacob-lanier-mcl-sprain"
+        }
+      ],
+      "has_override": false,
+      "has_news_flag": true
+    },
+    "127": {
+      "bracket_name": "Michigan St",
+      "region": "West",
+      "seed": 5,
+      "adj_em_penalty": 0,
+      "players": [],
+      "notes": "",
+      "override_date": "",
+      "news_flags": [
+        {
+          "headline": "Michigan State's Jordan Scott injures right shoulder in win over Northern Iowa",
+          "description": "Jordan Scott injured his right shoulder as No. 5 Michigan State beat Northern Iowa 106-72 on Friday night.",
+          "published": "2026-11-14",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50476961/michigan-state-forward-jordan-scott-injures-right-shoulder-win-vs-northern-iowa"
+        }
+      ],
+      "has_override": false,
+      "has_news_flag": true
+    },
+    "2305": {
+      "bracket_name": "Kansas",
+      "region": "West",
+      "seed": 2,
+      "adj_em_penalty": 0,
+      "players": [],
+      "notes": "",
+      "override_date": "",
+      "news_flags": [
+        {
+          "headline": "Jayhawks' Tyran Stokes sits due to bone bruise; status vs. Houston up in air",
+          "description": "Kansas freshman Tyran Stokes suffered a bone bruise in his knee during the Jayhawks' game a night earlier and is day-to-day.",
+          "published": "2026-11-19",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50524441/kansas-says-tyran-stokes-game-call-vs-west-virginia"
         }
       ],
       "has_override": false,

@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-29T23:34:31.227095+00:00",
-  "flagged_teams": 6,
+  "generated_at": "2026-11-30T17:39:31.752256+00:00",
+  "flagged_teams": 5,
   "teams": {
     "127": {
       "bracket_name": "Michigan St",
-      "region": "East",
+      "region": "West",
       "seed": 5,
       "articles": [
         {
@@ -76,25 +76,6 @@
           "description": "\u2014 Urban Klavzar scored 24 points off the bench and No. 1 Florida beat Notre Dame 86-78 on Tuesday in the opening round of the Players Era 8 tournament despite losing Boogie Fland to an injury in the f",
           "published": "2026-11-18",
           "url": "http://www.espn.com/ncb/recap?gameId=401906773"
-        },
-        {
-          "headline": "Gators' Boogie Fland aggravates shoulder injury, status vs. Houston in question",
-          "description": "Boogie Fland left the Gators' 86-78 win over Notre Dame after aggravating a right shoulder injury, and his availability for the Houston game is uncertain.",
-          "published": "2026-11-18",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50515779/gators-boogie-fland-aggravates-shoulder-injury"
-        }
-      ]
-    },
-    "248": {
-      "bracket_name": "Houston",
-      "region": "East",
-      "seed": 1,
-      "articles": [
-        {
-          "headline": "Gators' Boogie Fland aggravates shoulder injury, status vs. Houston in question",
-          "description": "Boogie Fland left the Gators' 86-78 win over Notre Dame after aggravating a right shoulder injury, and his availability for the Houston game is uncertain.",
-          "published": "2026-11-18",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50515779/gators-boogie-fland-aggravates-shoulder-injury"
         }
       ]
     }
