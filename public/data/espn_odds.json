@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:38:57.392790+00:00",
+  "generated_at": "2026-12-01T08:14:02.198009+00:00",
   "games": {},
   "futures": {
     "grand canyon": {
@@ -461,8 +461,8 @@
           "implied_pct": 4.5
         },
         "championship": {
-          "moneyline": "+8200",
-          "implied_pct": 1.2
+          "moneyline": "+7600",
+          "implied_pct": 1.3
         }
       }
     },
@@ -655,10 +655,6 @@
         "ncaa(b)_-_to_make_the_final_4": {
           "moneyline": "+7000",
           "implied_pct": 1.4
-        },
-        "ncaa(b)_-_west_coast_conference_-_winner_(reg.season)": {
-          "moneyline": "-280",
-          "implied_pct": 73.7
         },
         "championship": {
           "moneyline": "+30000",

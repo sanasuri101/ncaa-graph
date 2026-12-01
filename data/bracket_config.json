@@ -3,7 +3,7 @@
   "_season": 2027,
   "_season_str": "2026-27",
   "_projected": true,
-  "_last_updated": "2026-11-30",
+  "_last_updated": "2026-12-01",
   "bracket": [
     {
       "bracket_name": "Houston",
@@ -174,18 +174,18 @@
       "seed": 6
     },
     {
-      "bracket_name": "Iowa State",
-      "espn_id": "66",
-      "displayName": "Iowa State Cyclones",
-      "location": "Iowa State",
-      "region": "South",
-      "seed": 6
-    },
-    {
       "bracket_name": "UCLA",
       "espn_id": "26",
       "displayName": "UCLA Bruins",
       "location": "UCLA",
+      "region": "South",
+      "seed": 6
+    },
+    {
+      "bracket_name": "Iowa State",
+      "espn_id": "66",
+      "displayName": "Iowa State Cyclones",
+      "location": "Iowa State",
       "region": "West",
       "seed": 6
     },
@@ -206,18 +206,18 @@
       "seed": 7
     },
     {
-      "bracket_name": "Ole Miss",
-      "espn_id": "145",
-      "displayName": "Ole Miss Rebels",
-      "location": "Ole Miss",
-      "region": "West",
-      "seed": 7
-    },
-    {
       "bracket_name": "BYU",
       "espn_id": "252",
       "displayName": "BYU Cougars",
       "location": "BYU",
+      "region": "West",
+      "seed": 7
+    },
+    {
+      "bracket_name": "Ole Miss",
+      "espn_id": "145",
+      "displayName": "Ole Miss Rebels",
+      "location": "Ole Miss",
       "region": "South",
       "seed": 7
     },
@@ -246,18 +246,18 @@
       "seed": 8
     },
     {
-      "bracket_name": "Missouri",
-      "espn_id": "142",
-      "displayName": "Missouri Tigers",
-      "location": "Missouri",
-      "region": "West",
-      "seed": 8
-    },
-    {
       "bracket_name": "Marquette",
       "espn_id": "269",
       "displayName": "Marquette Golden Eagles",
       "location": "Marquette",
+      "region": "West",
+      "seed": 8
+    },
+    {
+      "bracket_name": "Missouri",
+      "espn_id": "142",
+      "displayName": "Missouri Tigers",
+      "location": "Missouri",
       "region": "East",
       "seed": 8
     },
@@ -536,6 +536,14 @@
       "seed": null
     },
     {
+      "bracket_name": "TCU",
+      "espn_id": "2628",
+      "displayName": "TCU Horned Frogs",
+      "location": "TCU",
+      "region": "bubble",
+      "seed": null
+    },
+    {
       "bracket_name": "Providence",
       "espn_id": "2507",
       "displayName": "Providence Friars",
@@ -548,14 +556,6 @@
       "espn_id": "156",
       "displayName": "Creighton Bluejays",
       "location": "Creighton",
-      "region": "bubble",
-      "seed": null
-    },
-    {
-      "bracket_name": "TCU",
-      "espn_id": "2628",
-      "displayName": "TCU Horned Frogs",
-      "location": "TCU",
       "region": "bubble",
       "seed": null
     },

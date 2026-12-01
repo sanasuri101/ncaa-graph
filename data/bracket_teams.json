@@ -168,18 +168,18 @@
     "seed": 6
   },
   {
-    "bracket_name": "Iowa State",
-    "espn_id": "66",
-    "displayName": "Iowa State Cyclones",
-    "location": "Iowa State",
-    "region": "South",
-    "seed": 6
-  },
-  {
     "bracket_name": "UCLA",
     "espn_id": "26",
     "displayName": "UCLA Bruins",
     "location": "UCLA",
+    "region": "South",
+    "seed": 6
+  },
+  {
+    "bracket_name": "Iowa State",
+    "espn_id": "66",
+    "displayName": "Iowa State Cyclones",
+    "location": "Iowa State",
     "region": "West",
     "seed": 6
   },
@@ -200,18 +200,18 @@
     "seed": 7
   },
   {
-    "bracket_name": "Ole Miss",
-    "espn_id": "145",
-    "displayName": "Ole Miss Rebels",
-    "location": "Ole Miss",
-    "region": "West",
-    "seed": 7
-  },
-  {
     "bracket_name": "BYU",
     "espn_id": "252",
     "displayName": "BYU Cougars",
     "location": "BYU",
+    "region": "West",
+    "seed": 7
+  },
+  {
+    "bracket_name": "Ole Miss",
+    "espn_id": "145",
+    "displayName": "Ole Miss Rebels",
+    "location": "Ole Miss",
     "region": "South",
     "seed": 7
   },
@@ -240,18 +240,18 @@
     "seed": 8
   },
   {
-    "bracket_name": "Missouri",
-    "espn_id": "142",
-    "displayName": "Missouri Tigers",
-    "location": "Missouri",
-    "region": "West",
-    "seed": 8
-  },
-  {
     "bracket_name": "Marquette",
     "espn_id": "269",
     "displayName": "Marquette Golden Eagles",
     "location": "Marquette",
+    "region": "West",
+    "seed": 8
+  },
+  {
+    "bracket_name": "Missouri",
+    "espn_id": "142",
+    "displayName": "Missouri Tigers",
+    "location": "Missouri",
     "region": "East",
     "seed": 8
   },
