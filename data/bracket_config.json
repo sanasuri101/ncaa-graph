@@ -3,7 +3,7 @@
   "_season": 2027,
   "_season_str": "2026-27",
   "_projected": true,
-  "_last_updated": "2026-12-01",
+  "_last_updated": "2026-12-02",
   "bracket": [
     {
       "bracket_name": "Houston",
@@ -94,18 +94,18 @@
       "seed": 3
     },
     {
-      "bracket_name": "Texas",
-      "espn_id": "251",
-      "displayName": "Texas Longhorns",
-      "location": "Texas",
-      "region": "Midwest",
-      "seed": 3
-    },
-    {
       "bracket_name": "Nebraska",
       "espn_id": "158",
       "displayName": "Nebraska Cornhuskers",
       "location": "Nebraska",
+      "region": "Midwest",
+      "seed": 3
+    },
+    {
+      "bracket_name": "Texas",
+      "espn_id": "251",
+      "displayName": "Texas Longhorns",
+      "location": "Texas",
       "region": "Midwest",
       "seed": 4
     },

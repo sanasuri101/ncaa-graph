@@ -88,18 +88,18 @@
     "seed": 3
   },
   {
-    "bracket_name": "Texas",
-    "espn_id": "251",
-    "displayName": "Texas Longhorns",
-    "location": "Texas",
-    "region": "Midwest",
-    "seed": 3
-  },
-  {
     "bracket_name": "Nebraska",
     "espn_id": "158",
     "displayName": "Nebraska Cornhuskers",
     "location": "Nebraska",
+    "region": "Midwest",
+    "seed": 3
+  },
+  {
+    "bracket_name": "Texas",
+    "espn_id": "251",
+    "displayName": "Texas Longhorns",
+    "location": "Texas",
     "region": "Midwest",
     "seed": 4
   },
