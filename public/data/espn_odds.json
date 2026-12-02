@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T00:36:49.777609+00:00",
+  "generated_at": "2026-12-02T14:44:51.975275+00:00",
   "games": {},
   "futures": {
     "grand canyon": {
@@ -162,8 +162,8 @@
           "implied_pct": 41.7
         },
         "championship": {
-          "moneyline": "+1100",
-          "implied_pct": 8.3
+          "moneyline": "+850",
+          "implied_pct": 10.5
         }
       }
     },
@@ -201,8 +201,8 @@
           "implied_pct": 16.7
         },
         "championship": {
-          "moneyline": "+2000",
-          "implied_pct": 4.8
+          "moneyline": "+2200",
+          "implied_pct": 4.3
         }
       }
     },
@@ -227,8 +227,8 @@
           "implied_pct": 30.3
         },
         "championship": {
-          "moneyline": "+750",
-          "implied_pct": 11.8
+          "moneyline": "+900",
+          "implied_pct": 10.0
         }
       }
     },
@@ -245,6 +245,19 @@
         }
       }
     },
+    "texas": {
+      "espn_id": "251",
+      "markets": {
+        "southeastern_conference_winner": {
+          "moneyline": "+520",
+          "implied_pct": 16.1
+        },
+        "championship": {
+          "moneyline": "+2100",
+          "implied_pct": 4.5
+        }
+      }
+    },
     "tennessee": {
       "espn_id": "2633",
       "markets": {
@@ -255,19 +268,6 @@
         "championship": {
           "moneyline": "+4000",
           "implied_pct": 2.4
-        }
-      }
-    },
-    "texas": {
-      "espn_id": "251",
-      "markets": {
-        "southeastern_conference_winner": {
-          "moneyline": "+770",
-          "implied_pct": 11.5
-        },
-        "championship": {
-          "moneyline": "+2600",
-          "implied_pct": 3.7
         }
       }
     },
@@ -288,8 +288,8 @@
       "espn_id": "333",
       "markets": {
         "southeastern_conference_winner": {
-          "moneyline": "+1150",
-          "implied_pct": 8.0
+          "moneyline": "+1300",
+          "implied_pct": 7.1
         },
         "championship": {
           "moneyline": "+6500",
@@ -327,8 +327,8 @@
       "espn_id": "142",
       "markets": {
         "southeastern_conference_winner": {
-          "moneyline": "+2250",
-          "implied_pct": 4.3
+          "moneyline": "+2500",
+          "implied_pct": 3.8
         },
         "championship": {
           "moneyline": "+8400",
@@ -346,6 +346,19 @@
         "championship": {
           "moneyline": "+13000",
           "implied_pct": 0.8
+        }
+      }
+    },
+    "arkansas": {
+      "espn_id": "8",
+      "markets": {
+        "southeastern_conference_winner": {
+          "moneyline": "+4200",
+          "implied_pct": 2.3
+        },
+        "championship": {
+          "moneyline": "+8000",
+          "implied_pct": 1.2
         }
       }
     },
@@ -388,25 +401,12 @@
         }
       }
     },
-    "saint mary's": {
-      "espn_id": "2608",
-      "markets": {
-        "ncaa(b)_-_west_coast_conference_-_winner_(reg.season)": {
-          "moneyline": "-280",
-          "implied_pct": 73.7
-        },
-        "championship": {
-          "moneyline": "+30000",
-          "implied_pct": 0.3
-        }
-      }
-    },
     "illinois": {
       "espn_id": "356",
       "markets": {
         "championship": {
-          "moneyline": "+850",
-          "implied_pct": 10.5
+          "moneyline": "+750",
+          "implied_pct": 11.8
         }
       }
     },
@@ -473,15 +473,6 @@
         }
       }
     },
-    "minnesota": {
-      "espn_id": "135",
-      "markets": {
-        "championship": {
-          "moneyline": "+20000",
-          "implied_pct": 0.5
-        }
-      }
-    },
     "high point": {
       "espn_id": "2272",
       "markets": {
@@ -515,6 +506,15 @@
         "championship": {
           "moneyline": "+25000",
           "implied_pct": 0.4
+        }
+      }
+    },
+    "saint mary's": {
+      "espn_id": "2608",
+      "markets": {
+        "championship": {
+          "moneyline": "+30000",
+          "implied_pct": 0.3
         }
       }
     },

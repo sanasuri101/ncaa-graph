@@ -1,44 +1,6 @@
 {
-  "generated_at": "2026-12-02T00:37:26.379297+00:00",
+  "generated_at": "2026-12-02T14:45:11.576858+00:00",
   "teams": {
-    "158": {
-      "bracket_name": "Nebraska",
-      "region": "Midwest",
-      "seed": 3,
-      "adj_em_penalty": 0,
-      "players": [],
-      "notes": "",
-      "override_date": "",
-      "news_flags": [
-        {
-          "headline": "No. 21 Nebraska loses freshman Jacob Lanier to MCL sprain",
-          "description": "Promising freshman Jacob Lanier of No. 21 Nebraska will miss extended time with a sprained MCL in his right knee.",
-          "published": "2026-11-28",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50624161/no-21-nebraska-loses-freshman-jacob-lanier-mcl-sprain"
-        }
-      ],
-      "has_override": false,
-      "has_news_flag": true
-    },
-    "57": {
-      "bracket_name": "Florida",
-      "region": "South",
-      "seed": 1,
-      "adj_em_penalty": 0,
-      "players": [],
-      "notes": "",
-      "override_date": "",
-      "news_flags": [
-        {
-          "headline": "Gators PG Boogie Fland starts vs. Houston despite injury",
-          "description": "Florida guard Boogie Fland started against Houston on Wednesday despite being considered a game-time decision.",
-          "published": "2026-11-18",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50524333/gators-pg-boogie-fland-starts-vs-houston-injury"
-        }
-      ],
-      "has_override": false,
-      "has_news_flag": true
-    },
     "41": {
       "bracket_name": "UConn",
       "region": "East",
@@ -53,6 +15,25 @@
           "description": "Solo Ball was thought to be out for the season, but his injury recovery has progressed faster than expected.",
           "published": "2026-11-25",
           "url": "https://www.espn.com/mens-college-basketball/story/_/id/50592508/uconn-solo-ball-injury-return"
+        }
+      ],
+      "has_override": false,
+      "has_news_flag": true
+    },
+    "158": {
+      "bracket_name": "Nebraska",
+      "region": "Midwest",
+      "seed": 3,
+      "adj_em_penalty": 0,
+      "players": [],
+      "notes": "",
+      "override_date": "",
+      "news_flags": [
+        {
+          "headline": "No. 21 Nebraska loses freshman Jacob Lanier to MCL sprain",
+          "description": "Promising freshman Jacob Lanier of No. 21 Nebraska will miss extended time with a sprained MCL in his right knee.",
+          "published": "2026-11-28",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50624161/no-21-nebraska-loses-freshman-jacob-lanier-mcl-sprain"
         }
       ],
       "has_override": false,
