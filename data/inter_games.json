@@ -780,36 +780,6 @@
     "venue": "Jenny Craig Pavilion"
   },
   {
-    "id": "401919029",
-    "date": "2026-11-09",
-    "name": "Wichita State Shockers at USC Trojans",
-    "team1_id": "30",
-    "team1_name": "USC Trojans",
-    "team1_score": "93",
-    "team1_winner": true,
-    "team2_id": "2724",
-    "team2_name": "Wichita State Shockers",
-    "team2_score": "86",
-    "team2_winner": false,
-    "neutral": true,
-    "venue": "Tahoe Blue Event Center"
-  },
-  {
-    "id": "401921673",
-    "date": "2026-11-26",
-    "name": "USC Trojans at Utah State Aggies",
-    "team1_id": "328",
-    "team1_name": "Utah State Aggies",
-    "team1_score": "78",
-    "team1_winner": true,
-    "team2_id": "30",
-    "team2_name": "USC Trojans",
-    "team2_score": "74",
-    "team2_winner": false,
-    "neutral": true,
-    "venue": "Acrisure Arena"
-  },
-  {
     "id": "401920529",
     "date": "2026-11-26",
     "name": "Tennessee Volunteers at Iowa State Cyclones",
@@ -883,6 +853,36 @@
     "team2_winner": true,
     "neutral": true,
     "venue": "T-Mobile Arena"
+  },
+  {
+    "id": "401919029",
+    "date": "2026-11-09",
+    "name": "Wichita State Shockers at USC Trojans",
+    "team1_id": "30",
+    "team1_name": "USC Trojans",
+    "team1_score": "93",
+    "team1_winner": true,
+    "team2_id": "2724",
+    "team2_name": "Wichita State Shockers",
+    "team2_score": "86",
+    "team2_winner": false,
+    "neutral": true,
+    "venue": "Tahoe Blue Event Center"
+  },
+  {
+    "id": "401921673",
+    "date": "2026-11-26",
+    "name": "USC Trojans at Utah State Aggies",
+    "team1_id": "328",
+    "team1_name": "Utah State Aggies",
+    "team1_score": "78",
+    "team1_winner": true,
+    "team2_id": "30",
+    "team2_name": "USC Trojans",
+    "team2_score": "74",
+    "team2_winner": false,
+    "neutral": true,
+    "venue": "Acrisure Arena"
   },
   {
     "id": "401906762",
@@ -1005,21 +1005,6 @@
     "venue": "The Sandy and John Black Pavilion at Ole Miss"
   },
   {
-    "id": "401924898",
-    "date": "2026-11-29",
-    "name": "Utah State Aggies at New Mexico Lobos",
-    "team1_id": "167",
-    "team1_name": "New Mexico Lobos",
-    "team1_score": "77",
-    "team1_winner": true,
-    "team2_id": "328",
-    "team2_name": "Utah State Aggies",
-    "team2_score": "71",
-    "team2_winner": false,
-    "neutral": false,
-    "venue": "The Pit"
-  },
-  {
     "id": "401920512",
     "date": "2026-11-18",
     "name": "West Virginia Mountaineers at Auburn Tigers",
@@ -1033,6 +1018,21 @@
     "team2_winner": true,
     "neutral": true,
     "venue": "Michelob ULTRA Arena"
+  },
+  {
+    "id": "401924898",
+    "date": "2026-11-29",
+    "name": "Utah State Aggies at New Mexico Lobos",
+    "team1_id": "167",
+    "team1_name": "New Mexico Lobos",
+    "team1_score": "77",
+    "team1_winner": true,
+    "team2_id": "328",
+    "team2_name": "Utah State Aggies",
+    "team2_score": "71",
+    "team2_winner": false,
+    "neutral": false,
+    "venue": "The Pit"
   },
   {
     "id": "401906854",

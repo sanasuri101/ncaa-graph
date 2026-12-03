@@ -158,26 +158,26 @@
       "seed": 5
     },
     {
-      "bracket_name": "USC",
-      "espn_id": "30",
-      "displayName": "USC Trojans",
-      "location": "USC",
-      "region": "Midwest",
-      "seed": 5
-    },
-    {
       "bracket_name": "Iowa State",
       "espn_id": "66",
       "displayName": "Iowa State Cyclones",
       "location": "Iowa State",
       "region": "Midwest",
-      "seed": 6
+      "seed": 5
     },
     {
       "bracket_name": "Gonzaga",
       "espn_id": "2250",
       "displayName": "Gonzaga Bulldogs",
       "location": "Gonzaga",
+      "region": "Midwest",
+      "seed": 6
+    },
+    {
+      "bracket_name": "USC",
+      "espn_id": "30",
+      "displayName": "USC Trojans",
+      "location": "USC",
       "region": "South",
       "seed": 6
     },
@@ -222,18 +222,18 @@
       "seed": 7
     },
     {
-      "bracket_name": "Utah State",
-      "espn_id": "328",
-      "displayName": "Utah State Aggies",
-      "location": "Utah State",
-      "region": "Midwest",
-      "seed": 7
-    },
-    {
       "bracket_name": "Auburn",
       "espn_id": "2",
       "displayName": "Auburn Tigers",
       "location": "Auburn",
+      "region": "Midwest",
+      "seed": 7
+    },
+    {
+      "bracket_name": "Utah State",
+      "espn_id": "328",
+      "displayName": "Utah State Aggies",
+      "location": "Utah State",
       "region": "Midwest",
       "seed": 8
     },
