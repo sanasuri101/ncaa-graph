@@ -296,10 +296,10 @@
     "seed": 10
   },
   {
-    "bracket_name": "Xavier",
-    "espn_id": "2752",
-    "displayName": "Xavier Musketeers",
-    "location": "Xavier",
+    "bracket_name": "Ohio State",
+    "espn_id": "194",
+    "displayName": "Ohio State Buckeyes",
+    "location": "Ohio State",
     "region": "South",
     "seed": 10
   },
@@ -408,18 +408,18 @@
     "seed": 13
   },
   {
-    "bracket_name": "James Madison",
-    "espn_id": "256",
-    "displayName": "James Madison Dukes",
-    "location": "James Madison",
-    "region": "Midwest",
-    "seed": 13
-  },
-  {
     "bracket_name": "Montana St",
     "espn_id": "147",
     "displayName": "Montana State Bobcats",
     "location": "Montana State",
+    "region": "Midwest",
+    "seed": 13
+  },
+  {
+    "bracket_name": "James Madison",
+    "espn_id": "256",
+    "displayName": "James Madison Dukes",
+    "location": "James Madison",
     "region": "Midwest",
     "seed": 14
   },
