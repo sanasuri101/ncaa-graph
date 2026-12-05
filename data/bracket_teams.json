@@ -1,26 +1,18 @@
 [
   {
-    "bracket_name": "Houston",
-    "espn_id": "248",
-    "displayName": "Houston Cougars",
-    "location": "Houston",
-    "region": "East",
-    "seed": 1
-  },
-  {
     "bracket_name": "Illinois",
     "espn_id": "356",
     "displayName": "Illinois Fighting Illini",
     "location": "Illinois",
-    "region": "West",
+    "region": "East",
     "seed": 1
   },
   {
-    "bracket_name": "Florida",
-    "espn_id": "57",
-    "displayName": "Florida Gators",
-    "location": "Florida",
-    "region": "South",
+    "bracket_name": "Houston",
+    "espn_id": "248",
+    "displayName": "Houston Cougars",
+    "location": "Houston",
+    "region": "West",
     "seed": 1
   },
   {
@@ -28,6 +20,14 @@
     "espn_id": "150",
     "displayName": "Duke Blue Devils",
     "location": "Duke",
+    "region": "South",
+    "seed": 1
+  },
+  {
+    "bracket_name": "Florida",
+    "espn_id": "57",
+    "displayName": "Florida Gators",
+    "location": "Florida",
     "region": "Midwest",
     "seed": 1
   },
@@ -64,19 +64,11 @@
     "seed": 2
   },
   {
-    "bracket_name": "UConn",
-    "espn_id": "41",
-    "displayName": "UConn Huskies",
-    "location": "UConn",
-    "region": "East",
-    "seed": 3
-  },
-  {
     "bracket_name": "St John's",
     "espn_id": "2599",
     "displayName": "St. John's Red Storm",
     "location": "St. John's",
-    "region": "West",
+    "region": "East",
     "seed": 3
   },
   {
@@ -84,6 +76,14 @@
     "espn_id": "251",
     "displayName": "Texas Longhorns",
     "location": "Texas",
+    "region": "West",
+    "seed": 3
+  },
+  {
+    "bracket_name": "UConn",
+    "espn_id": "41",
+    "displayName": "UConn Huskies",
+    "location": "UConn",
     "region": "South",
     "seed": 3
   },
@@ -272,18 +272,18 @@
     "seed": 9
   },
   {
-    "bracket_name": "Michigan",
-    "espn_id": "130",
-    "displayName": "Michigan Wolverines",
-    "location": "Michigan",
-    "region": "South",
-    "seed": 9
-  },
-  {
     "bracket_name": "Missouri",
     "espn_id": "142",
     "displayName": "Missouri Tigers",
     "location": "Missouri",
+    "region": "South",
+    "seed": 9
+  },
+  {
+    "bracket_name": "Michigan",
+    "espn_id": "130",
+    "displayName": "Michigan Wolverines",
+    "location": "Michigan",
     "region": "Midwest",
     "seed": 9
   },
@@ -296,10 +296,10 @@
     "seed": 10
   },
   {
-    "bracket_name": "Ohio State",
-    "espn_id": "194",
-    "displayName": "Ohio State Buckeyes",
-    "location": "Ohio State",
+    "bracket_name": "Arkansas",
+    "espn_id": "8",
+    "displayName": "Arkansas Razorbacks",
+    "location": "Arkansas",
     "region": "South",
     "seed": 10
   },
@@ -368,18 +368,18 @@
     "seed": 12
   },
   {
-    "bracket_name": "Miami OH",
-    "espn_id": "193",
-    "displayName": "Miami (OH) RedHawks",
-    "location": "Miami (OH)",
-    "region": "West",
-    "seed": 12
-  },
-  {
     "bracket_name": "Western KY",
     "espn_id": "98",
     "displayName": "Western Kentucky Hilltoppers",
     "location": "Western Kentucky",
+    "region": "West",
+    "seed": 12
+  },
+  {
+    "bracket_name": "Miami OH",
+    "espn_id": "193",
+    "displayName": "Miami (OH) RedHawks",
+    "location": "Miami (OH)",
     "region": "East",
     "seed": 12
   },
@@ -432,18 +432,18 @@
     "seed": 14
   },
   {
-    "bracket_name": "St Thomas",
-    "espn_id": "2900",
-    "displayName": "St. Thomas Tommies",
-    "location": "St. Thomas",
-    "region": "West",
-    "seed": 14
-  },
-  {
     "bracket_name": "Columbia",
     "espn_id": "171",
     "displayName": "Columbia Lions",
     "location": "Columbia",
+    "region": "West",
+    "seed": 14
+  },
+  {
+    "bracket_name": "St Thomas",
+    "espn_id": "2900",
+    "displayName": "St. Thomas Tommies",
+    "location": "St. Thomas",
     "region": "East",
     "seed": 14
   },
@@ -456,18 +456,18 @@
     "seed": 15
   },
   {
-    "bracket_name": "Siena",
-    "espn_id": "2561",
-    "displayName": "Siena Saints",
-    "location": "Siena",
-    "region": "West",
-    "seed": 15
-  },
-  {
     "bracket_name": "Colgate",
     "espn_id": "2142",
     "displayName": "Colgate Raiders",
     "location": "Colgate",
+    "region": "West",
+    "seed": 15
+  },
+  {
+    "bracket_name": "Siena",
+    "espn_id": "2561",
+    "displayName": "Siena Saints",
+    "location": "Siena",
     "region": "South",
     "seed": 15
   },

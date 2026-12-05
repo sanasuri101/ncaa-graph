@@ -1,6 +1,25 @@
 {
-  "generated_at": "2026-12-05T00:26:02.249515+00:00",
+  "generated_at": "2026-12-05T14:50:20.004757+00:00",
   "teams": {
+    "41": {
+      "bracket_name": "UConn",
+      "region": "South",
+      "seed": 3,
+      "adj_em_penalty": 0,
+      "players": [],
+      "notes": "",
+      "override_date": "",
+      "news_flags": [
+        {
+          "headline": "Solo Ball is ahead of schedule just in time for UConn",
+          "description": "Solo Ball was thought to be out for the season, but his injury recovery has progressed faster than expected.",
+          "published": "2026-11-25",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50592508/uconn-solo-ball-injury-return"
+        }
+      ],
+      "has_override": false,
+      "has_news_flag": true
+    },
     "158": {
       "bracket_name": "Nebraska",
       "region": "East",
@@ -15,25 +34,6 @@
           "description": "Promising freshman Jacob Lanier of No. 21 Nebraska will miss extended time with a sprained MCL in his right knee.",
           "published": "2026-11-28",
           "url": "https://www.espn.com/mens-college-basketball/story/_/id/50624161/no-21-nebraska-loses-freshman-jacob-lanier-mcl-sprain"
-        }
-      ],
-      "has_override": false,
-      "has_news_flag": true
-    },
-    "41": {
-      "bracket_name": "UConn",
-      "region": "East",
-      "seed": 3,
-      "adj_em_penalty": 0,
-      "players": [],
-      "notes": "",
-      "override_date": "",
-      "news_flags": [
-        {
-          "headline": "Solo Ball is ahead of schedule just in time for UConn",
-          "description": "Solo Ball was thought to be out for the season, but his injury recovery has progressed faster than expected.",
-          "published": "2026-11-25",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50592508/uconn-solo-ball-injury-return"
         }
       ],
       "has_override": false,
