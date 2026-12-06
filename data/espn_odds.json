@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:48:30.596812+00:00",
+  "generated_at": "2026-12-06T23:47:18.026605+00:00",
   "games": {},
   "futures": {
     "new mexico": {
@@ -506,19 +506,6 @@
         }
       }
     },
-    "ohio state": {
-      "espn_id": "194",
-      "markets": {
-        "ncaa(b)_-_to_make_the_final_4": {
-          "moneyline": "+3000",
-          "implied_pct": 3.2
-        },
-        "championship": {
-          "moneyline": "+9400",
-          "implied_pct": 1.1
-        }
-      }
-    },
     "west virginia": {
       "espn_id": "277",
       "markets": {
@@ -567,6 +554,23 @@
         "championship": {
           "moneyline": "+13000",
           "implied_pct": 0.8
+        }
+      }
+    },
+    "xavier": {
+      "espn_id": "2752",
+      "markets": {
+        "ncaa(b)_-_to_make_the_final_4": {
+          "moneyline": "+5000",
+          "implied_pct": 2.0
+        },
+        "big_east_conference_winner": {
+          "moneyline": "+1600",
+          "implied_pct": 5.9
+        },
+        "championship": {
+          "moneyline": "+20000",
+          "implied_pct": 0.5
         }
       }
     },
