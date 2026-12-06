@@ -1,10 +1,104 @@
 {
-  "generated_at": "2026-12-05T23:40:17.384591+00:00",
+  "generated_at": "2026-12-06T14:48:53.639081+00:00",
   "teams": {
+    "142": {
+      "bracket_name": "Missouri",
+      "region": "Midwest",
+      "seed": 9,
+      "adj_em_penalty": 0,
+      "players": [],
+      "notes": "",
+      "override_date": "",
+      "news_flags": [
+        {
+          "headline": "Kansas coach Bill Self has heart procedure, will miss Sunday's game vs. Missouri",
+          "description": "Kansas coach Bill Self, 63, said Saturday he will miss the No. 10 Jayhawks' rivalry game against Missouri on Sunday after undergoing another heart procedure, telling reporters that the decision was ma",
+          "published": "2026-12-05",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50696640/kansas-coach-bill-self-miss-sunday-game-vs-missouri"
+        },
+        {
+          "headline": "Kansas coach Bill Self has heart procedure, will miss Sunday's game vs. Missouri",
+          "description": "Kansas coach Bill Self, 63, said Saturday he will miss the No. 10 Jayhawks' rivalry game against Missouri on Sunday after undergoing another heart procedure, telling reporters that the decision was ma",
+          "published": "2026-12-05",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50696640/kansas-coach-bill-self-miss-sunday-game-vs-missouri"
+        }
+      ],
+      "has_override": false,
+      "has_news_flag": true
+    },
+    "2305": {
+      "bracket_name": "Kansas",
+      "region": "West",
+      "seed": 2,
+      "adj_em_penalty": 0,
+      "players": [],
+      "notes": "",
+      "override_date": "",
+      "news_flags": [
+        {
+          "headline": "Kansas coach Bill Self has heart procedure, will miss Sunday's game vs. Missouri",
+          "description": "Kansas coach Bill Self, 63, said Saturday he will miss the No. 10 Jayhawks' rivalry game against Missouri on Sunday after undergoing another heart procedure, telling reporters that the decision was ma",
+          "published": "2026-12-05",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50696640/kansas-coach-bill-self-miss-sunday-game-vs-missouri"
+        },
+        {
+          "headline": "Kansas coach Bill Self has heart procedure, will miss Sunday's game vs. Missouri",
+          "description": "Kansas coach Bill Self, 63, said Saturday he will miss the No. 10 Jayhawks' rivalry game against Missouri on Sunday after undergoing another heart procedure, telling reporters that the decision was ma",
+          "published": "2026-12-05",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50696640/kansas-coach-bill-self-miss-sunday-game-vs-missouri"
+        }
+      ],
+      "has_override": false,
+      "has_news_flag": true
+    },
+    "41": {
+      "bracket_name": "UConn",
+      "region": "South",
+      "seed": 3,
+      "adj_em_penalty": 0,
+      "players": [],
+      "notes": "",
+      "override_date": "",
+      "news_flags": [
+        {
+          "headline": "Solo Ball is ahead of schedule just in time for UConn",
+          "description": "Solo Ball was thought to be out for the season, but his injury recovery has progressed faster than expected.",
+          "published": "2026-11-25",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50592508/uconn-solo-ball-injury-return"
+        }
+      ],
+      "has_override": false,
+      "has_news_flag": true
+    },
+    "130": {
+      "bracket_name": "Michigan",
+      "region": "West",
+      "seed": 9,
+      "adj_em_penalty": 0,
+      "players": [],
+      "notes": "",
+      "override_date": "",
+      "news_flags": [
+        {
+          "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
+          "description": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
+          "published": "2026-12-05",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
+        },
+        {
+          "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
+          "description": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
+          "published": "2026-12-05",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
+        }
+      ],
+      "has_override": false,
+      "has_news_flag": true
+    },
     "158": {
       "bracket_name": "Nebraska",
-      "region": "East",
-      "seed": 4,
+      "region": "South",
+      "seed": 5,
       "adj_em_penalty": 0,
       "players": [],
       "notes": "",
@@ -20,20 +114,26 @@
       "has_override": false,
       "has_news_flag": true
     },
-    "41": {
-      "bracket_name": "UConn",
+    "97": {
+      "bracket_name": "Louisville",
       "region": "West",
-      "seed": 3,
+      "seed": 5,
       "adj_em_penalty": 0,
       "players": [],
       "notes": "",
       "override_date": "",
       "news_flags": [
         {
-          "headline": "Solo Ball is ahead of schedule just in time for UConn",
-          "description": "Solo Ball was thought to be out for the season, but his injury recovery has progressed faster than expected.",
-          "published": "2026-11-25",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50592508/uconn-solo-ball-injury-return"
+          "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
+          "description": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
+          "published": "2026-12-05",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
+        },
+        {
+          "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
+          "description": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
+          "published": "2026-12-05",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
         }
       ],
       "has_override": false,
