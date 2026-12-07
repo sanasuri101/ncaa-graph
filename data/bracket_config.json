@@ -3,7 +3,7 @@
   "_season": 2027,
   "_season_str": "2026-27",
   "_projected": true,
-  "_last_updated": "2026-12-06",
+  "_last_updated": "2026-12-07",
   "bracket": [
     {
       "bracket_name": "Houston",
@@ -22,11 +22,19 @@
       "seed": 1
     },
     {
+      "bracket_name": "Vanderbilt",
+      "espn_id": "238",
+      "displayName": "Vanderbilt Commodores",
+      "location": "Vanderbilt",
+      "region": "South",
+      "seed": 1
+    },
+    {
       "bracket_name": "Duke",
       "espn_id": "150",
       "displayName": "Duke Blue Devils",
       "location": "Duke",
-      "region": "South",
+      "region": "Midwest",
       "seed": 1
     },
     {
@@ -35,22 +43,6 @@
       "displayName": "Florida Gators",
       "location": "Florida",
       "region": "Midwest",
-      "seed": 1
-    },
-    {
-      "bracket_name": "Vanderbilt",
-      "espn_id": "238",
-      "displayName": "Vanderbilt Commodores",
-      "location": "Vanderbilt",
-      "region": "Midwest",
-      "seed": 2
-    },
-    {
-      "bracket_name": "Arizona",
-      "espn_id": "12",
-      "displayName": "Arizona Wildcats",
-      "location": "Arizona",
-      "region": "South",
       "seed": 2
     },
     {
@@ -58,6 +50,14 @@
       "espn_id": "2305",
       "displayName": "Kansas Jayhawks",
       "location": "Kansas",
+      "region": "South",
+      "seed": 2
+    },
+    {
+      "bracket_name": "Arizona",
+      "espn_id": "12",
+      "displayName": "Arizona Wildcats",
+      "location": "Arizona",
       "region": "West",
       "seed": 2
     },
@@ -230,11 +230,19 @@
       "seed": 7
     },
     {
+      "bracket_name": "Auburn",
+      "espn_id": "2",
+      "displayName": "Auburn Tigers",
+      "location": "Auburn",
+      "region": "Midwest",
+      "seed": 8
+    },
+    {
       "bracket_name": "Marquette",
       "espn_id": "269",
       "displayName": "Marquette Golden Eagles",
       "location": "Marquette",
-      "region": "Midwest",
+      "region": "South",
       "seed": 8
     },
     {
@@ -242,14 +250,6 @@
       "espn_id": "2633",
       "displayName": "Tennessee Volunteers",
       "location": "Tennessee",
-      "region": "South",
-      "seed": 8
-    },
-    {
-      "bracket_name": "Auburn",
-      "espn_id": "2",
-      "displayName": "Auburn Tigers",
-      "location": "Auburn",
       "region": "West",
       "seed": 8
     },
@@ -286,26 +286,26 @@
       "seed": 9
     },
     {
-      "bracket_name": "Missouri",
-      "espn_id": "142",
-      "displayName": "Missouri Tigers",
-      "location": "Missouri",
-      "region": "Midwest",
-      "seed": 9
-    },
-    {
       "bracket_name": "Baylor",
       "espn_id": "239",
       "displayName": "Baylor Bears",
       "location": "Baylor",
       "region": "Midwest",
-      "seed": 10
+      "seed": 9
     },
     {
       "bracket_name": "Xavier",
       "espn_id": "2752",
       "displayName": "Xavier Musketeers",
       "location": "Xavier",
+      "region": "Midwest",
+      "seed": 10
+    },
+    {
+      "bracket_name": "Ohio State",
+      "espn_id": "194",
+      "displayName": "Ohio State Buckeyes",
+      "location": "Ohio State",
       "region": "South",
       "seed": 10
     },
@@ -398,18 +398,18 @@
       "seed": 13
     },
     {
-      "bracket_name": "Tennessee Tech",
-      "espn_id": "2635",
-      "displayName": "Tennessee Tech Golden Eagles",
-      "location": "Tennessee Tech",
-      "region": "West",
-      "seed": 13
-    },
-    {
       "bracket_name": "McNeese",
       "espn_id": "2377",
       "displayName": "McNeese Cowboys",
       "location": "McNeese",
+      "region": "West",
+      "seed": 13
+    },
+    {
+      "bracket_name": "Tennessee Tech",
+      "espn_id": "2635",
+      "displayName": "Tennessee Tech Golden Eagles",
+      "location": "Tennessee Tech",
       "region": "South",
       "seed": 13
     },
@@ -520,10 +520,10 @@
   ],
   "bubble": [
     {
-      "bracket_name": "Ohio State",
-      "espn_id": "194",
-      "displayName": "Ohio State Buckeyes",
-      "location": "Ohio State",
+      "bracket_name": "Missouri",
+      "espn_id": "142",
+      "displayName": "Missouri Tigers",
+      "location": "Missouri",
       "region": "bubble",
       "seed": null
     },

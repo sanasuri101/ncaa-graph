@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:47:18.026605+00:00",
+  "generated_at": "2026-12-07T17:45:32.282060+00:00",
   "games": {},
   "futures": {
     "new mexico": {
@@ -104,8 +104,8 @@
           "implied_pct": 26.3
         },
         "championship": {
-          "moneyline": "+1550",
-          "implied_pct": 6.1
+          "moneyline": "+1450",
+          "implied_pct": 6.5
         }
       }
     },
@@ -300,8 +300,8 @@
           "implied_pct": 7.5
         },
         "championship": {
-          "moneyline": "+4000",
-          "implied_pct": 2.4
+          "moneyline": "+4500",
+          "implied_pct": 2.2
         }
       }
     },
@@ -459,23 +459,6 @@
         }
       }
     },
-    "missouri": {
-      "espn_id": "142",
-      "markets": {
-        "ncaa(b)_-_to_make_the_final_4": {
-          "moneyline": "+2100",
-          "implied_pct": 4.5
-        },
-        "southeastern_conference_winner": {
-          "moneyline": "+4400",
-          "implied_pct": 2.2
-        },
-        "championship": {
-          "moneyline": "+8400",
-          "implied_pct": 1.2
-        }
-      }
-    },
     "ole miss": {
       "espn_id": "145",
       "markets": {
@@ -503,6 +486,19 @@
         "championship": {
           "moneyline": "+15000",
           "implied_pct": 0.7
+        }
+      }
+    },
+    "ohio state": {
+      "espn_id": "194",
+      "markets": {
+        "ncaa(b)_-_to_make_the_final_4": {
+          "moneyline": "+3000",
+          "implied_pct": 3.2
+        },
+        "championship": {
+          "moneyline": "+9400",
+          "implied_pct": 1.1
         }
       }
     },

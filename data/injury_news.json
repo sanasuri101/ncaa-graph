@@ -1,26 +1,7 @@
 {
-  "generated_at": "2026-12-06T23:47:57.633089+00:00",
-  "flagged_teams": 6,
+  "generated_at": "2026-12-07T17:46:10.671238+00:00",
+  "flagged_teams": 5,
   "teams": {
-    "97": {
-      "bracket_name": "Louisville",
-      "region": "West",
-      "seed": 5,
-      "articles": [
-        {
-          "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
-          "description": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
-          "published": "2026-12-05",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
-        },
-        {
-          "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
-          "description": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
-          "published": "2026-12-05",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
-        }
-      ]
-    },
     "130": {
       "bracket_name": "Michigan",
       "region": "West",
@@ -40,41 +21,22 @@
         }
       ]
     },
-    "2305": {
-      "bracket_name": "Kansas",
+    "97": {
+      "bracket_name": "Louisville",
       "region": "West",
-      "seed": 2,
+      "seed": 5,
       "articles": [
         {
-          "headline": "Kansas coach Bill Self has heart procedure, will miss Sunday's game vs. Missouri",
-          "description": "Kansas coach Bill Self, 63, said Saturday he will miss the No. 10 Jayhawks' rivalry game against Missouri on Sunday after undergoing another heart procedure, telling reporters that the decision was ma",
+          "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
+          "description": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
           "published": "2026-12-05",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50696640/kansas-coach-bill-self-miss-sunday-game-vs-missouri"
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
         },
         {
-          "headline": "Kansas coach Bill Self has heart procedure, will miss Sunday's game vs. Missouri",
-          "description": "Kansas coach Bill Self, 63, said Saturday he will miss the No. 10 Jayhawks' rivalry game against Missouri on Sunday after undergoing another heart procedure, telling reporters that the decision was ma",
+          "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
+          "description": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
           "published": "2026-12-05",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50696640/kansas-coach-bill-self-miss-sunday-game-vs-missouri"
-        }
-      ]
-    },
-    "142": {
-      "bracket_name": "Missouri",
-      "region": "Midwest",
-      "seed": 9,
-      "articles": [
-        {
-          "headline": "Kansas coach Bill Self has heart procedure, will miss Sunday's game vs. Missouri",
-          "description": "Kansas coach Bill Self, 63, said Saturday he will miss the No. 10 Jayhawks' rivalry game against Missouri on Sunday after undergoing another heart procedure, telling reporters that the decision was ma",
-          "published": "2026-12-05",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50696640/kansas-coach-bill-self-miss-sunday-game-vs-missouri"
-        },
-        {
-          "headline": "Kansas coach Bill Self has heart procedure, will miss Sunday's game vs. Missouri",
-          "description": "Kansas coach Bill Self, 63, said Saturday he will miss the No. 10 Jayhawks' rivalry game against Missouri on Sunday after undergoing another heart procedure, telling reporters that the decision was ma",
-          "published": "2026-12-05",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50696640/kansas-coach-bill-self-miss-sunday-game-vs-missouri"
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
         }
       ]
     },
@@ -88,6 +50,19 @@
           "description": "Promising freshman Jacob Lanier of No. 21 Nebraska will miss extended time with a sprained MCL in his right knee.",
           "published": "2026-11-28",
           "url": "https://www.espn.com/mens-college-basketball/story/_/id/50624161/no-21-nebraska-loses-freshman-jacob-lanier-mcl-sprain"
+        }
+      ]
+    },
+    "2305": {
+      "bracket_name": "Kansas",
+      "region": "South",
+      "seed": 2,
+      "articles": [
+        {
+          "headline": "Kansas coach Bill Self has heart procedure, will miss Sunday's game vs. Missouri",
+          "description": "Kansas coach Bill Self, 63, said Saturday he will miss the No. 10 Jayhawks' rivalry game against Missouri on Sunday after undergoing another heart procedure, telling reporters that the decision was ma",
+          "published": "2026-12-05",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50696640/kansas-coach-bill-self-miss-sunday-game-vs-missouri"
         }
       ]
     },
