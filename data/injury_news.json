@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T05:57:04.644871+00:00",
+  "generated_at": "2026-12-08T17:21:38.544609+00:00",
   "flagged_teams": 5,
   "teams": {
     "130": {
@@ -40,10 +40,10 @@
         }
       ]
     },
-    "142": {
-      "bracket_name": "Missouri",
+    "2305": {
+      "bracket_name": "Kansas",
       "region": "South",
-      "seed": 10,
+      "seed": 2,
       "articles": [
         {
           "headline": "Kansas coach Bill Self has heart procedure, will miss Sunday's game vs. Missouri",
@@ -59,10 +59,10 @@
         }
       ]
     },
-    "2305": {
-      "bracket_name": "Kansas",
+    "142": {
+      "bracket_name": "Missouri",
       "region": "South",
-      "seed": 2,
+      "seed": 10,
       "articles": [
         {
           "headline": "Kansas coach Bill Self has heart procedure, will miss Sunday's game vs. Missouri",
