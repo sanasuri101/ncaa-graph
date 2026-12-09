@@ -16,18 +16,18 @@
     "seed": 1
   },
   {
-    "bracket_name": "Vanderbilt",
-    "espn_id": "238",
-    "displayName": "Vanderbilt Commodores",
-    "location": "Vanderbilt",
-    "region": "South",
-    "seed": 1
-  },
-  {
     "bracket_name": "Duke",
     "espn_id": "150",
     "displayName": "Duke Blue Devils",
     "location": "Duke",
+    "region": "South",
+    "seed": 1
+  },
+  {
+    "bracket_name": "Vanderbilt",
+    "espn_id": "238",
+    "displayName": "Vanderbilt Commodores",
+    "location": "Vanderbilt",
     "region": "Midwest",
     "seed": 1
   },
@@ -72,18 +72,18 @@
     "seed": 3
   },
   {
-    "bracket_name": "Miami",
-    "espn_id": "2390",
-    "displayName": "Miami Hurricanes",
-    "location": "Miami",
-    "region": "West",
-    "seed": 3
-  },
-  {
     "bracket_name": "Texas",
     "espn_id": "251",
     "displayName": "Texas Longhorns",
     "location": "Texas",
+    "region": "West",
+    "seed": 3
+  },
+  {
+    "bracket_name": "Miami",
+    "espn_id": "2390",
+    "displayName": "Miami Hurricanes",
+    "location": "Miami",
     "region": "South",
     "seed": 3
   },
@@ -160,18 +160,18 @@
     "seed": 5
   },
   {
-    "bracket_name": "USC",
-    "espn_id": "30",
-    "displayName": "USC Trojans",
-    "location": "USC",
-    "region": "Midwest",
-    "seed": 6
-  },
-  {
     "bracket_name": "BYU",
     "espn_id": "252",
     "displayName": "BYU Cougars",
     "location": "BYU",
+    "region": "Midwest",
+    "seed": 6
+  },
+  {
+    "bracket_name": "USC",
+    "espn_id": "30",
+    "displayName": "USC Trojans",
+    "location": "USC",
     "region": "South",
     "seed": 6
   },
@@ -184,18 +184,18 @@
     "seed": 6
   },
   {
-    "bracket_name": "Cincinnati",
-    "espn_id": "2132",
-    "displayName": "Cincinnati Bearcats",
-    "location": "Cincinnati",
-    "region": "East",
-    "seed": 6
-  },
-  {
     "bracket_name": "Gonzaga",
     "espn_id": "2250",
     "displayName": "Gonzaga Bulldogs",
     "location": "Gonzaga",
+    "region": "East",
+    "seed": 6
+  },
+  {
+    "bracket_name": "Cincinnati",
+    "espn_id": "2132",
+    "displayName": "Cincinnati Bearcats",
+    "location": "Cincinnati",
     "region": "East",
     "seed": 7
   },
@@ -296,10 +296,10 @@
     "seed": 10
   },
   {
-    "bracket_name": "Ohio State",
-    "espn_id": "194",
-    "displayName": "Ohio State Buckeyes",
-    "location": "Ohio State",
+    "bracket_name": "Arkansas",
+    "espn_id": "8",
+    "displayName": "Arkansas Razorbacks",
+    "location": "Arkansas",
     "region": "South",
     "seed": 10
   },

@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-09T03:07:57.176657+00:00",
+  "generated_at": "2026-12-09T19:35:00.099745+00:00",
   "teams": {
-    "97": {
-      "bracket_name": "Louisville",
-      "region": "Midwest",
-      "seed": 5,
+    "130": {
+      "bracket_name": "Michigan",
+      "region": "East",
+      "seed": 9,
       "adj_em_penalty": 0,
       "players": [],
       "notes": "",
@@ -64,10 +64,10 @@
       "has_override": false,
       "has_news_flag": true
     },
-    "130": {
-      "bracket_name": "Michigan",
-      "region": "East",
-      "seed": 9,
+    "97": {
+      "bracket_name": "Louisville",
+      "region": "Midwest",
+      "seed": 5,
       "adj_em_penalty": 0,
       "players": [],
       "notes": "",
