@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:21:13.688551+00:00",
+  "generated_at": "2026-12-09T03:07:15.120471+00:00",
   "games": {},
   "futures": {
     "new mexico": {
@@ -32,12 +32,12 @@
       "espn_id": "356",
       "markets": {
         "ncaa(b)_-_to_make_the_final_4": {
-          "moneyline": "+144",
-          "implied_pct": 41.0
+          "moneyline": "+134",
+          "implied_pct": 42.7
         },
         "championship": {
-          "moneyline": "+550",
-          "implied_pct": 15.4
+          "moneyline": "+475",
+          "implied_pct": 17.4
         }
       }
     },
@@ -519,23 +519,6 @@
         }
       }
     },
-    "missouri": {
-      "espn_id": "142",
-      "markets": {
-        "ncaa(b)_-_to_make_the_final_4": {
-          "moneyline": "+3200",
-          "implied_pct": 3.0
-        },
-        "southeastern_conference_winner": {
-          "moneyline": "+4400",
-          "implied_pct": 2.2
-        },
-        "championship": {
-          "moneyline": "+15000",
-          "implied_pct": 0.7
-        }
-      }
-    },
     "cincinnati": {
       "espn_id": "2132",
       "markets": {
@@ -550,6 +533,23 @@
         "championship": {
           "moneyline": "+15000",
           "implied_pct": 0.7
+        }
+      }
+    },
+    "tcu": {
+      "espn_id": "2628",
+      "markets": {
+        "ncaa(b)_-_to_make_the_final_4": {
+          "moneyline": "+4200",
+          "implied_pct": 2.3
+        },
+        "big_12_conference_winner": {
+          "moneyline": "+5900",
+          "implied_pct": 1.7
+        },
+        "championship": {
+          "moneyline": "+25000",
+          "implied_pct": 0.4
         }
       }
     },

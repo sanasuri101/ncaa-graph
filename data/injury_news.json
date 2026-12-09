@@ -1,7 +1,26 @@
 {
-  "generated_at": "2026-12-08T17:21:38.544609+00:00",
-  "flagged_teams": 5,
+  "generated_at": "2026-12-09T03:07:57.176011+00:00",
+  "flagged_teams": 4,
   "teams": {
+    "97": {
+      "bracket_name": "Louisville",
+      "region": "Midwest",
+      "seed": 5,
+      "articles": [
+        {
+          "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
+          "description": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
+          "published": "2026-12-05",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
+        },
+        {
+          "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
+          "description": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
+          "published": "2026-12-05",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
+        }
+      ]
+    },
     "130": {
       "bracket_name": "Michigan",
       "region": "East",
@@ -21,22 +40,16 @@
         }
       ]
     },
-    "97": {
-      "bracket_name": "Louisville",
-      "region": "South",
-      "seed": 5,
+    "158": {
+      "bracket_name": "Nebraska",
+      "region": "East",
+      "seed": 4,
       "articles": [
         {
-          "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
-          "description": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
-          "published": "2026-12-05",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
-        },
-        {
-          "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
-          "description": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
-          "published": "2026-12-05",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
+          "headline": "No. 21 Nebraska loses freshman Jacob Lanier to MCL sprain",
+          "description": "Promising freshman Jacob Lanier of No. 21 Nebraska will miss extended time with a sprained MCL in his right knee.",
+          "published": "2026-11-28",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50624161/no-21-nebraska-loses-freshman-jacob-lanier-mcl-sprain"
         }
       ]
     },
@@ -50,44 +63,6 @@
           "description": "Kansas coach Bill Self, 63, said Saturday he will miss the No. 10 Jayhawks' rivalry game against Missouri on Sunday after undergoing another heart procedure, telling reporters that the decision was ma",
           "published": "2026-12-05",
           "url": "https://www.espn.com/mens-college-basketball/story/_/id/50696640/kansas-coach-bill-self-miss-sunday-game-vs-missouri"
-        },
-        {
-          "headline": "Kansas coach Bill Self has heart procedure, will miss Sunday's game vs. Missouri",
-          "description": "Kansas coach Bill Self, 63, said Saturday he will miss the No. 10 Jayhawks' rivalry game against Missouri on Sunday after undergoing another heart procedure, telling reporters that the decision was ma",
-          "published": "2026-12-05",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50696640/kansas-coach-bill-self-miss-sunday-game-vs-missouri"
-        }
-      ]
-    },
-    "142": {
-      "bracket_name": "Missouri",
-      "region": "South",
-      "seed": 10,
-      "articles": [
-        {
-          "headline": "Kansas coach Bill Self has heart procedure, will miss Sunday's game vs. Missouri",
-          "description": "Kansas coach Bill Self, 63, said Saturday he will miss the No. 10 Jayhawks' rivalry game against Missouri on Sunday after undergoing another heart procedure, telling reporters that the decision was ma",
-          "published": "2026-12-05",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50696640/kansas-coach-bill-self-miss-sunday-game-vs-missouri"
-        },
-        {
-          "headline": "Kansas coach Bill Self has heart procedure, will miss Sunday's game vs. Missouri",
-          "description": "Kansas coach Bill Self, 63, said Saturday he will miss the No. 10 Jayhawks' rivalry game against Missouri on Sunday after undergoing another heart procedure, telling reporters that the decision was ma",
-          "published": "2026-12-05",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50696640/kansas-coach-bill-self-miss-sunday-game-vs-missouri"
-        }
-      ]
-    },
-    "158": {
-      "bracket_name": "Nebraska",
-      "region": "Midwest",
-      "seed": 5,
-      "articles": [
-        {
-          "headline": "No. 21 Nebraska loses freshman Jacob Lanier to MCL sprain",
-          "description": "Promising freshman Jacob Lanier of No. 21 Nebraska will miss extended time with a sprained MCL in his right knee.",
-          "published": "2026-11-28",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50624161/no-21-nebraska-loses-freshman-jacob-lanier-mcl-sprain"
         }
       ]
     }
