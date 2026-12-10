@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-09T19:35:00.099745+00:00",
+  "generated_at": "2026-12-10T07:16:04.684750+00:00",
   "teams": {
     "130": {
       "bracket_name": "Michigan",
-      "region": "East",
+      "region": "West",
       "seed": 9,
       "adj_em_penalty": 0,
       "players": [],
@@ -26,20 +26,32 @@
       "has_override": false,
       "has_news_flag": true
     },
-    "2305": {
-      "bracket_name": "Kansas",
-      "region": "South",
-      "seed": 2,
+    "252": {
+      "bracket_name": "BYU",
+      "region": "West",
+      "seed": 7,
       "adj_em_penalty": 0,
       "players": [],
       "notes": "",
       "override_date": "",
       "news_flags": [
         {
-          "headline": "Kansas coach Bill Self has heart procedure, will miss Sunday's game vs. Missouri",
-          "description": "Kansas coach Bill Self, 63, said Saturday he will miss the No. 10 Jayhawks' rivalry game against Missouri on Sunday after undergoing another heart procedure, telling reporters that the decision was ma",
-          "published": "2026-12-05",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50696640/kansas-coach-bill-self-miss-sunday-game-vs-missouri"
+          "headline": "BYU's Collin Chandler expected out 4-6 weeks after wrist surgery",
+          "description": "BYU guard Collin Chandler is expected to miss four to six weeks after undergoing wrist surgery Wednesday.",
+          "published": "2026-12-10",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50737981/byu-collin-chandler-4-6-weeks-wrist-surgery"
+        },
+        {
+          "headline": "BYU's Collin Chandler expected out 4-6 weeks after wrist surgery",
+          "description": "BYU guard Collin Chandler is expected to miss four to six weeks after undergoing wrist surgery Wednesday.",
+          "published": "2026-12-10",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50737981/byu-collin-chandler-4-6-weeks-wrist-surgery"
+        },
+        {
+          "headline": "BYU's Collin Chandler expected out 4-6 weeks after wrist surgery",
+          "description": "BYU guard Collin Chandler is expected to miss four to six weeks after undergoing wrist surgery Wednesday.",
+          "published": "2026-12-10",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50737981/byu-collin-chandler-4-6-weeks-wrist-surgery"
         }
       ],
       "has_override": false,
@@ -59,6 +71,25 @@
           "description": "Promising freshman Jacob Lanier of No. 21 Nebraska will miss extended time with a sprained MCL in his right knee.",
           "published": "2026-11-28",
           "url": "https://www.espn.com/mens-college-basketball/story/_/id/50624161/no-21-nebraska-loses-freshman-jacob-lanier-mcl-sprain"
+        }
+      ],
+      "has_override": false,
+      "has_news_flag": true
+    },
+    "2305": {
+      "bracket_name": "Kansas",
+      "region": "South",
+      "seed": 2,
+      "adj_em_penalty": 0,
+      "players": [],
+      "notes": "",
+      "override_date": "",
+      "news_flags": [
+        {
+          "headline": "Kansas coach Bill Self has heart procedure, will miss Sunday's game vs. Missouri",
+          "description": "Kansas coach Bill Self, 63, said Saturday he will miss the No. 10 Jayhawks' rivalry game against Missouri on Sunday after undergoing another heart procedure, telling reporters that the decision was ma",
+          "published": "2026-12-05",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50696640/kansas-coach-bill-self-miss-sunday-game-vs-missouri"
         }
       ],
       "has_override": false,

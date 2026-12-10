@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:34:20.537731+00:00",
+  "generated_at": "2026-12-10T07:15:33.795158+00:00",
   "games": {},
   "futures": {
     "new mexico": {
@@ -34,10 +34,6 @@
         "ncaa(b)_-_to_make_the_final_4": {
           "moneyline": "+134",
           "implied_pct": 42.7
-        },
-        "big_ten_conference_winner": {
-          "moneyline": "-280",
-          "implied_pct": 73.7
         },
         "championship": {
           "moneyline": "+475",
@@ -153,10 +149,6 @@
         "ncaa(b)_-_to_make_the_final_4": {
           "moneyline": "+420",
           "implied_pct": 19.2
-        },
-        "big_ten_conference_winner": {
-          "moneyline": "+1200",
-          "implied_pct": 7.7
         },
         "championship": {
           "moneyline": "+2000",
@@ -290,10 +282,6 @@
           "moneyline": "+1050",
           "implied_pct": 8.7
         },
-        "big_ten_conference_winner": {
-          "moneyline": "+1425",
-          "implied_pct": 6.6
-        },
         "championship": {
           "moneyline": "+4000",
           "implied_pct": 2.4
@@ -307,10 +295,6 @@
           "moneyline": "+1100",
           "implied_pct": 8.3
         },
-        "big_ten_conference_winner": {
-          "moneyline": "+1950",
-          "implied_pct": 4.9
-        },
         "championship": {
           "moneyline": "+6000",
           "implied_pct": 1.6
@@ -323,10 +307,6 @@
         "ncaa(b)_-_to_make_the_final_4": {
           "moneyline": "+1100",
           "implied_pct": 8.3
-        },
-        "big_ten_conference_winner": {
-          "moneyline": "+1800",
-          "implied_pct": 5.3
         },
         "championship": {
           "moneyline": "+4400",
@@ -375,10 +355,6 @@
           "moneyline": "+1600",
           "implied_pct": 5.9
         },
-        "big_ten_conference_winner": {
-          "moneyline": "+640",
-          "implied_pct": 13.5
-        },
         "championship": {
           "moneyline": "+6000",
           "implied_pct": 1.6
@@ -399,23 +375,6 @@
         "championship": {
           "moneyline": "+10000",
           "implied_pct": 1.0
-        }
-      }
-    },
-    "arkansas": {
-      "espn_id": "8",
-      "markets": {
-        "ncaa(b)_-_to_make_the_final_4": {
-          "moneyline": "+1750",
-          "implied_pct": 5.4
-        },
-        "southeastern_conference_winner": {
-          "moneyline": "+4700",
-          "implied_pct": 2.1
-        },
-        "championship": {
-          "moneyline": "+8000",
-          "implied_pct": 1.2
         }
       }
     },
@@ -517,6 +476,23 @@
         }
       }
     },
+    "west virginia": {
+      "espn_id": "277",
+      "markets": {
+        "ncaa(b)_-_to_make_the_final_4": {
+          "moneyline": "+2800",
+          "implied_pct": 3.4
+        },
+        "big_12_conference_winner": {
+          "moneyline": "+3300",
+          "implied_pct": 2.9
+        },
+        "championship": {
+          "moneyline": "+9000",
+          "implied_pct": 1.1
+        }
+      }
+    },
     "iowa": {
       "espn_id": "2294",
       "markets": {
@@ -524,30 +500,9 @@
           "moneyline": "+3000",
           "implied_pct": 3.2
         },
-        "big_ten_conference_winner": {
-          "moneyline": "+18500",
-          "implied_pct": 0.5
-        },
         "championship": {
           "moneyline": "+15000",
           "implied_pct": 0.7
-        }
-      }
-    },
-    "west virginia": {
-      "espn_id": "277",
-      "markets": {
-        "ncaa(b)_-_to_make_the_final_4": {
-          "moneyline": "+3200",
-          "implied_pct": 3.0
-        },
-        "big_12_conference_winner": {
-          "moneyline": "+3300",
-          "implied_pct": 2.9
-        },
-        "championship": {
-          "moneyline": "+12000",
-          "implied_pct": 0.8
         }
       }
     },
@@ -615,6 +570,23 @@
         }
       }
     },
+    "xavier": {
+      "espn_id": "2752",
+      "markets": {
+        "ncaa(b)_-_to_make_the_final_4": {
+          "moneyline": "+5000",
+          "implied_pct": 2.0
+        },
+        "big_east_conference_winner": {
+          "moneyline": "+2700",
+          "implied_pct": 3.6
+        },
+        "championship": {
+          "moneyline": "+20000",
+          "implied_pct": 0.5
+        }
+      }
+    },
     "marquette": {
       "espn_id": "269",
       "markets": {
@@ -638,10 +610,6 @@
         "ncaa(b)_-_to_make_the_final_4": {
           "moneyline": "+6500",
           "implied_pct": 1.5
-        },
-        "big_ten_conference_winner": {
-          "moneyline": "+4900",
-          "implied_pct": 2.0
         },
         "championship": {
           "moneyline": "+20000",
@@ -753,10 +721,6 @@
         "championship": {
           "moneyline": "+100000",
           "implied_pct": 0.1
-        },
-        "mid-american_conference_winner": {
-          "moneyline": "+180",
-          "implied_pct": 35.7
         }
       }
     },
