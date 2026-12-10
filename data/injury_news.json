@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:16:04.684084+00:00",
+  "generated_at": "2026-12-10T21:33:22.427278+00:00",
   "flagged_teams": 5,
   "teams": {
     "252": {
@@ -9,34 +9,34 @@
       "articles": [
         {
           "headline": "BYU's Collin Chandler expected out 4-6 weeks after wrist surgery",
-          "description": "BYU guard Collin Chandler is expected to miss four to six weeks after undergoing wrist surgery Wednesday.",
+          "description": "BYU guard Collin Chandler is expected to miss four to six weeks after undergoing wrist surgery.",
           "published": "2026-12-10",
           "url": "https://www.espn.com/mens-college-basketball/story/_/id/50737981/byu-collin-chandler-4-6-weeks-wrist-surgery"
         },
         {
           "headline": "BYU's Collin Chandler expected out 4-6 weeks after wrist surgery",
-          "description": "BYU guard Collin Chandler is expected to miss four to six weeks after undergoing wrist surgery Wednesday.",
+          "description": "BYU guard Collin Chandler is expected to miss four to six weeks after undergoing wrist surgery.",
           "published": "2026-12-10",
           "url": "https://www.espn.com/mens-college-basketball/story/_/id/50737981/byu-collin-chandler-4-6-weeks-wrist-surgery"
         },
         {
           "headline": "BYU's Collin Chandler expected out 4-6 weeks after wrist surgery",
-          "description": "BYU guard Collin Chandler is expected to miss four to six weeks after undergoing wrist surgery Wednesday.",
+          "description": "BYU guard Collin Chandler is expected to miss four to six weeks after undergoing wrist surgery.",
           "published": "2026-12-10",
           "url": "https://www.espn.com/mens-college-basketball/story/_/id/50737981/byu-collin-chandler-4-6-weeks-wrist-surgery"
         },
         {
           "headline": "BYU's Collin Chandler expected out 4-6 weeks after wrist surgery",
-          "description": "BYU guard Collin Chandler is expected to miss four to six weeks after undergoing wrist surgery Wednesday.",
+          "description": "BYU guard Collin Chandler is expected to miss four to six weeks after undergoing wrist surgery.",
           "published": "2026-12-10",
           "url": "https://www.espn.com/mens-college-basketball/story/_/id/50737981/byu-collin-chandler-4-6-weeks-wrist-surgery"
         }
       ]
     },
-    "130": {
-      "bracket_name": "Michigan",
-      "region": "West",
-      "seed": 9,
+    "97": {
+      "bracket_name": "Louisville",
+      "region": "Midwest",
+      "seed": 5,
       "articles": [
         {
           "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
@@ -52,10 +52,10 @@
         }
       ]
     },
-    "97": {
-      "bracket_name": "Louisville",
-      "region": "Midwest",
-      "seed": 5,
+    "130": {
+      "bracket_name": "Michigan",
+      "region": "West",
+      "seed": 9,
       "articles": [
         {
           "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
