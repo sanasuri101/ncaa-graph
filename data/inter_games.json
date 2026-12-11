@@ -1200,21 +1200,6 @@
     "venue": "Fifth Third Arena (OH)"
   },
   {
-    "id": "401921811",
-    "date": "2026-11-21",
-    "name": "Queens University Royals at LSU Tigers",
-    "team1_id": "99",
-    "team1_name": "LSU Tigers",
-    "team1_score": "106",
-    "team1_winner": true,
-    "team2_id": "2511",
-    "team2_name": "Queens University Royals",
-    "team2_score": "75",
-    "team2_winner": false,
-    "neutral": false,
-    "venue": "Pete Maravich Assembly Center"
-  },
-  {
     "id": "401916313",
     "date": "2026-11-03",
     "name": "Ohio State Buckeyes at BYU Cougars",
@@ -1288,6 +1273,21 @@
     "team2_winner": true,
     "neutral": true,
     "venue": "Lahaina Civic Center"
+  },
+  {
+    "id": "401921811",
+    "date": "2026-11-21",
+    "name": "Queens University Royals at LSU Tigers",
+    "team1_id": "99",
+    "team1_name": "LSU Tigers",
+    "team1_score": "106",
+    "team1_winner": true,
+    "team2_id": "2511",
+    "team2_name": "Queens University Royals",
+    "team2_score": "75",
+    "team2_winner": false,
+    "neutral": false,
+    "venue": "Pete Maravich Assembly Center"
   },
   {
     "id": "401920512",
