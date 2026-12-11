@@ -675,6 +675,36 @@
     "venue": "PeoplesBank Arena"
   },
   {
+    "id": "401920529",
+    "date": "2026-11-26",
+    "name": "Tennessee Volunteers at Iowa State Cyclones",
+    "team1_id": "66",
+    "team1_name": "Iowa State Cyclones",
+    "team1_score": "64",
+    "team1_winner": false,
+    "team2_id": "2633",
+    "team2_name": "Tennessee Volunteers",
+    "team2_score": "75",
+    "team2_winner": true,
+    "neutral": true,
+    "venue": "Michelob ULTRA Arena"
+  },
+  {
+    "id": "401909778",
+    "date": "2026-12-11",
+    "name": "Iowa State Cyclones at Iowa Hawkeyes",
+    "team1_id": "2294",
+    "team1_name": "Iowa Hawkeyes",
+    "team1_score": "61",
+    "team1_winner": false,
+    "team2_id": "66",
+    "team2_name": "Iowa State Cyclones",
+    "team2_score": "73",
+    "team2_winner": true,
+    "neutral": false,
+    "venue": "Carver-Hawkeye Arena"
+  },
+  {
     "id": "401921133",
     "date": "2026-11-06",
     "name": "Bethune-Cookman Wildcats at Texas Tech Red Raiders",
@@ -763,21 +793,6 @@
     "team2_winner": true,
     "neutral": false,
     "venue": "Carver-Hawkeye Arena"
-  },
-  {
-    "id": "401920529",
-    "date": "2026-11-26",
-    "name": "Tennessee Volunteers at Iowa State Cyclones",
-    "team1_id": "66",
-    "team1_name": "Iowa State Cyclones",
-    "team1_score": "64",
-    "team1_winner": false,
-    "team2_id": "2633",
-    "team2_name": "Tennessee Volunteers",
-    "team2_score": "75",
-    "team2_winner": true,
-    "neutral": true,
-    "venue": "Michelob ULTRA Arena"
   },
   {
     "id": "401909532",
@@ -1185,6 +1200,21 @@
     "venue": "Fifth Third Arena (OH)"
   },
   {
+    "id": "401921811",
+    "date": "2026-11-21",
+    "name": "Queens University Royals at LSU Tigers",
+    "team1_id": "99",
+    "team1_name": "LSU Tigers",
+    "team1_score": "106",
+    "team1_winner": true,
+    "team2_id": "2511",
+    "team2_name": "Queens University Royals",
+    "team2_score": "75",
+    "team2_winner": false,
+    "neutral": false,
+    "venue": "Pete Maravich Assembly Center"
+  },
+  {
     "id": "401916313",
     "date": "2026-11-03",
     "name": "Ohio State Buckeyes at BYU Cougars",
@@ -1258,21 +1288,6 @@
     "team2_winner": true,
     "neutral": true,
     "venue": "Lahaina Civic Center"
-  },
-  {
-    "id": "401921811",
-    "date": "2026-11-21",
-    "name": "Queens University Royals at LSU Tigers",
-    "team1_id": "99",
-    "team1_name": "LSU Tigers",
-    "team1_score": "106",
-    "team1_winner": true,
-    "team2_id": "2511",
-    "team2_name": "Queens University Royals",
-    "team2_score": "75",
-    "team2_winner": false,
-    "neutral": false,
-    "venue": "Pete Maravich Assembly Center"
   },
   {
     "id": "401920512",
@@ -1455,21 +1470,6 @@
     "venue": "Foster Pavilion"
   },
   {
-    "id": "401909493",
-    "date": "2026-11-15",
-    "name": "Creighton Bluejays at Iowa Hawkeyes",
-    "team1_id": "2294",
-    "team1_name": "Iowa Hawkeyes",
-    "team1_score": "69",
-    "team1_winner": false,
-    "team2_id": "156",
-    "team2_name": "Creighton Bluejays",
-    "team2_score": "70",
-    "team2_winner": true,
-    "neutral": true,
-    "venue": "Casey's Center"
-  },
-  {
     "id": "401909545",
     "date": "2026-11-21",
     "name": "Iowa Hawkeyes at Xavier Musketeers",
@@ -1498,6 +1498,21 @@
     "team2_winner": false,
     "neutral": true,
     "venue": "T-Mobile Arena"
+  },
+  {
+    "id": "401917916",
+    "date": "2026-11-14",
+    "name": "Central Arkansas Bears at Arkansas Razorbacks",
+    "team1_id": "8",
+    "team1_name": "Arkansas Razorbacks",
+    "team1_score": "79",
+    "team1_winner": true,
+    "team2_id": "2110",
+    "team2_name": "Central Arkansas Bears",
+    "team2_score": "66",
+    "team2_winner": false,
+    "neutral": false,
+    "venue": "Bud Walton Arena"
   },
   {
     "id": "401919031",
@@ -1665,21 +1680,6 @@
     "venue": "Rupp Arena"
   },
   {
-    "id": "401917916",
-    "date": "2026-11-14",
-    "name": "Central Arkansas Bears at Arkansas Razorbacks",
-    "team1_id": "8",
-    "team1_name": "Arkansas Razorbacks",
-    "team1_score": "79",
-    "team1_winner": true,
-    "team2_id": "2110",
-    "team2_name": "Central Arkansas Bears",
-    "team2_score": "66",
-    "team2_winner": false,
-    "neutral": false,
-    "venue": "Bud Walton Arena"
-  },
-  {
     "id": "401921180",
     "date": "2026-11-09",
     "name": "Howard Bison at Pennsylvania Quakers",
@@ -1738,5 +1738,20 @@
     "team2_winner": false,
     "neutral": false,
     "venue": "CHI Health Center Omaha"
+  },
+  {
+    "id": "401909493",
+    "date": "2026-11-15",
+    "name": "Creighton Bluejays at Iowa Hawkeyes",
+    "team1_id": "2294",
+    "team1_name": "Iowa Hawkeyes",
+    "team1_score": "69",
+    "team1_winner": false,
+    "team2_id": "156",
+    "team2_name": "Creighton Bluejays",
+    "team2_score": "70",
+    "team2_winner": true,
+    "neutral": true,
+    "venue": "Casey's Center"
   }
 ]

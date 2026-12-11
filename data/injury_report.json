@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:33:22.428005+00:00",
+  "generated_at": "2026-12-11T08:47:21.123559+00:00",
   "teams": {
     "97": {
       "bracket_name": "Louisville",
@@ -21,6 +21,25 @@
           "description": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
           "published": "2026-12-05",
           "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
+        }
+      ],
+      "has_override": false,
+      "has_news_flag": true
+    },
+    "158": {
+      "bracket_name": "Nebraska",
+      "region": "East",
+      "seed": 4,
+      "adj_em_penalty": 0,
+      "players": [],
+      "notes": "",
+      "override_date": "",
+      "news_flags": [
+        {
+          "headline": "No. 21 Nebraska loses freshman Jacob Lanier to MCL sprain",
+          "description": "Promising freshman Jacob Lanier of No. 21 Nebraska will miss extended time with a sprained MCL in his right knee.",
+          "published": "2026-11-28",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50624161/no-21-nebraska-loses-freshman-jacob-lanier-mcl-sprain"
         }
       ],
       "has_override": false,
@@ -72,7 +91,7 @@
     },
     "252": {
       "bracket_name": "BYU",
-      "region": "West",
+      "region": "South",
       "seed": 7,
       "adj_em_penalty": 0,
       "players": [],
@@ -84,37 +103,6 @@
           "description": "BYU guard Collin Chandler is expected to miss four to six weeks after undergoing wrist surgery.",
           "published": "2026-12-10",
           "url": "https://www.espn.com/mens-college-basketball/story/_/id/50737981/byu-collin-chandler-4-6-weeks-wrist-surgery"
-        },
-        {
-          "headline": "BYU's Collin Chandler expected out 4-6 weeks after wrist surgery",
-          "description": "BYU guard Collin Chandler is expected to miss four to six weeks after undergoing wrist surgery.",
-          "published": "2026-12-10",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50737981/byu-collin-chandler-4-6-weeks-wrist-surgery"
-        },
-        {
-          "headline": "BYU's Collin Chandler expected out 4-6 weeks after wrist surgery",
-          "description": "BYU guard Collin Chandler is expected to miss four to six weeks after undergoing wrist surgery.",
-          "published": "2026-12-10",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50737981/byu-collin-chandler-4-6-weeks-wrist-surgery"
-        }
-      ],
-      "has_override": false,
-      "has_news_flag": true
-    },
-    "158": {
-      "bracket_name": "Nebraska",
-      "region": "East",
-      "seed": 4,
-      "adj_em_penalty": 0,
-      "players": [],
-      "notes": "",
-      "override_date": "",
-      "news_flags": [
-        {
-          "headline": "No. 21 Nebraska loses freshman Jacob Lanier to MCL sprain",
-          "description": "Promising freshman Jacob Lanier of No. 21 Nebraska will miss extended time with a sprained MCL in his right knee.",
-          "published": "2026-11-28",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50624161/no-21-nebraska-loses-freshman-jacob-lanier-mcl-sprain"
         }
       ],
       "has_override": false,

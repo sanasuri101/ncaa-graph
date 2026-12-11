@@ -96,11 +96,19 @@
     "seed": 3
   },
   {
+    "bracket_name": "Iowa State",
+    "espn_id": "66",
+    "displayName": "Iowa State Cyclones",
+    "location": "Iowa State",
+    "region": "Midwest",
+    "seed": 4
+  },
+  {
     "bracket_name": "Texas Tech",
     "espn_id": "2641",
     "displayName": "Texas Tech Red Raiders",
     "location": "Texas Tech",
-    "region": "Midwest",
+    "region": "South",
     "seed": 4
   },
   {
@@ -108,14 +116,6 @@
     "espn_id": "84",
     "displayName": "Indiana Hoosiers",
     "location": "Indiana",
-    "region": "South",
-    "seed": 4
-  },
-  {
-    "bracket_name": "Iowa State",
-    "espn_id": "66",
-    "displayName": "Iowa State Cyclones",
-    "location": "Iowa State",
     "region": "West",
     "seed": 4
   },
@@ -200,18 +200,18 @@
     "seed": 7
   },
   {
-    "bracket_name": "BYU",
-    "espn_id": "252",
-    "displayName": "BYU Cougars",
-    "location": "BYU",
-    "region": "West",
-    "seed": 7
-  },
-  {
     "bracket_name": "LSU",
     "espn_id": "99",
     "displayName": "LSU Tigers",
     "location": "LSU",
+    "region": "West",
+    "seed": 7
+  },
+  {
+    "bracket_name": "BYU",
+    "espn_id": "252",
+    "displayName": "BYU Cougars",
+    "location": "BYU",
     "region": "South",
     "seed": 7
   },
@@ -280,26 +280,26 @@
     "seed": 9
   },
   {
-    "bracket_name": "Iowa",
-    "espn_id": "2294",
-    "displayName": "Iowa Hawkeyes",
-    "location": "Iowa",
-    "region": "Midwest",
-    "seed": 9
-  },
-  {
     "bracket_name": "Xavier",
     "espn_id": "2752",
     "displayName": "Xavier Musketeers",
     "location": "Xavier",
     "region": "Midwest",
-    "seed": 10
+    "seed": 9
   },
   {
     "bracket_name": "TCU",
     "espn_id": "2628",
     "displayName": "TCU Horned Frogs",
     "location": "TCU",
+    "region": "Midwest",
+    "seed": 10
+  },
+  {
+    "bracket_name": "Arkansas",
+    "espn_id": "8",
+    "displayName": "Arkansas Razorbacks",
+    "location": "Arkansas",
     "region": "South",
     "seed": 10
   },

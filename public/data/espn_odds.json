@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:32:41.556559+00:00",
+  "generated_at": "2026-12-11T08:46:51.851683+00:00",
   "games": {},
   "futures": {
     "new mexico": {
@@ -378,6 +378,23 @@
         }
       }
     },
+    "arkansas": {
+      "espn_id": "8",
+      "markets": {
+        "ncaa(b)_-_to_make_the_final_4": {
+          "moneyline": "+1750",
+          "implied_pct": 5.4
+        },
+        "southeastern_conference_winner": {
+          "moneyline": "+4700",
+          "implied_pct": 2.1
+        },
+        "championship": {
+          "moneyline": "+8000",
+          "implied_pct": 1.2
+        }
+      }
+    },
     "tennessee": {
       "espn_id": "2633",
       "markets": {
@@ -490,19 +507,6 @@
         "championship": {
           "moneyline": "+9000",
           "implied_pct": 1.1
-        }
-      }
-    },
-    "iowa": {
-      "espn_id": "2294",
-      "markets": {
-        "ncaa(b)_-_to_make_the_final_4": {
-          "moneyline": "+3000",
-          "implied_pct": 3.2
-        },
-        "championship": {
-          "moneyline": "+15000",
-          "implied_pct": 0.7
         }
       }
     },
