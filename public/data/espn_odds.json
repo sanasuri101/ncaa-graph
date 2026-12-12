@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:00:26.385635+00:00",
+  "generated_at": "2026-12-12T21:11:37.648154+00:00",
   "games": {},
   "futures": {
     "new mexico": {
@@ -36,8 +36,8 @@
           "implied_pct": 42.7
         },
         "championship": {
-          "moneyline": "+475",
-          "implied_pct": 17.4
+          "moneyline": "+300",
+          "implied_pct": 25.0
         }
       }
     },
@@ -53,8 +53,8 @@
           "implied_pct": 43.1
         },
         "championship": {
-          "moneyline": "+750",
-          "implied_pct": 11.8
+          "moneyline": "+700",
+          "implied_pct": 12.5
         }
       }
     },
@@ -70,8 +70,8 @@
           "implied_pct": 44.2
         },
         "championship": {
-          "moneyline": "+900",
-          "implied_pct": 10.0
+          "moneyline": "+1000",
+          "implied_pct": 9.1
         }
       }
     },
@@ -87,8 +87,8 @@
           "implied_pct": 29.0
         },
         "championship": {
-          "moneyline": "+1000",
-          "implied_pct": 9.1
+          "moneyline": "+1200",
+          "implied_pct": 7.7
         }
       }
     },
@@ -104,8 +104,8 @@
           "implied_pct": 27.0
         },
         "championship": {
-          "moneyline": "+1300",
-          "implied_pct": 7.1
+          "moneyline": "+1100",
+          "implied_pct": 8.3
         }
       }
     },

@@ -112,10 +112,10 @@
     "seed": 4
   },
   {
-    "bracket_name": "Indiana",
-    "espn_id": "84",
-    "displayName": "Indiana Hoosiers",
-    "location": "Indiana",
+    "bracket_name": "Michigan St",
+    "espn_id": "127",
+    "displayName": "Michigan State Spartans",
+    "location": "Michigan State",
     "region": "West",
     "seed": 4
   },
@@ -128,10 +128,10 @@
     "seed": 4
   },
   {
-    "bracket_name": "Michigan St",
-    "espn_id": "127",
-    "displayName": "Michigan State Spartans",
-    "location": "Michigan State",
+    "bracket_name": "Indiana",
+    "espn_id": "84",
+    "displayName": "Indiana Hoosiers",
+    "location": "Indiana",
     "region": "East",
     "seed": 5
   },
@@ -192,10 +192,10 @@
     "seed": 6
   },
   {
-    "bracket_name": "Cincinnati",
-    "espn_id": "2132",
-    "displayName": "Cincinnati Bearcats",
-    "location": "Cincinnati",
+    "bracket_name": "BYU",
+    "espn_id": "252",
+    "displayName": "BYU Cougars",
+    "location": "BYU",
     "region": "East",
     "seed": 7
   },
@@ -208,10 +208,10 @@
     "seed": 7
   },
   {
-    "bracket_name": "BYU",
-    "espn_id": "252",
-    "displayName": "BYU Cougars",
-    "location": "BYU",
+    "bracket_name": "Cincinnati",
+    "espn_id": "2132",
+    "displayName": "Cincinnati Bearcats",
+    "location": "Cincinnati",
     "region": "South",
     "seed": 7
   },
@@ -408,18 +408,18 @@
     "seed": 13
   },
   {
-    "bracket_name": "James Madison",
-    "espn_id": "256",
-    "displayName": "James Madison Dukes",
-    "location": "James Madison",
-    "region": "Midwest",
-    "seed": 13
-  },
-  {
     "bracket_name": "C Arkansas",
     "espn_id": "2110",
     "displayName": "Central Arkansas Bears",
     "location": "Central Arkansas",
+    "region": "Midwest",
+    "seed": 13
+  },
+  {
+    "bracket_name": "James Madison",
+    "espn_id": "256",
+    "displayName": "James Madison Dukes",
+    "location": "James Madison",
     "region": "Midwest",
     "seed": 14
   },
