@@ -1,7 +1,26 @@
 {
-  "generated_at": "2026-12-12T21:12:09.628856+00:00",
+  "generated_at": "2026-12-13T07:15:01.331181+00:00",
   "flagged_teams": 5,
   "teams": {
+    "130": {
+      "bracket_name": "Michigan",
+      "region": "East",
+      "seed": 8,
+      "articles": [
+        {
+          "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
+          "description": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
+          "published": "2026-12-05",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
+        },
+        {
+          "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
+          "description": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
+          "published": "2026-12-05",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
+        }
+      ]
+    },
     "97": {
       "bracket_name": "Louisville",
       "region": "Midwest",
@@ -21,28 +40,9 @@
         }
       ]
     },
-    "130": {
-      "bracket_name": "Michigan",
-      "region": "East",
-      "seed": 9,
-      "articles": [
-        {
-          "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
-          "description": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
-          "published": "2026-12-05",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
-        },
-        {
-          "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
-          "description": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
-          "published": "2026-12-05",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
-        }
-      ]
-    },
     "158": {
       "bracket_name": "Nebraska",
-      "region": "East",
+      "region": "West",
       "seed": 4,
       "articles": [
         {
@@ -55,7 +55,7 @@
     },
     "2305": {
       "bracket_name": "Kansas",
-      "region": "South",
+      "region": "West",
       "seed": 2,
       "articles": [
         {
