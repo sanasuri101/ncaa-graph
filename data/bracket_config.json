@@ -102,18 +102,18 @@
       "seed": 3
     },
     {
-      "bracket_name": "Texas Tech",
-      "espn_id": "2641",
-      "displayName": "Texas Tech Red Raiders",
-      "location": "Texas Tech",
-      "region": "Midwest",
-      "seed": 4
-    },
-    {
       "bracket_name": "Iowa State",
       "espn_id": "66",
       "displayName": "Iowa State Cyclones",
       "location": "Iowa State",
+      "region": "Midwest",
+      "seed": 4
+    },
+    {
+      "bracket_name": "Texas Tech",
+      "espn_id": "2641",
+      "displayName": "Texas Tech Red Raiders",
+      "location": "Texas Tech",
       "region": "South",
       "seed": 4
     },
@@ -182,18 +182,18 @@
       "seed": 6
     },
     {
-      "bracket_name": "Utah State",
-      "espn_id": "328",
-      "displayName": "Utah State Aggies",
-      "location": "Utah State",
-      "region": "West",
-      "seed": 6
-    },
-    {
       "bracket_name": "Gonzaga",
       "espn_id": "2250",
       "displayName": "Gonzaga Bulldogs",
       "location": "Gonzaga",
+      "region": "West",
+      "seed": 6
+    },
+    {
+      "bracket_name": "Utah State",
+      "espn_id": "328",
+      "displayName": "Utah State Aggies",
+      "location": "Utah State",
       "region": "East",
       "seed": 6
     },
@@ -318,18 +318,18 @@
       "seed": 10
     },
     {
-      "bracket_name": "VCU",
-      "espn_id": "2670",
-      "displayName": "VCU Rams",
-      "location": "VCU",
-      "region": "East",
-      "seed": 10
-    },
-    {
       "bracket_name": "Murray St",
       "espn_id": "93",
       "displayName": "Murray State Racers",
       "location": "Murray State",
+      "region": "East",
+      "seed": 10
+    },
+    {
+      "bracket_name": "Saint Louis",
+      "espn_id": "139",
+      "displayName": "Saint Louis Billikens",
+      "location": "Saint Louis",
       "region": "East",
       "seed": 11
     },
