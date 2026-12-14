@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T20:32:13.005239+00:00",
+  "generated_at": "2026-12-14T07:18:28.604543+00:00",
   "games": {},
   "futures": {
     "new mexico": {
@@ -36,8 +36,8 @@
           "implied_pct": 42.7
         },
         "championship": {
-          "moneyline": "+300",
-          "implied_pct": 25.0
+          "moneyline": "+270",
+          "implied_pct": 27.0
         }
       }
     },
@@ -53,8 +53,8 @@
           "implied_pct": 43.1
         },
         "championship": {
-          "moneyline": "+680",
-          "implied_pct": 12.8
+          "moneyline": "+800",
+          "implied_pct": 11.1
         }
       }
     },
@@ -70,8 +70,8 @@
           "implied_pct": 44.2
         },
         "championship": {
-          "moneyline": "+1000",
-          "implied_pct": 9.1
+          "moneyline": "+900",
+          "implied_pct": 10.0
         }
       }
     },
@@ -104,8 +104,8 @@
           "implied_pct": 27.0
         },
         "championship": {
-          "moneyline": "+1150",
-          "implied_pct": 8.0
+          "moneyline": "+1400",
+          "implied_pct": 6.7
         }
       }
     },
@@ -121,8 +121,8 @@
           "implied_pct": 38.2
         },
         "championship": {
-          "moneyline": "+1500",
-          "implied_pct": 6.2
+          "moneyline": "+1600",
+          "implied_pct": 5.9
         }
       }
     },
@@ -151,8 +151,8 @@
           "implied_pct": 19.2
         },
         "championship": {
-          "moneyline": "+2100",
-          "implied_pct": 4.5
+          "moneyline": "+2500",
+          "implied_pct": 3.8
         }
       }
     },
@@ -168,8 +168,8 @@
           "implied_pct": 15.2
         },
         "championship": {
-          "moneyline": "+1950",
-          "implied_pct": 4.9
+          "moneyline": "+1700",
+          "implied_pct": 5.6
         }
       }
     },
@@ -185,8 +185,25 @@
           "implied_pct": 23.8
         },
         "championship": {
-          "moneyline": "+2300",
-          "implied_pct": 4.2
+          "moneyline": "+2500",
+          "implied_pct": 3.8
+        }
+      }
+    },
+    "lsu": {
+      "espn_id": "99",
+      "markets": {
+        "ncaa(b)_-_to_make_the_final_4": {
+          "moneyline": "+600",
+          "implied_pct": 14.3
+        },
+        "southeastern_conference_winner": {
+          "moneyline": "+1300",
+          "implied_pct": 7.1
+        },
+        "championship": {
+          "moneyline": "+2800",
+          "implied_pct": 3.4
         }
       }
     },
@@ -275,6 +292,19 @@
         }
       }
     },
+    "usc": {
+      "espn_id": "30",
+      "markets": {
+        "ncaa(b)_-_to_make_the_final_4": {
+          "moneyline": "+900",
+          "implied_pct": 10.0
+        },
+        "championship": {
+          "moneyline": "+5000",
+          "implied_pct": 2.0
+        }
+      }
+    },
     "ucla": {
       "espn_id": "26",
       "markets": {
@@ -283,8 +313,8 @@
           "implied_pct": 8.7
         },
         "championship": {
-          "moneyline": "+4000",
-          "implied_pct": 2.4
+          "moneyline": "+5000",
+          "implied_pct": 2.0
         }
       }
     },
@@ -301,36 +331,6 @@
         }
       }
     },
-    "usc": {
-      "espn_id": "30",
-      "markets": {
-        "ncaa(b)_-_to_make_the_final_4": {
-          "moneyline": "+1100",
-          "implied_pct": 8.3
-        },
-        "championship": {
-          "moneyline": "+4400",
-          "implied_pct": 2.2
-        }
-      }
-    },
-    "lsu": {
-      "espn_id": "99",
-      "markets": {
-        "ncaa(b)_-_to_make_the_final_4": {
-          "moneyline": "+1200",
-          "implied_pct": 7.7
-        },
-        "southeastern_conference_winner": {
-          "moneyline": "+1600",
-          "implied_pct": 5.9
-        },
-        "championship": {
-          "moneyline": "+5000",
-          "implied_pct": 2.0
-        }
-      }
-    },
     "iowa state": {
       "espn_id": "66",
       "markets": {
@@ -343,8 +343,8 @@
           "implied_pct": 7.0
         },
         "championship": {
-          "moneyline": "+4800",
-          "implied_pct": 2.0
+          "moneyline": "+6500",
+          "implied_pct": 1.5
         }
       }
     },
@@ -356,8 +356,8 @@
           "implied_pct": 5.9
         },
         "championship": {
-          "moneyline": "+5800",
-          "implied_pct": 1.7
+          "moneyline": "+5000",
+          "implied_pct": 2.0
         }
       }
     },
@@ -375,6 +375,23 @@
         "championship": {
           "moneyline": "+10000",
           "implied_pct": 1.0
+        }
+      }
+    },
+    "arkansas": {
+      "espn_id": "8",
+      "markets": {
+        "ncaa(b)_-_to_make_the_final_4": {
+          "moneyline": "+1750",
+          "implied_pct": 5.4
+        },
+        "southeastern_conference_winner": {
+          "moneyline": "+4700",
+          "implied_pct": 2.1
+        },
+        "championship": {
+          "moneyline": "+9400",
+          "implied_pct": 1.1
         }
       }
     },
@@ -490,19 +507,6 @@
         "championship": {
           "moneyline": "+9000",
           "implied_pct": 1.1
-        }
-      }
-    },
-    "iowa": {
-      "espn_id": "2294",
-      "markets": {
-        "ncaa(b)_-_to_make_the_final_4": {
-          "moneyline": "+3000",
-          "implied_pct": 3.2
-        },
-        "championship": {
-          "moneyline": "+15000",
-          "implied_pct": 0.7
         }
       }
     },
