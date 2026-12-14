@@ -8610,6 +8610,21 @@
     "venue": "Moby Arena"
   },
   {
+    "id": "401922235",
+    "date": "2026-12-14",
+    "name": "Queens University Royals at Sacred Heart Pioneers",
+    "team1_id": "2529",
+    "team1_name": "Sacred Heart Pioneers",
+    "team1_score": "85",
+    "team1_winner": false,
+    "team2_id": "2511",
+    "team2_name": "Queens University Royals",
+    "team2_score": "89",
+    "team2_winner": true,
+    "neutral": false,
+    "venue": "William H. Pitt Center"
+  },
+  {
     "id": "401920769",
     "date": "2026-11-03",
     "name": "Colgate Raiders at Washington Huskies",
