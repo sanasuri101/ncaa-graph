@@ -600,21 +600,6 @@
     "venue": "Toyota Center (Houston)"
   },
   {
-    "id": "401920680",
-    "date": "2026-11-12",
-    "name": "Colgate Raiders at St. John's Red Storm",
-    "team1_id": "2599",
-    "team1_name": "St. John's Red Storm",
-    "team1_score": "90",
-    "team1_winner": true,
-    "team2_id": "2142",
-    "team2_name": "Colgate Raiders",
-    "team2_score": "59",
-    "team2_winner": false,
-    "neutral": false,
-    "venue": "Carnesecca Arena"
-  },
-  {
     "id": "401920682",
     "date": "2026-11-19",
     "name": "Siena Saints at St. John's Red Storm",
@@ -1110,21 +1095,6 @@
     "venue": "Little Caesars Arena"
   },
   {
-    "id": "401906762",
-    "date": "2026-11-25",
-    "name": "Baylor Bears at Alabama Crimson Tide",
-    "team1_id": "333",
-    "team1_name": "Alabama Crimson Tide",
-    "team1_score": "63",
-    "team1_winner": false,
-    "team2_id": "239",
-    "team2_name": "Baylor Bears",
-    "team2_score": "68",
-    "team2_winner": true,
-    "neutral": true,
-    "venue": "T-Mobile Arena"
-  },
-  {
     "id": "401921689",
     "date": "2026-11-14",
     "name": "LSU Tigers at Gonzaga Bulldogs",
@@ -1153,6 +1123,21 @@
     "team2_winner": false,
     "neutral": false,
     "venue": "Pete Maravich Assembly Center"
+  },
+  {
+    "id": "401906762",
+    "date": "2026-11-25",
+    "name": "Baylor Bears at Alabama Crimson Tide",
+    "team1_id": "333",
+    "team1_name": "Alabama Crimson Tide",
+    "team1_score": "63",
+    "team1_winner": false,
+    "team2_id": "239",
+    "team2_name": "Baylor Bears",
+    "team2_score": "68",
+    "team2_winner": true,
+    "neutral": true,
+    "venue": "T-Mobile Arena"
   },
   {
     "id": "401925879",
@@ -1365,6 +1350,51 @@
     "venue": "Michelob ULTRA Arena"
   },
   {
+    "id": "401909524",
+    "date": "2026-11-12",
+    "name": "Marquette Golden Eagles at Michigan Wolverines",
+    "team1_id": "130",
+    "team1_name": "Michigan Wolverines",
+    "team1_score": "84",
+    "team1_winner": true,
+    "team2_id": "269",
+    "team2_name": "Marquette Golden Eagles",
+    "team2_score": "70",
+    "team2_winner": false,
+    "neutral": false,
+    "venue": "Crisler Center"
+  },
+  {
+    "id": "401909525",
+    "date": "2026-11-15",
+    "name": "Marquette Golden Eagles at Missouri Tigers",
+    "team1_id": "142",
+    "team1_name": "Missouri Tigers",
+    "team1_score": "69",
+    "team1_winner": true,
+    "team2_id": "269",
+    "team2_name": "Marquette Golden Eagles",
+    "team2_score": "64",
+    "team2_winner": false,
+    "neutral": true,
+    "venue": "United Center"
+  },
+  {
+    "id": "401912207",
+    "date": "2026-11-03",
+    "name": "American University Eagles at Cincinnati Bearcats",
+    "team1_id": "2132",
+    "team1_name": "Cincinnati Bearcats",
+    "team1_score": "79",
+    "team1_winner": true,
+    "team2_id": "44",
+    "team2_name": "American University Eagles",
+    "team2_score": "53",
+    "team2_winner": false,
+    "neutral": false,
+    "venue": "Fifth Third Arena (OH)"
+  },
+  {
     "id": "401916305",
     "date": "2026-11-10",
     "name": "Minnesota Golden Gophers at Cincinnati Bearcats",
@@ -1423,36 +1453,6 @@
     "team2_winner": false,
     "neutral": false,
     "venue": "Fifth Third Arena (OH)"
-  },
-  {
-    "id": "401909524",
-    "date": "2026-11-12",
-    "name": "Marquette Golden Eagles at Michigan Wolverines",
-    "team1_id": "130",
-    "team1_name": "Michigan Wolverines",
-    "team1_score": "84",
-    "team1_winner": true,
-    "team2_id": "269",
-    "team2_name": "Marquette Golden Eagles",
-    "team2_score": "70",
-    "team2_winner": false,
-    "neutral": false,
-    "venue": "Crisler Center"
-  },
-  {
-    "id": "401909525",
-    "date": "2026-11-15",
-    "name": "Marquette Golden Eagles at Missouri Tigers",
-    "team1_id": "142",
-    "team1_name": "Missouri Tigers",
-    "team1_score": "69",
-    "team1_winner": true,
-    "team2_id": "269",
-    "team2_name": "Marquette Golden Eagles",
-    "team2_score": "64",
-    "team2_winner": false,
-    "neutral": true,
-    "venue": "United Center"
   },
   {
     "id": "401917914",
@@ -1545,21 +1545,6 @@
     "venue": "Gallagher-Iba Arena"
   },
   {
-    "id": "401906854",
-    "date": "2026-12-02",
-    "name": "Florida State Seminoles at Tennessee Volunteers",
-    "team1_id": "2633",
-    "team1_name": "Tennessee Volunteers",
-    "team1_score": "87",
-    "team1_winner": true,
-    "team2_id": "52",
-    "team2_name": "Florida State Seminoles",
-    "team2_score": "75",
-    "team2_winner": false,
-    "neutral": false,
-    "venue": "Food City Center"
-  },
-  {
     "id": "401920542",
     "date": "2026-11-27",
     "name": "TCU Horned Frogs at Baylor Bears",
@@ -1588,6 +1573,21 @@
     "team2_winner": false,
     "neutral": false,
     "venue": "Foster Pavilion"
+  },
+  {
+    "id": "401906854",
+    "date": "2026-12-02",
+    "name": "Florida State Seminoles at Tennessee Volunteers",
+    "team1_id": "2633",
+    "team1_name": "Tennessee Volunteers",
+    "team1_score": "87",
+    "team1_winner": true,
+    "team2_id": "52",
+    "team2_name": "Florida State Seminoles",
+    "team2_score": "75",
+    "team2_winner": false,
+    "neutral": false,
+    "venue": "Food City Center"
   },
   {
     "id": "401917916",
@@ -1843,6 +1843,21 @@
     "team2_winner": true,
     "neutral": false,
     "venue": "Brooklyn Athletic Center"
+  },
+  {
+    "id": "401912214",
+    "date": "2026-11-28",
+    "name": "UMass Lowell River Hawks at American University Eagles",
+    "team1_id": "44",
+    "team1_name": "American University Eagles",
+    "team1_score": "60",
+    "team1_winner": false,
+    "team2_id": "2349",
+    "team2_name": "UMass Lowell River Hawks",
+    "team2_score": "63",
+    "team2_winner": true,
+    "neutral": false,
+    "venue": "Bender Arena"
   },
   {
     "id": "401909494",

@@ -160,18 +160,18 @@
     "seed": 5
   },
   {
-    "bracket_name": "Alabama",
-    "espn_id": "333",
-    "displayName": "Alabama Crimson Tide",
-    "location": "Alabama",
-    "region": "Midwest",
-    "seed": 6
-  },
-  {
     "bracket_name": "LSU",
     "espn_id": "99",
     "displayName": "LSU Tigers",
     "location": "LSU",
+    "region": "Midwest",
+    "seed": 6
+  },
+  {
+    "bracket_name": "Alabama",
+    "espn_id": "333",
+    "displayName": "Alabama Crimson Tide",
+    "location": "Alabama",
     "region": "South",
     "seed": 6
   },
@@ -216,18 +216,18 @@
     "seed": 7
   },
   {
-    "bracket_name": "Cincinnati",
-    "espn_id": "2132",
-    "displayName": "Cincinnati Bearcats",
-    "location": "Cincinnati",
-    "region": "Midwest",
-    "seed": 7
-  },
-  {
     "bracket_name": "Marquette",
     "espn_id": "269",
     "displayName": "Marquette Golden Eagles",
     "location": "Marquette",
+    "region": "Midwest",
+    "seed": 7
+  },
+  {
+    "bracket_name": "Cincinnati",
+    "espn_id": "2132",
+    "displayName": "Cincinnati Bearcats",
+    "location": "Cincinnati",
     "region": "Midwest",
     "seed": 8
   },
@@ -264,18 +264,18 @@
     "seed": 9
   },
   {
-    "bracket_name": "Tennessee",
-    "espn_id": "2633",
-    "displayName": "Tennessee Volunteers",
-    "location": "Tennessee",
-    "region": "West",
-    "seed": 9
-  },
-  {
     "bracket_name": "Baylor",
     "espn_id": "239",
     "displayName": "Baylor Bears",
     "location": "Baylor",
+    "region": "West",
+    "seed": 9
+  },
+  {
+    "bracket_name": "Tennessee",
+    "espn_id": "2633",
+    "displayName": "Tennessee Volunteers",
+    "location": "Tennessee",
     "region": "South",
     "seed": 9
   },
@@ -376,26 +376,26 @@
     "seed": 12
   },
   {
+    "bracket_name": "McNeese",
+    "espn_id": "2377",
+    "displayName": "McNeese Cowboys",
+    "location": "McNeese",
+    "region": "East",
+    "seed": 12
+  },
+  {
     "bracket_name": "Miami OH",
     "espn_id": "193",
     "displayName": "Miami (OH) RedHawks",
     "location": "Miami (OH)",
     "region": "East",
-    "seed": 12
+    "seed": 13
   },
   {
     "bracket_name": "UNC Wilmington",
     "espn_id": "350",
     "displayName": "UNC Wilmington Seahawks",
     "location": "UNC Wilmington",
-    "region": "East",
-    "seed": 13
-  },
-  {
-    "bracket_name": "McNeese",
-    "espn_id": "2377",
-    "displayName": "McNeese Cowboys",
-    "location": "McNeese",
     "region": "West",
     "seed": 13
   },
@@ -432,19 +432,11 @@
     "seed": 14
   },
   {
-    "bracket_name": "UT Martin",
-    "espn_id": "2630",
-    "displayName": "UT Martin Skyhawks",
-    "location": "UT Martin",
-    "region": "West",
-    "seed": 14
-  },
-  {
     "bracket_name": "Penn",
     "espn_id": "219",
     "displayName": "Pennsylvania Quakers",
     "location": "Pennsylvania",
-    "region": "East",
+    "region": "West",
     "seed": 14
   },
   {
@@ -453,13 +445,21 @@
     "displayName": "St. Thomas Tommies",
     "location": "St. Thomas",
     "region": "East",
-    "seed": 15
+    "seed": 14
   },
   {
     "bracket_name": "Siena",
     "espn_id": "2561",
     "displayName": "Siena Saints",
     "location": "Siena",
+    "region": "East",
+    "seed": 15
+  },
+  {
+    "bracket_name": "UT Martin",
+    "espn_id": "2630",
+    "displayName": "UT Martin Skyhawks",
+    "location": "UT Martin",
     "region": "West",
     "seed": 15
   },
@@ -472,10 +472,10 @@
     "seed": 15
   },
   {
-    "bracket_name": "Colgate",
-    "espn_id": "2142",
-    "displayName": "Colgate Raiders",
-    "location": "Colgate",
+    "bracket_name": "American",
+    "espn_id": "44",
+    "displayName": "American University Eagles",
+    "location": "American University",
     "region": "Midwest",
     "seed": 15
   },

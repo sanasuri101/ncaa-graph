@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:45:07.644266+00:00",
+  "generated_at": "2026-12-15T13:36:25.534354+00:00",
   "games": {},
   "futures": {
     "new mexico": {
@@ -395,23 +395,6 @@
         }
       }
     },
-    "arkansas": {
-      "espn_id": "8",
-      "markets": {
-        "ncaa(b)_-_to_make_the_final_4": {
-          "moneyline": "+2100",
-          "implied_pct": 4.5
-        },
-        "southeastern_conference_winner": {
-          "moneyline": "+4700",
-          "implied_pct": 2.1
-        },
-        "championship": {
-          "moneyline": "+11000",
-          "implied_pct": 0.9
-        }
-      }
-    },
     "texas a&m": {
       "espn_id": "245",
       "markets": {
@@ -429,6 +412,23 @@
         }
       }
     },
+    "arkansas": {
+      "espn_id": "8",
+      "markets": {
+        "ncaa(b)_-_to_make_the_final_4": {
+          "moneyline": "+2100",
+          "implied_pct": 4.5
+        },
+        "southeastern_conference_winner": {
+          "moneyline": "+4700",
+          "implied_pct": 2.1
+        },
+        "championship": {
+          "moneyline": "+11000",
+          "implied_pct": 0.9
+        }
+      }
+    },
     "gonzaga": {
       "espn_id": "2250",
       "markets": {
@@ -439,23 +439,6 @@
         "championship": {
           "moneyline": "+11000",
           "implied_pct": 0.9
-        }
-      }
-    },
-    "baylor": {
-      "espn_id": "239",
-      "markets": {
-        "ncaa(b)_-_to_make_the_final_4": {
-          "moneyline": "+2200",
-          "implied_pct": 4.3
-        },
-        "big_12_conference_winner": {
-          "moneyline": "+6700",
-          "implied_pct": 1.5
-        },
-        "championship": {
-          "moneyline": "+9000",
-          "implied_pct": 1.1
         }
       }
     },
@@ -473,6 +456,23 @@
         "championship": {
           "moneyline": "+8400",
           "implied_pct": 1.2
+        }
+      }
+    },
+    "baylor": {
+      "espn_id": "239",
+      "markets": {
+        "ncaa(b)_-_to_make_the_final_4": {
+          "moneyline": "+2200",
+          "implied_pct": 4.3
+        },
+        "big_12_conference_winner": {
+          "moneyline": "+6700",
+          "implied_pct": 1.5
+        },
+        "championship": {
+          "moneyline": "+9000",
+          "implied_pct": 1.1
         }
       }
     },
@@ -729,15 +729,6 @@
         "mid-american_conference_winner": {
           "moneyline": "+215",
           "implied_pct": 31.7
-        }
-      }
-    },
-    "santa barbara": {
-      "espn_id": "2540",
-      "markets": {
-        "big_west_conference_winner": {
-          "moneyline": "-134",
-          "implied_pct": 57.3
         }
       }
     }
