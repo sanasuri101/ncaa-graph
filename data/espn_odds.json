@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:26:45.263849+00:00",
+  "generated_at": "2026-12-16T23:40:09.889034+00:00",
   "games": {},
   "futures": {
     "new mexico": {
@@ -725,10 +725,6 @@
         "championship": {
           "moneyline": "+100000",
           "implied_pct": 0.1
-        },
-        "mid-american_conference_winner": {
-          "moneyline": "+215",
-          "implied_pct": 31.7
         }
       }
     },

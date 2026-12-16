@@ -1,6 +1,56 @@
 {
-  "generated_at": "2026-12-16T16:27:26.640318+00:00",
+  "generated_at": "2026-12-16T23:40:30.632933+00:00",
   "teams": {
+    "41": {
+      "bracket_name": "UConn",
+      "region": "East",
+      "seed": 3,
+      "adj_em_penalty": 0,
+      "players": [],
+      "notes": "",
+      "override_date": "",
+      "news_flags": [
+        {
+          "headline": "Starting center Na'jai Hines hurts ankle in latest injury concern for UConn",
+          "description": "UConn starting center Na'jai Hines sustained an ankle injury with 3:49 left in the first half Tuesday night and did not return during a 97-54 victory over Delaware State.",
+          "published": "2026-12-16",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50795524/uconn-starting-center-najai-hines-injures-ankle-win-vs-delaware-state"
+        },
+        {
+          "headline": "Starting center Na'jai Hines hurts ankle in latest injury concern for UConn",
+          "description": "UConn starting center Na'jai Hines sustained an ankle injury with 3:49 left in the first half Tuesday night and did not return during a 97-54 victory over Delaware State.",
+          "published": "2026-12-16",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50795524/uconn-starting-center-najai-hines-injures-ankle-win-vs-delaware-state"
+        },
+        {
+          "headline": "Starting center Na'jai Hines hurts ankle in latest injury concern for UConn",
+          "description": "UConn starting center Na'jai Hines sustained an ankle injury with 3:49 left in the first half Tuesday night and did not return during a 97-54 victory over Delaware State.",
+          "published": "2026-12-16",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50795524/uconn-starting-center-najai-hines-injures-ankle-win-vs-delaware-state"
+        }
+      ],
+      "has_override": false,
+      "has_news_flag": true
+    },
+    "252": {
+      "bracket_name": "BYU",
+      "region": "West",
+      "seed": 6,
+      "adj_em_penalty": 0,
+      "players": [],
+      "notes": "",
+      "override_date": "",
+      "news_flags": [
+        {
+          "headline": "BYU's Collin Chandler expected out 4-6 weeks after wrist surgery",
+          "description": "BYU guard Collin Chandler is expected to miss four to six weeks after undergoing wrist surgery.",
+          "published": "2026-12-10",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50737981/byu-collin-chandler-4-6-weeks-wrist-surgery"
+        }
+      ],
+      "has_override": false,
+      "has_news_flag": true
+    },
     "2305": {
       "bracket_name": "Kansas",
       "region": "West",
@@ -45,25 +95,6 @@
       "has_override": false,
       "has_news_flag": true
     },
-    "252": {
-      "bracket_name": "BYU",
-      "region": "West",
-      "seed": 6,
-      "adj_em_penalty": 0,
-      "players": [],
-      "notes": "",
-      "override_date": "",
-      "news_flags": [
-        {
-          "headline": "BYU's Collin Chandler expected out 4-6 weeks after wrist surgery",
-          "description": "BYU guard Collin Chandler is expected to miss four to six weeks after undergoing wrist surgery.",
-          "published": "2026-12-10",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50737981/byu-collin-chandler-4-6-weeks-wrist-surgery"
-        }
-      ],
-      "has_override": false,
-      "has_news_flag": true
-    },
     "130": {
       "bracket_name": "Michigan",
       "region": "East",
@@ -84,37 +115,6 @@
           "description": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
           "published": "2026-12-05",
           "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
-        }
-      ],
-      "has_override": false,
-      "has_news_flag": true
-    },
-    "41": {
-      "bracket_name": "UConn",
-      "region": "East",
-      "seed": 3,
-      "adj_em_penalty": 0,
-      "players": [],
-      "notes": "",
-      "override_date": "",
-      "news_flags": [
-        {
-          "headline": "Starting center Na'jai Hines hurts ankle in latest injury concern for UConn",
-          "description": "UConn starting center Na'jai Hines sustained an ankle injury with 3:49 left in the first half Tuesday night and did not return during a 97-54 victory over Delaware State.",
-          "published": "2026-12-16",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50795524/uconn-starting-center-najai-hines-injures-ankle-win-vs-delaware-state"
-        },
-        {
-          "headline": "Starting center Na'jai Hines hurts ankle in latest injury concern for UConn",
-          "description": "UConn starting center Na'jai Hines sustained an ankle injury with 3:49 left in the first half Tuesday night and did not return during a 97-54 victory over Delaware State.",
-          "published": "2026-12-16",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50795524/uconn-starting-center-najai-hines-injures-ankle-win-vs-delaware-state"
-        },
-        {
-          "headline": "Starting center Na'jai Hines hurts ankle in latest injury concern for UConn",
-          "description": "UConn starting center Na'jai Hines sustained an ankle injury with 3:49 left in the first half Tuesday night and did not return during a 97-54 victory over Delaware State.",
-          "published": "2026-12-16",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50795524/uconn-starting-center-najai-hines-injures-ankle-win-vs-delaware-state"
         }
       ],
       "has_override": false,
