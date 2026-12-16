@@ -8370,6 +8370,21 @@
     "venue": "Broadview Center"
   },
   {
+    "id": "401924885",
+    "date": "2026-12-15",
+    "name": "Siena Saints at Monmouth Hawks",
+    "team1_id": "2405",
+    "team1_name": "Monmouth Hawks",
+    "team1_score": "77",
+    "team1_winner": false,
+    "team2_id": "2561",
+    "team2_name": "Siena Saints",
+    "team2_score": "78",
+    "team2_winner": true,
+    "neutral": false,
+    "venue": "Hackensack Meridian Athletic Center"
+  },
+  {
     "id": "401919001",
     "date": "2026-11-03",
     "name": "UT Martin Skyhawks at Tulane Green Wave",
@@ -9568,6 +9583,21 @@
     "team2_winner": false,
     "neutral": false,
     "venue": "Purcell Pavilion"
+  },
+  {
+    "id": "401916322",
+    "date": "2026-12-15",
+    "name": "Stony Brook Seawolves at Ohio State Buckeyes",
+    "team1_id": "194",
+    "team1_name": "Ohio State Buckeyes",
+    "team1_score": "99",
+    "team1_winner": true,
+    "team2_id": "2619",
+    "team2_name": "Stony Brook Seawolves",
+    "team2_score": "76",
+    "team2_winner": false,
+    "neutral": false,
+    "venue": "Schottenstein Center"
   },
   {
     "id": "401920702",

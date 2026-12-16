@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T13:36:25.534354+00:00",
+  "generated_at": "2026-12-16T01:41:58.061182+00:00",
   "games": {},
   "futures": {
     "new mexico": {
@@ -275,23 +275,6 @@
         }
       }
     },
-    "louisville": {
-      "espn_id": "97",
-      "markets": {
-        "ncaa(b)_-_to_make_the_final_4": {
-          "moneyline": "+800",
-          "implied_pct": 11.1
-        },
-        "atlantic_coast_conference_winner": {
-          "moneyline": "+690",
-          "implied_pct": 12.7
-        },
-        "championship": {
-          "moneyline": "+3600",
-          "implied_pct": 2.7
-        }
-      }
-    },
     "usc": {
       "espn_id": "30",
       "markets": {
@@ -302,6 +285,23 @@
         "championship": {
           "moneyline": "+4500",
           "implied_pct": 2.2
+        }
+      }
+    },
+    "louisville": {
+      "espn_id": "97",
+      "markets": {
+        "ncaa(b)_-_to_make_the_final_4": {
+          "moneyline": "+1050",
+          "implied_pct": 8.7
+        },
+        "atlantic_coast_conference_winner": {
+          "moneyline": "+690",
+          "implied_pct": 12.7
+        },
+        "championship": {
+          "moneyline": "+4000",
+          "implied_pct": 2.4
         }
       }
     },
@@ -708,10 +708,6 @@
         "championship": {
           "moneyline": "+60000",
           "implied_pct": 0.2
-        },
-        "missouri_valley_conference_winner": {
-          "moneyline": "-265",
-          "implied_pct": 72.6
         }
       }
     },
@@ -729,6 +725,15 @@
         "mid-american_conference_winner": {
           "moneyline": "+215",
           "implied_pct": 31.7
+        }
+      }
+    },
+    "santa barbara": {
+      "espn_id": "2540",
+      "markets": {
+        "big_west_conference_winner": {
+          "moneyline": "-134",
+          "implied_pct": 57.3
         }
       }
     }
