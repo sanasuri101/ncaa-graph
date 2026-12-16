@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:17:32.650234+00:00",
+  "generated_at": "2026-12-16T16:26:45.263849+00:00",
   "games": {},
   "futures": {
     "new mexico": {
@@ -708,6 +708,10 @@
         "championship": {
           "moneyline": "+60000",
           "implied_pct": 0.2
+        },
+        "missouri_valley_conference_winner": {
+          "moneyline": "-260",
+          "implied_pct": 72.2
         }
       }
     },
@@ -725,6 +729,15 @@
         "mid-american_conference_winner": {
           "moneyline": "+215",
           "implied_pct": 31.7
+        }
+      }
+    },
+    "santa barbara": {
+      "espn_id": "2540",
+      "markets": {
+        "big_west_conference_winner": {
+          "moneyline": "-134",
+          "implied_pct": 57.3
         }
       }
     }
