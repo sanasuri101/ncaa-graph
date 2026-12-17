@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-17T12:01:39.354548+00:00",
+  "generated_at": "2026-12-17T21:41:17.258478+00:00",
   "teams": {
-    "97": {
-      "bracket_name": "Louisville",
-      "region": "Midwest",
-      "seed": 6,
+    "130": {
+      "bracket_name": "Michigan",
+      "region": "East",
+      "seed": 8,
       "adj_em_penalty": 0,
       "players": [],
       "notes": "",
@@ -26,26 +26,26 @@
       "has_override": false,
       "has_news_flag": true
     },
-    "130": {
-      "bracket_name": "Michigan",
+    "41": {
+      "bracket_name": "UConn",
       "region": "East",
-      "seed": 8,
+      "seed": 3,
       "adj_em_penalty": 0,
       "players": [],
       "notes": "",
       "override_date": "",
       "news_flags": [
         {
-          "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
-          "description": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
-          "published": "2026-12-05",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
+          "headline": "Starting center Na'jai Hines hurts ankle in latest injury concern for UConn",
+          "description": "UConn starting center Na'jai Hines sustained an ankle injury with 3:49 left in the first half Tuesday night and did not return during a 97-54 victory over Delaware State.",
+          "published": "2026-12-16",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50795524/uconn-starting-center-najai-hines-injures-ankle-win-vs-delaware-state"
         },
         {
-          "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
-          "description": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
-          "published": "2026-12-05",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
+          "headline": "Mullins, Giltay lead No. 16 UConn past Delaware State 97-54 despite injury to center Na'jai Hines",
+          "description": "\u2014 Braylon Mullins scored 19 of his 23 points in the first half and Oskar Giltay finished with a career-high 21 points to go with 13 rebounds as No. 16 UConn rolled to a 97-54 win over Delaware State o",
+          "published": "2026-12-16",
+          "url": "http://www.espn.com/ncb/recap?gameId=401920689"
         }
       ],
       "has_override": false,
@@ -89,26 +89,26 @@
       "has_override": false,
       "has_news_flag": true
     },
-    "41": {
-      "bracket_name": "UConn",
-      "region": "East",
-      "seed": 3,
+    "97": {
+      "bracket_name": "Louisville",
+      "region": "Midwest",
+      "seed": 6,
       "adj_em_penalty": 0,
       "players": [],
       "notes": "",
       "override_date": "",
       "news_flags": [
         {
-          "headline": "Starting center Na'jai Hines hurts ankle in latest injury concern for UConn",
-          "description": "UConn starting center Na'jai Hines sustained an ankle injury with 3:49 left in the first half Tuesday night and did not return during a 97-54 victory over Delaware State.",
-          "published": "2026-12-16",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50795524/uconn-starting-center-najai-hines-injures-ankle-win-vs-delaware-state"
+          "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
+          "description": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
+          "published": "2026-12-05",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
         },
         {
-          "headline": "Mullins, Giltay lead No. 16 UConn past Delaware State 97-54 despite injury to center Na'jai Hines",
-          "description": "\u2014 Braylon Mullins scored 19 of his 23 points in the first half and Oskar Giltay finished with a career-high 21 points to go with 13 rebounds as No. 16 UConn rolled to a 97-54 win over Delaware State o",
-          "published": "2026-12-16",
-          "url": "http://www.espn.com/ncb/recap?gameId=401920689"
+          "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
+          "description": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
+          "published": "2026-12-05",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
         }
       ],
       "has_override": false,
