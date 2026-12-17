@@ -1,48 +1,11 @@
 {
-  "generated_at": "2026-12-16T23:40:30.632265+00:00",
+  "generated_at": "2026-12-17T12:01:39.353646+00:00",
   "flagged_teams": 5,
   "teams": {
-    "41": {
-      "bracket_name": "UConn",
-      "region": "East",
-      "seed": 3,
-      "articles": [
-        {
-          "headline": "Starting center Na'jai Hines hurts ankle in latest injury concern for UConn",
-          "description": "UConn starting center Na'jai Hines sustained an ankle injury with 3:49 left in the first half Tuesday night and did not return during a 97-54 victory over Delaware State.",
-          "published": "2026-12-16",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50795524/uconn-starting-center-najai-hines-injures-ankle-win-vs-delaware-state"
-        },
-        {
-          "headline": "Starting center Na'jai Hines hurts ankle in latest injury concern for UConn",
-          "description": "UConn starting center Na'jai Hines sustained an ankle injury with 3:49 left in the first half Tuesday night and did not return during a 97-54 victory over Delaware State.",
-          "published": "2026-12-16",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50795524/uconn-starting-center-najai-hines-injures-ankle-win-vs-delaware-state"
-        },
-        {
-          "headline": "Starting center Na'jai Hines hurts ankle in latest injury concern for UConn",
-          "description": "UConn starting center Na'jai Hines sustained an ankle injury with 3:49 left in the first half Tuesday night and did not return during a 97-54 victory over Delaware State.",
-          "published": "2026-12-16",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50795524/uconn-starting-center-najai-hines-injures-ankle-win-vs-delaware-state"
-        },
-        {
-          "headline": "Starting center Na'jai Hines hurts ankle in latest injury concern for UConn",
-          "description": "UConn starting center Na'jai Hines sustained an ankle injury with 3:49 left in the first half Tuesday night and did not return during a 97-54 victory over Delaware State.",
-          "published": "2026-12-16",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50795524/uconn-starting-center-najai-hines-injures-ankle-win-vs-delaware-state"
-        },
-        {
-          "headline": "Mullins, Giltay lead No. 16 UConn past Delaware State 97-54 despite injury to center Na'jai Hines",
-          "description": "\u2014 Braylon Mullins scored 19 of his 23 points in the first half and Oskar Giltay finished with a career-high 21 points to go with 13 rebounds as No. 16 UConn rolled to a 97-54 win over Delaware State o",
-          "published": "2026-12-16",
-          "url": "http://www.espn.com/ncb/recap?gameId=401920689"
-        }
-      ]
-    },
     "97": {
       "bracket_name": "Louisville",
-      "region": "South",
-      "seed": 5,
+      "region": "Midwest",
+      "seed": 6,
       "articles": [
         {
           "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
@@ -92,7 +55,7 @@
     },
     "252": {
       "bracket_name": "BYU",
-      "region": "West",
+      "region": "East",
       "seed": 6,
       "articles": [
         {
@@ -100,6 +63,25 @@
           "description": "BYU guard Collin Chandler is expected to miss four to six weeks after undergoing wrist surgery.",
           "published": "2026-12-10",
           "url": "https://www.espn.com/mens-college-basketball/story/_/id/50737981/byu-collin-chandler-4-6-weeks-wrist-surgery"
+        }
+      ]
+    },
+    "41": {
+      "bracket_name": "UConn",
+      "region": "East",
+      "seed": 3,
+      "articles": [
+        {
+          "headline": "Starting center Na'jai Hines hurts ankle in latest injury concern for UConn",
+          "description": "UConn starting center Na'jai Hines sustained an ankle injury with 3:49 left in the first half Tuesday night and did not return during a 97-54 victory over Delaware State.",
+          "published": "2026-12-16",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50795524/uconn-starting-center-najai-hines-injures-ankle-win-vs-delaware-state"
+        },
+        {
+          "headline": "Mullins, Giltay lead No. 16 UConn past Delaware State 97-54 despite injury to center Na'jai Hines",
+          "description": "\u2014 Braylon Mullins scored 19 of his 23 points in the first half and Oskar Giltay finished with a career-high 21 points to go with 13 rebounds as No. 16 UConn rolled to a 97-54 win over Delaware State o",
+          "published": "2026-12-16",
+          "url": "http://www.espn.com/ncb/recap?gameId=401920689"
         }
       ]
     }
