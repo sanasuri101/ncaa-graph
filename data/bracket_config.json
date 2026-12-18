@@ -3,7 +3,7 @@
   "_season": 2027,
   "_season_str": "2026-27",
   "_projected": true,
-  "_last_updated": "2026-12-17",
+  "_last_updated": "2026-12-18",
   "bracket": [
     {
       "bracket_name": "Illinois",
@@ -22,19 +22,11 @@
       "seed": 1
     },
     {
-      "bracket_name": "Duke",
-      "espn_id": "150",
-      "displayName": "Duke Blue Devils",
-      "location": "Duke",
-      "region": "South",
-      "seed": 1
-    },
-    {
       "bracket_name": "Florida",
       "espn_id": "57",
       "displayName": "Florida Gators",
       "location": "Florida",
-      "region": "Midwest",
+      "region": "South",
       "seed": 1
     },
     {
@@ -42,6 +34,14 @@
       "espn_id": "238",
       "displayName": "Vanderbilt Commodores",
       "location": "Vanderbilt",
+      "region": "Midwest",
+      "seed": 1
+    },
+    {
+      "bracket_name": "Duke",
+      "espn_id": "150",
+      "displayName": "Duke Blue Devils",
+      "location": "Duke",
       "region": "Midwest",
       "seed": 2
     },
@@ -150,19 +150,11 @@
       "seed": 5
     },
     {
-      "bracket_name": "Texas A&M",
-      "espn_id": "245",
-      "displayName": "Texas A&M Aggies",
-      "location": "Texas A&M",
-      "region": "South",
-      "seed": 5
-    },
-    {
       "bracket_name": "Alabama",
       "espn_id": "333",
       "displayName": "Alabama Crimson Tide",
       "location": "Alabama",
-      "region": "Midwest",
+      "region": "South",
       "seed": 5
     },
     {
@@ -171,13 +163,21 @@
       "displayName": "Louisville Cardinals",
       "location": "Louisville",
       "region": "Midwest",
-      "seed": 6
+      "seed": 5
     },
     {
       "bracket_name": "LSU",
       "espn_id": "99",
       "displayName": "LSU Tigers",
       "location": "LSU",
+      "region": "Midwest",
+      "seed": 6
+    },
+    {
+      "bracket_name": "Texas A&M",
+      "espn_id": "245",
+      "displayName": "Texas A&M Aggies",
+      "location": "Texas A&M",
       "region": "South",
       "seed": 6
     },
@@ -198,10 +198,10 @@
       "seed": 6
     },
     {
-      "bracket_name": "Utah State",
-      "espn_id": "328",
-      "displayName": "Utah State Aggies",
-      "location": "Utah State",
+      "bracket_name": "Auburn",
+      "espn_id": "2",
+      "displayName": "Auburn Tigers",
+      "location": "Auburn",
       "region": "East",
       "seed": 7
     },
@@ -214,10 +214,10 @@
       "seed": 7
     },
     {
-      "bracket_name": "Auburn",
-      "espn_id": "2",
-      "displayName": "Auburn Tigers",
-      "location": "Auburn",
+      "bracket_name": "Utah State",
+      "espn_id": "328",
+      "displayName": "Utah State Aggies",
+      "location": "Utah State",
       "region": "South",
       "seed": 7
     },
@@ -382,18 +382,18 @@
       "seed": 12
     },
     {
-      "bracket_name": "Miami OH",
-      "espn_id": "193",
-      "displayName": "Miami (OH) RedHawks",
-      "location": "Miami (OH)",
-      "region": "East",
-      "seed": 12
-    },
-    {
       "bracket_name": "McNeese",
       "espn_id": "2377",
       "displayName": "McNeese Cowboys",
       "location": "McNeese",
+      "region": "East",
+      "seed": 12
+    },
+    {
+      "bracket_name": "Miami OH",
+      "espn_id": "193",
+      "displayName": "Miami (OH) RedHawks",
+      "location": "Miami (OH)",
       "region": "East",
       "seed": 13
     },
@@ -528,14 +528,6 @@
       "seed": null
     },
     {
-      "bracket_name": "Iowa",
-      "espn_id": "2294",
-      "displayName": "Iowa Hawkeyes",
-      "location": "Iowa",
-      "region": "bubble",
-      "seed": null
-    },
-    {
       "bracket_name": "Creighton",
       "espn_id": "156",
       "displayName": "Creighton Bluejays",
@@ -548,6 +540,14 @@
       "espn_id": "142",
       "displayName": "Missouri Tigers",
       "location": "Missouri",
+      "region": "bubble",
+      "seed": null
+    },
+    {
+      "bracket_name": "Iowa",
+      "espn_id": "2294",
+      "displayName": "Iowa Hawkeyes",
+      "location": "Iowa",
       "region": "bubble",
       "seed": null
     },
