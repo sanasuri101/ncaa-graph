@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:11:04.622468+00:00",
+  "generated_at": "2026-12-19T20:46:17.858042+00:00",
   "games": {},
   "futures": {
     "grand canyon": {
@@ -279,8 +279,8 @@
           "implied_pct": 11.8
         },
         "championship": {
-          "moneyline": "+2500",
-          "implied_pct": 3.8
+          "moneyline": "+2200",
+          "implied_pct": 4.3
         }
       }
     },
@@ -453,58 +453,6 @@
         }
       }
     },
-    "uconn": {
-      "espn_id": "41",
-      "markets": {
-        "big_east_conference_winner": {
-          "moneyline": "+156",
-          "implied_pct": 39.1
-        },
-        "championship": {
-          "moneyline": "+1900",
-          "implied_pct": 5.0
-        }
-      }
-    },
-    "st john's": {
-      "espn_id": "2599",
-      "markets": {
-        "big_east_conference_winner": {
-          "moneyline": "+184",
-          "implied_pct": 35.2
-        },
-        "championship": {
-          "moneyline": "+2500",
-          "implied_pct": 3.8
-        }
-      }
-    },
-    "marquette": {
-      "espn_id": "269",
-      "markets": {
-        "big_east_conference_winner": {
-          "moneyline": "+395",
-          "implied_pct": 20.2
-        },
-        "championship": {
-          "moneyline": "+15000",
-          "implied_pct": 0.7
-        }
-      }
-    },
-    "xavier": {
-      "espn_id": "2752",
-      "markets": {
-        "big_east_conference_winner": {
-          "moneyline": "+2700",
-          "implied_pct": 3.6
-        },
-        "championship": {
-          "moneyline": "+40000",
-          "implied_pct": 0.2
-        }
-      }
-    },
     "saint mary's": {
       "espn_id": "2608",
       "markets": {
@@ -515,6 +463,24 @@
         "championship": {
           "moneyline": "+40000",
           "implied_pct": 0.2
+        }
+      }
+    },
+    "uconn": {
+      "espn_id": "41",
+      "markets": {
+        "championship": {
+          "moneyline": "+1900",
+          "implied_pct": 5.0
+        }
+      }
+    },
+    "st john's": {
+      "espn_id": "2599",
+      "markets": {
+        "championship": {
+          "moneyline": "+2500",
+          "implied_pct": 3.8
         }
       }
     },
@@ -536,12 +502,30 @@
         }
       }
     },
+    "marquette": {
+      "espn_id": "269",
+      "markets": {
+        "championship": {
+          "moneyline": "+15000",
+          "implied_pct": 0.7
+        }
+      }
+    },
     "high point": {
       "espn_id": "2272",
       "markets": {
         "championship": {
           "moneyline": "+30000",
           "implied_pct": 0.3
+        }
+      }
+    },
+    "xavier": {
+      "espn_id": "2752",
+      "markets": {
+        "championship": {
+          "moneyline": "+40000",
+          "implied_pct": 0.2
         }
       }
     },
@@ -563,16 +547,12 @@
         }
       }
     },
-    "akron": {
-      "espn_id": "2006",
+    "miami oh": {
+      "espn_id": "193",
       "markets": {
         "championship": {
           "moneyline": "+100000",
           "implied_pct": 0.1
-        },
-        "mid-american_conference_winner": {
-          "moneyline": "+120",
-          "implied_pct": 45.5
         }
       }
     },

@@ -80,18 +80,18 @@
     "seed": 3
   },
   {
-    "bracket_name": "Miami",
-    "espn_id": "2390",
-    "displayName": "Miami Hurricanes",
-    "location": "Miami",
-    "region": "South",
-    "seed": 3
-  },
-  {
     "bracket_name": "St John's",
     "espn_id": "2599",
     "displayName": "St. John's Red Storm",
     "location": "St. John's",
+    "region": "South",
+    "seed": 3
+  },
+  {
+    "bracket_name": "Miami",
+    "espn_id": "2390",
+    "displayName": "Miami Hurricanes",
+    "location": "Miami",
     "region": "Midwest",
     "seed": 3
   },
@@ -112,18 +112,18 @@
     "seed": 4
   },
   {
-    "bracket_name": "Nebraska",
-    "espn_id": "158",
-    "displayName": "Nebraska Cornhuskers",
-    "location": "Nebraska",
-    "region": "West",
-    "seed": 4
-  },
-  {
     "bracket_name": "Iowa State",
     "espn_id": "66",
     "displayName": "Iowa State Cyclones",
     "location": "Iowa State",
+    "region": "West",
+    "seed": 4
+  },
+  {
+    "bracket_name": "Nebraska",
+    "espn_id": "158",
+    "displayName": "Nebraska Cornhuskers",
+    "location": "Nebraska",
     "region": "East",
     "seed": 4
   },
@@ -376,19 +376,27 @@
     "seed": 12
   },
   {
-    "bracket_name": "McNeese",
-    "espn_id": "2377",
-    "displayName": "McNeese Cowboys",
-    "location": "McNeese",
+    "bracket_name": "Miami OH",
+    "espn_id": "193",
+    "displayName": "Miami (OH) RedHawks",
+    "location": "Miami (OH)",
     "region": "East",
     "seed": 12
   },
   {
-    "bracket_name": "Akron",
-    "espn_id": "2006",
-    "displayName": "Akron Zips",
-    "location": "Akron",
+    "bracket_name": "Tennessee Tech",
+    "espn_id": "2635",
+    "displayName": "Tennessee Tech Golden Eagles",
+    "location": "Tennessee Tech",
     "region": "East",
+    "seed": 13
+  },
+  {
+    "bracket_name": "McNeese",
+    "espn_id": "2377",
+    "displayName": "McNeese Cowboys",
+    "location": "McNeese",
+    "region": "West",
     "seed": 13
   },
   {
@@ -396,14 +404,6 @@
     "espn_id": "350",
     "displayName": "UNC Wilmington Seahawks",
     "location": "UNC Wilmington",
-    "region": "West",
-    "seed": 13
-  },
-  {
-    "bracket_name": "Tennessee Tech",
-    "espn_id": "2635",
-    "displayName": "Tennessee Tech Golden Eagles",
-    "location": "Tennessee Tech",
     "region": "South",
     "seed": 13
   },
