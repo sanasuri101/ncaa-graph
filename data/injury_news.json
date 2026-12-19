@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T21:28:46.932613+00:00",
+  "generated_at": "2026-12-19T11:11:40.481475+00:00",
   "flagged_teams": 4,
   "teams": {
-    "130": {
-      "bracket_name": "Michigan",
-      "region": "East",
-      "seed": 8,
+    "97": {
+      "bracket_name": "Louisville",
+      "region": "Midwest",
+      "seed": 6,
       "articles": [
         {
           "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
@@ -21,10 +21,10 @@
         }
       ]
     },
-    "97": {
-      "bracket_name": "Louisville",
-      "region": "Midwest",
-      "seed": 5,
+    "130": {
+      "bracket_name": "Michigan",
+      "region": "East",
+      "seed": 8,
       "articles": [
         {
           "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",

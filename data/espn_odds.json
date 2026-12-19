@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-18T21:28:21.821047+00:00",
+  "generated_at": "2026-12-19T11:11:04.622468+00:00",
   "games": {},
   "futures": {
-    "new mexico": {
-      "espn_id": "167",
+    "grand canyon": {
+      "espn_id": "2253",
       "markets": {
         "mountain_west_conference_winner": {
-          "moneyline": "+280",
-          "implied_pct": 26.3
+          "moneyline": "+112",
+          "implied_pct": 47.2
         },
         "championship": {
-          "moneyline": "+50000",
-          "implied_pct": 0.2
+          "moneyline": "+30000",
+          "implied_pct": 0.3
         }
       }
     },
@@ -123,8 +123,8 @@
           "implied_pct": 3.1
         },
         "championship": {
-          "moneyline": "+18000",
-          "implied_pct": 0.6
+          "moneyline": "+20000",
+          "implied_pct": 0.5
         }
       }
     },
@@ -279,8 +279,8 @@
           "implied_pct": 11.8
         },
         "championship": {
-          "moneyline": "+2800",
-          "implied_pct": 3.4
+          "moneyline": "+2500",
+          "implied_pct": 3.8
         }
       }
     },
@@ -331,8 +331,8 @@
           "implied_pct": 4.4
         },
         "championship": {
-          "moneyline": "+15000",
-          "implied_pct": 0.7
+          "moneyline": "+18000",
+          "implied_pct": 0.6
         }
       }
     },
@@ -357,8 +357,8 @@
           "implied_pct": 2.2
         },
         "championship": {
-          "moneyline": "+11000",
-          "implied_pct": 0.9
+          "moneyline": "+12500",
+          "implied_pct": 0.8
         }
       }
     },
@@ -383,8 +383,8 @@
           "implied_pct": 9.8
         },
         "championship": {
-          "moneyline": "+5000",
-          "implied_pct": 2.0
+          "moneyline": "+4700",
+          "implied_pct": 2.1
         }
       }
     },
@@ -487,8 +487,8 @@
           "implied_pct": 20.2
         },
         "championship": {
-          "moneyline": "+16500",
-          "implied_pct": 0.6
+          "moneyline": "+15000",
+          "implied_pct": 0.7
         }
       }
     },
@@ -500,8 +500,8 @@
           "implied_pct": 3.6
         },
         "championship": {
-          "moneyline": "+20000",
-          "implied_pct": 0.5
+          "moneyline": "+40000",
+          "implied_pct": 0.2
         }
       }
     },
@@ -513,8 +513,8 @@
           "implied_pct": 58.3
         },
         "championship": {
-          "moneyline": "+30000",
-          "implied_pct": 0.3
+          "moneyline": "+40000",
+          "implied_pct": 0.2
         }
       }
     },
@@ -536,15 +536,6 @@
         }
       }
     },
-    "vcu": {
-      "espn_id": "2670",
-      "markets": {
-        "championship": {
-          "moneyline": "+30000",
-          "implied_pct": 0.3
-        }
-      }
-    },
     "high point": {
       "espn_id": "2272",
       "markets": {
@@ -554,29 +545,34 @@
         }
       }
     },
+    "vcu": {
+      "espn_id": "2670",
+      "markets": {
+        "championship": {
+          "moneyline": "+40000",
+          "implied_pct": 0.2
+        }
+      }
+    },
     "murray st": {
       "espn_id": "93",
       "markets": {
         "championship": {
           "moneyline": "+60000",
           "implied_pct": 0.2
-        },
-        "missouri_valley_conference_winner": {
-          "moneyline": "-480",
-          "implied_pct": 82.8
         }
       }
     },
-    "miami oh": {
-      "espn_id": "193",
+    "akron": {
+      "espn_id": "2006",
       "markets": {
         "championship": {
           "moneyline": "+100000",
           "implied_pct": 0.1
         },
         "mid-american_conference_winner": {
-          "moneyline": "+270",
-          "implied_pct": 27.0
+          "moneyline": "+120",
+          "implied_pct": 45.5
         }
       }
     },

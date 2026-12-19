@@ -1,25 +1,6 @@
 {
-  "generated_at": "2026-12-18T21:28:46.933213+00:00",
+  "generated_at": "2026-12-19T11:11:40.482192+00:00",
   "teams": {
-    "252": {
-      "bracket_name": "BYU",
-      "region": "East",
-      "seed": 6,
-      "adj_em_penalty": 0,
-      "players": [],
-      "notes": "",
-      "override_date": "",
-      "news_flags": [
-        {
-          "headline": "BYU's Collin Chandler expected out 4-6 weeks after wrist surgery",
-          "description": "BYU guard Collin Chandler is expected to miss four to six weeks after undergoing wrist surgery.",
-          "published": "2026-12-10",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50737981/byu-collin-chandler-4-6-weeks-wrist-surgery"
-        }
-      ],
-      "has_override": false,
-      "has_news_flag": true
-    },
     "41": {
       "bracket_name": "UConn",
       "region": "East",
@@ -45,10 +26,10 @@
       "has_override": false,
       "has_news_flag": true
     },
-    "130": {
-      "bracket_name": "Michigan",
-      "region": "East",
-      "seed": 8,
+    "97": {
+      "bracket_name": "Louisville",
+      "region": "Midwest",
+      "seed": 6,
       "adj_em_penalty": 0,
       "players": [],
       "notes": "",
@@ -70,10 +51,29 @@
       "has_override": false,
       "has_news_flag": true
     },
-    "97": {
-      "bracket_name": "Louisville",
-      "region": "Midwest",
-      "seed": 5,
+    "252": {
+      "bracket_name": "BYU",
+      "region": "East",
+      "seed": 6,
+      "adj_em_penalty": 0,
+      "players": [],
+      "notes": "",
+      "override_date": "",
+      "news_flags": [
+        {
+          "headline": "BYU's Collin Chandler expected out 4-6 weeks after wrist surgery",
+          "description": "BYU guard Collin Chandler is expected to miss four to six weeks after undergoing wrist surgery.",
+          "published": "2026-12-10",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50737981/byu-collin-chandler-4-6-weeks-wrist-surgery"
+        }
+      ],
+      "has_override": false,
+      "has_news_flag": true
+    },
+    "130": {
+      "bracket_name": "Michigan",
+      "region": "East",
+      "seed": 8,
       "adj_em_penalty": 0,
       "players": [],
       "notes": "",
