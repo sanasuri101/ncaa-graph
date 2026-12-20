@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T11:19:15.142944+00:00",
+  "generated_at": "2026-12-20T20:57:47.644359+00:00",
   "games": {},
   "futures": {
     "grand canyon": {
@@ -749,6 +749,10 @@
         "championship": {
           "moneyline": "+100000",
           "implied_pct": 0.1
+        },
+        "mid-american_conference_winner": {
+          "moneyline": "+270",
+          "implied_pct": 27.0
         }
       }
     },
