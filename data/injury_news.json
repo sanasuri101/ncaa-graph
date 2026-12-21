@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:58:13.178708+00:00",
+  "generated_at": "2026-12-21T13:43:15.355567+00:00",
   "flagged_teams": 4,
   "teams": {
     "130": {
@@ -23,7 +23,7 @@
     },
     "97": {
       "bracket_name": "Louisville",
-      "region": "West",
+      "region": "East",
       "seed": 7,
       "articles": [
         {

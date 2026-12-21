@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:57:47.644359+00:00",
+  "generated_at": "2026-12-21T13:42:55.390706+00:00",
   "games": {},
   "futures": {
     "grand canyon": {
@@ -130,23 +130,6 @@
         }
       }
     },
-    "uconn": {
-      "espn_id": "41",
-      "markets": {
-        "ncaa(b)_-_to_make_the_final_4": {
-          "moneyline": "+410",
-          "implied_pct": 19.6
-        },
-        "big_east_conference_winner": {
-          "moneyline": "+164",
-          "implied_pct": 37.9
-        },
-        "championship": {
-          "moneyline": "+1900",
-          "implied_pct": 5.0
-        }
-      }
-    },
     "michigan st": {
       "espn_id": "127",
       "markets": {
@@ -161,6 +144,23 @@
         "championship": {
           "moneyline": "+3100",
           "implied_pct": 3.1
+        }
+      }
+    },
+    "uconn": {
+      "espn_id": "41",
+      "markets": {
+        "ncaa(b)_-_to_make_the_final_4": {
+          "moneyline": "+420",
+          "implied_pct": 19.2
+        },
+        "big_east_conference_winner": {
+          "moneyline": "+164",
+          "implied_pct": 37.9
+        },
+        "championship": {
+          "moneyline": "+2000",
+          "implied_pct": 4.8
         }
       }
     },
@@ -253,16 +253,16 @@
       "espn_id": "258",
       "markets": {
         "ncaa(b)_-_to_make_the_final_4": {
-          "moneyline": "+700",
-          "implied_pct": 12.5
+          "moneyline": "+650",
+          "implied_pct": 13.3
         },
         "atlantic_coast_conference_winner": {
           "moneyline": "+405",
           "implied_pct": 19.8
         },
         "championship": {
-          "moneyline": "+3000",
-          "implied_pct": 3.2
+          "moneyline": "+2700",
+          "implied_pct": 3.6
         }
       }
     },
@@ -753,15 +753,6 @@
         "mid-american_conference_winner": {
           "moneyline": "+270",
           "implied_pct": 27.0
-        }
-      }
-    },
-    "santa barbara": {
-      "espn_id": "2540",
-      "markets": {
-        "big_west_conference_winner": {
-          "moneyline": "-144",
-          "implied_pct": 59.0
         }
       }
     }

@@ -80,18 +80,18 @@
     "seed": 3
   },
   {
-    "bracket_name": "St John's",
-    "espn_id": "2599",
-    "displayName": "St. John's Red Storm",
-    "location": "St. John's",
-    "region": "South",
-    "seed": 3
-  },
-  {
     "bracket_name": "Texas",
     "espn_id": "251",
     "displayName": "Texas Longhorns",
     "location": "Texas",
+    "region": "South",
+    "seed": 3
+  },
+  {
+    "bracket_name": "St John's",
+    "espn_id": "2599",
+    "displayName": "St. John's Red Storm",
+    "location": "St. John's",
     "region": "Midwest",
     "seed": 3
   },
@@ -192,18 +192,18 @@
     "seed": 6
   },
   {
-    "bracket_name": "USC",
-    "espn_id": "30",
-    "displayName": "USC Trojans",
-    "location": "USC",
-    "region": "East",
-    "seed": 7
-  },
-  {
     "bracket_name": "Louisville",
     "espn_id": "97",
     "displayName": "Louisville Cardinals",
     "location": "Louisville",
+    "region": "East",
+    "seed": 7
+  },
+  {
+    "bracket_name": "USC",
+    "espn_id": "30",
+    "displayName": "USC Trojans",
+    "location": "USC",
     "region": "West",
     "seed": 7
   },
@@ -288,18 +288,18 @@
     "seed": 9
   },
   {
-    "bracket_name": "TCU",
-    "espn_id": "2628",
-    "displayName": "TCU Horned Frogs",
-    "location": "TCU",
-    "region": "Midwest",
-    "seed": 10
-  },
-  {
     "bracket_name": "Ohio State",
     "espn_id": "194",
     "displayName": "Ohio State Buckeyes",
     "location": "Ohio State",
+    "region": "Midwest",
+    "seed": 10
+  },
+  {
+    "bracket_name": "TCU",
+    "espn_id": "2628",
+    "displayName": "TCU Horned Frogs",
+    "location": "TCU",
     "region": "South",
     "seed": 10
   },
@@ -480,11 +480,19 @@
     "seed": 15
   },
   {
+    "bracket_name": "Bethune",
+    "espn_id": "2065",
+    "displayName": "Bethune-Cookman Wildcats",
+    "location": "Bethune-Cookman",
+    "region": "Midwest",
+    "seed": 16
+  },
+  {
     "bracket_name": "Howard",
     "espn_id": "47",
     "displayName": "Howard Bison",
     "location": "Howard",
-    "region": "Midwest",
+    "region": "South",
     "seed": 16
   },
   {
@@ -492,22 +500,14 @@
     "espn_id": "261",
     "displayName": "Vermont Catamounts",
     "location": "Vermont",
-    "region": "South",
-    "seed": 16
-  },
-  {
-    "bracket_name": "Bethune",
-    "espn_id": "2065",
-    "displayName": "Bethune-Cookman Wildcats",
-    "location": "Bethune-Cookman",
     "region": "West",
     "seed": 16
   },
   {
-    "bracket_name": "Long Island",
-    "espn_id": "112358",
-    "displayName": "Long Island University Sharks",
-    "location": "Long Island University",
+    "bracket_name": "Mercyhurst",
+    "espn_id": "2385",
+    "displayName": "Mercyhurst Lakers",
+    "location": "Mercyhurst",
     "region": "East",
     "seed": 16
   }
