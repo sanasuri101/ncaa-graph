@@ -120,18 +120,18 @@
     "seed": 4
   },
   {
-    "bracket_name": "Iowa State",
-    "espn_id": "66",
-    "displayName": "Iowa State Cyclones",
-    "location": "Iowa State",
-    "region": "East",
-    "seed": 4
-  },
-  {
     "bracket_name": "UCLA",
     "espn_id": "26",
     "displayName": "UCLA Bruins",
     "location": "UCLA",
+    "region": "East",
+    "seed": 4
+  },
+  {
+    "bracket_name": "Iowa State",
+    "espn_id": "66",
+    "displayName": "Iowa State Cyclones",
+    "location": "Iowa State",
     "region": "East",
     "seed": 5
   },
@@ -480,18 +480,18 @@
     "seed": 15
   },
   {
-    "bracket_name": "Bethune",
-    "espn_id": "2065",
-    "displayName": "Bethune-Cookman Wildcats",
-    "location": "Bethune-Cookman",
-    "region": "Midwest",
-    "seed": 16
-  },
-  {
     "bracket_name": "Howard",
     "espn_id": "47",
     "displayName": "Howard Bison",
     "location": "Howard",
+    "region": "Midwest",
+    "seed": 16
+  },
+  {
+    "bracket_name": "Bethune",
+    "espn_id": "2065",
+    "displayName": "Bethune-Cookman Wildcats",
+    "location": "Bethune-Cookman",
     "region": "South",
     "seed": 16
   },

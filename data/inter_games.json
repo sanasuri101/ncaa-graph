@@ -1005,6 +1005,36 @@
     "venue": "T-Mobile Center"
   },
   {
+    "id": "401917547",
+    "date": "2026-11-26",
+    "name": "UCLA Bruins at Saint Mary's Gaels",
+    "team1_id": "2608",
+    "team1_name": "Saint Mary's Gaels",
+    "team1_score": "85",
+    "team1_winner": true,
+    "team2_id": "26",
+    "team2_name": "UCLA Bruins",
+    "team2_score": "70",
+    "team2_winner": false,
+    "neutral": true,
+    "venue": "Jenny Craig Pavilion"
+  },
+  {
+    "id": "401926138",
+    "date": "2026-12-06",
+    "name": "Gonzaga Bulldogs at UCLA Bruins",
+    "team1_id": "26",
+    "team1_name": "UCLA Bruins",
+    "team1_score": "89",
+    "team1_winner": true,
+    "team2_id": "2250",
+    "team2_name": "Gonzaga Bulldogs",
+    "team2_score": "81",
+    "team2_winner": false,
+    "neutral": true,
+    "venue": "Honda Center"
+  },
+  {
     "id": "401920529",
     "date": "2026-11-26",
     "name": "Tennessee Volunteers at Iowa State Cyclones",
@@ -1048,36 +1078,6 @@
     "team2_winner": true,
     "neutral": false,
     "venue": "Carver-Hawkeye Arena"
-  },
-  {
-    "id": "401917547",
-    "date": "2026-11-26",
-    "name": "UCLA Bruins at Saint Mary's Gaels",
-    "team1_id": "2608",
-    "team1_name": "Saint Mary's Gaels",
-    "team1_score": "85",
-    "team1_winner": true,
-    "team2_id": "26",
-    "team2_name": "UCLA Bruins",
-    "team2_score": "70",
-    "team2_winner": false,
-    "neutral": true,
-    "venue": "Jenny Craig Pavilion"
-  },
-  {
-    "id": "401926138",
-    "date": "2026-12-06",
-    "name": "Gonzaga Bulldogs at UCLA Bruins",
-    "team1_id": "26",
-    "team1_name": "UCLA Bruins",
-    "team1_score": "89",
-    "team1_winner": true,
-    "team2_id": "2250",
-    "team2_name": "Gonzaga Bulldogs",
-    "team2_score": "81",
-    "team2_winner": false,
-    "neutral": true,
-    "venue": "Honda Center"
   },
   {
     "id": "401906851",
