@@ -198,18 +198,18 @@
       "seed": 6
     },
     {
-      "bracket_name": "Marquette",
-      "espn_id": "269",
-      "displayName": "Marquette Golden Eagles",
-      "location": "Marquette",
-      "region": "East",
-      "seed": 7
-    },
-    {
       "bracket_name": "Louisville",
       "espn_id": "97",
       "displayName": "Louisville Cardinals",
       "location": "Louisville",
+      "region": "East",
+      "seed": 7
+    },
+    {
+      "bracket_name": "Marquette",
+      "espn_id": "269",
+      "displayName": "Marquette Golden Eagles",
+      "location": "Marquette",
       "region": "West",
       "seed": 7
     },
@@ -270,18 +270,18 @@
       "seed": 9
     },
     {
-      "bracket_name": "Baylor",
-      "espn_id": "239",
-      "displayName": "Baylor Bears",
-      "location": "Baylor",
-      "region": "West",
-      "seed": 9
-    },
-    {
       "bracket_name": "Tennessee",
       "espn_id": "2633",
       "displayName": "Tennessee Volunteers",
       "location": "Tennessee",
+      "region": "West",
+      "seed": 9
+    },
+    {
+      "bracket_name": "Baylor",
+      "espn_id": "239",
+      "displayName": "Baylor Bears",
+      "location": "Baylor",
       "region": "South",
       "seed": 9
     },
@@ -302,10 +302,10 @@
       "seed": 10
     },
     {
-      "bracket_name": "TCU",
-      "espn_id": "2628",
-      "displayName": "TCU Horned Frogs",
-      "location": "TCU",
+      "bracket_name": "Creighton",
+      "espn_id": "156",
+      "displayName": "Creighton Bluejays",
+      "location": "Creighton",
       "region": "South",
       "seed": 10
     },
@@ -462,10 +462,10 @@
       "seed": 15
     },
     {
-      "bracket_name": "UT Martin",
-      "espn_id": "2630",
-      "displayName": "UT Martin Skyhawks",
-      "location": "UT Martin",
+      "bracket_name": "Tennessee St",
+      "espn_id": "2634",
+      "displayName": "Tennessee State Tigers",
+      "location": "Tennessee State",
       "region": "West",
       "seed": 15
     },
@@ -520,10 +520,10 @@
   ],
   "bubble": [
     {
-      "bracket_name": "Creighton",
-      "espn_id": "156",
-      "displayName": "Creighton Bluejays",
-      "location": "Creighton",
+      "bracket_name": "TCU",
+      "espn_id": "2628",
+      "displayName": "TCU Horned Frogs",
+      "location": "TCU",
       "region": "bubble",
       "seed": null
     },

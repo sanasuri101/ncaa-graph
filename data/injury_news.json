@@ -1,44 +1,7 @@
 {
-  "generated_at": "2026-12-22T13:07:06.696901+00:00",
+  "generated_at": "2026-12-22T22:40:28.241867+00:00",
   "flagged_teams": 6,
   "teams": {
-    "2641": {
-      "bracket_name": "Texas Tech",
-      "region": "East",
-      "seed": 5,
-      "articles": [
-        {
-          "headline": "Texas Tech star JT Toppin's return from torn ACL pushed back",
-          "description": "Texas Tech head coach Grant McCasland said star forward JT Toppin's timeline to return has been pushed back.",
-          "published": "2026-12-22",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50854543/texas-tech-star-toppin-return-torn-acl-pushed-back"
-        },
-        {
-          "headline": "Texas Tech star JT Toppin's return from torn ACL pushed back",
-          "description": "Texas Tech head coach Grant McCasland said star forward JT Toppin's timeline to return has been pushed back.",
-          "published": "2026-12-22",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50854543/texas-tech-star-toppin-return-torn-acl-pushed-back"
-        },
-        {
-          "headline": "Texas Tech star JT Toppin's return from torn ACL pushed back",
-          "description": "Texas Tech head coach Grant McCasland said star forward JT Toppin's timeline to return has been pushed back.",
-          "published": "2026-12-22",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50854543/texas-tech-star-toppin-return-torn-acl-pushed-back"
-        },
-        {
-          "headline": "Texas Tech star JT Toppin's return from torn ACL pushed back",
-          "description": "Texas Tech head coach Grant McCasland said star forward JT Toppin's timeline to return has been pushed back.",
-          "published": "2026-12-22",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50854543/texas-tech-star-toppin-return-torn-acl-pushed-back"
-        },
-        {
-          "headline": "Texas Tech star JT Toppin's return from torn ACL pushed back",
-          "description": "Texas Tech head coach Grant McCasland said star forward JT Toppin's timeline to return has been pushed back.",
-          "published": "2026-12-22",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50854543/texas-tech-star-toppin-return-torn-acl-pushed-back"
-        }
-      ]
-    },
     "150": {
       "bracket_name": "Duke",
       "region": "South",
@@ -76,10 +39,47 @@
         }
       ]
     },
-    "130": {
-      "bracket_name": "Michigan",
+    "2641": {
+      "bracket_name": "Texas Tech",
       "region": "East",
-      "seed": 9,
+      "seed": 5,
+      "articles": [
+        {
+          "headline": "Texas Tech star JT Toppin's return from torn ACL pushed back",
+          "description": "Texas Tech head coach Grant McCasland said star forward JT Toppin's timeline to return has been pushed back.",
+          "published": "2026-12-22",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50854543/texas-tech-star-toppin-return-torn-acl-pushed-back"
+        },
+        {
+          "headline": "Texas Tech star JT Toppin's return from torn ACL pushed back",
+          "description": "Texas Tech head coach Grant McCasland said star forward JT Toppin's timeline to return has been pushed back.",
+          "published": "2026-12-22",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50854543/texas-tech-star-toppin-return-torn-acl-pushed-back"
+        },
+        {
+          "headline": "Texas Tech star JT Toppin's return from torn ACL pushed back",
+          "description": "Texas Tech head coach Grant McCasland said star forward JT Toppin's timeline to return has been pushed back.",
+          "published": "2026-12-22",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50854543/texas-tech-star-toppin-return-torn-acl-pushed-back"
+        },
+        {
+          "headline": "Texas Tech star JT Toppin's return from torn ACL pushed back",
+          "description": "Texas Tech head coach Grant McCasland said star forward JT Toppin's timeline to return has been pushed back.",
+          "published": "2026-12-22",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50854543/texas-tech-star-toppin-return-torn-acl-pushed-back"
+        },
+        {
+          "headline": "Texas Tech star JT Toppin's return from torn ACL pushed back",
+          "description": "Texas Tech head coach Grant McCasland said star forward JT Toppin's timeline to return has been pushed back.",
+          "published": "2026-12-22",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50854543/texas-tech-star-toppin-return-torn-acl-pushed-back"
+        }
+      ]
+    },
+    "97": {
+      "bracket_name": "Louisville",
+      "region": "East",
+      "seed": 7,
       "articles": [
         {
           "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
@@ -89,10 +89,10 @@
         }
       ]
     },
-    "97": {
-      "bracket_name": "Louisville",
-      "region": "West",
-      "seed": 7,
+    "130": {
+      "bracket_name": "Michigan",
+      "region": "East",
+      "seed": 9,
       "articles": [
         {
           "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
