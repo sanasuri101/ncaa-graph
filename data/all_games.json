@@ -1590,6 +1590,21 @@
     "venue": "PeoplesBank Arena"
   },
   {
+    "id": "401920578",
+    "date": "2026-12-23",
+    "name": "Georgetown Hoyas at UConn Huskies",
+    "team1_id": "41",
+    "team1_name": "UConn Huskies",
+    "team1_score": "87",
+    "team1_winner": true,
+    "team2_id": "46",
+    "team2_name": "Georgetown Hoyas",
+    "team2_score": "63",
+    "team2_winner": false,
+    "neutral": false,
+    "venue": "PeoplesBank Arena"
+  },
+  {
     "id": "401906863",
     "date": "2026-11-03",
     "name": "Chicago State Cougars at Texas Longhorns",
