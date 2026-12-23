@@ -1,6 +1,25 @@
 {
-  "generated_at": "2026-12-22T22:40:28.242573+00:00",
+  "generated_at": "2026-12-23T12:50:37.469504+00:00",
   "teams": {
+    "252": {
+      "bracket_name": "BYU",
+      "region": "Midwest",
+      "seed": 6,
+      "adj_em_penalty": 0,
+      "players": [],
+      "notes": "",
+      "override_date": "",
+      "news_flags": [
+        {
+          "headline": "BYU's Collin Chandler expected out 4-6 weeks after wrist surgery",
+          "description": "BYU guard Collin Chandler is expected to miss four to six weeks after undergoing wrist surgery.",
+          "published": "2026-12-10",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50737981/byu-collin-chandler-4-6-weeks-wrist-surgery"
+        }
+      ],
+      "has_override": false,
+      "has_news_flag": true
+    },
     "150": {
       "bracket_name": "Duke",
       "region": "South",
@@ -16,6 +35,44 @@
           "published": "2026-12-22",
           "url": "https://www.espn.com/mens-college-basketball/story/_/id/50854543/texas-tech-star-toppin-return-torn-acl-pushed-back"
         },
+        {
+          "headline": "Texas Tech star JT Toppin's return from torn ACL pushed back",
+          "description": "Texas Tech head coach Grant McCasland said star forward JT Toppin's timeline to return has been pushed back.",
+          "published": "2026-12-22",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50854543/texas-tech-star-toppin-return-torn-acl-pushed-back"
+        }
+      ],
+      "has_override": false,
+      "has_news_flag": true
+    },
+    "97": {
+      "bracket_name": "Louisville",
+      "region": "South",
+      "seed": 7,
+      "adj_em_penalty": 0,
+      "players": [],
+      "notes": "",
+      "override_date": "",
+      "news_flags": [
+        {
+          "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
+          "description": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
+          "published": "2026-12-05",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
+        }
+      ],
+      "has_override": false,
+      "has_news_flag": true
+    },
+    "2641": {
+      "bracket_name": "Texas Tech",
+      "region": "West",
+      "seed": 4,
+      "adj_em_penalty": 0,
+      "players": [],
+      "notes": "",
+      "override_date": "",
+      "news_flags": [
         {
           "headline": "Texas Tech star JT Toppin's return from torn ACL pushed back",
           "description": "Texas Tech head coach Grant McCasland said star forward JT Toppin's timeline to return has been pushed back.",
@@ -71,75 +128,6 @@
           "description": "\u2014 Braylon Mullins scored 19 of his 23 points in the first half and Oskar Giltay finished with a career-high 21 points to go with 13 rebounds as No. 16 UConn rolled to a 97-54 win over Delaware State o",
           "published": "2026-12-16",
           "url": "http://www.espn.com/ncb/recap?gameId=401920689"
-        }
-      ],
-      "has_override": false,
-      "has_news_flag": true
-    },
-    "2641": {
-      "bracket_name": "Texas Tech",
-      "region": "East",
-      "seed": 5,
-      "adj_em_penalty": 0,
-      "players": [],
-      "notes": "",
-      "override_date": "",
-      "news_flags": [
-        {
-          "headline": "Texas Tech star JT Toppin's return from torn ACL pushed back",
-          "description": "Texas Tech head coach Grant McCasland said star forward JT Toppin's timeline to return has been pushed back.",
-          "published": "2026-12-22",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50854543/texas-tech-star-toppin-return-torn-acl-pushed-back"
-        },
-        {
-          "headline": "Texas Tech star JT Toppin's return from torn ACL pushed back",
-          "description": "Texas Tech head coach Grant McCasland said star forward JT Toppin's timeline to return has been pushed back.",
-          "published": "2026-12-22",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50854543/texas-tech-star-toppin-return-torn-acl-pushed-back"
-        },
-        {
-          "headline": "Texas Tech star JT Toppin's return from torn ACL pushed back",
-          "description": "Texas Tech head coach Grant McCasland said star forward JT Toppin's timeline to return has been pushed back.",
-          "published": "2026-12-22",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50854543/texas-tech-star-toppin-return-torn-acl-pushed-back"
-        }
-      ],
-      "has_override": false,
-      "has_news_flag": true
-    },
-    "252": {
-      "bracket_name": "BYU",
-      "region": "East",
-      "seed": 6,
-      "adj_em_penalty": 0,
-      "players": [],
-      "notes": "",
-      "override_date": "",
-      "news_flags": [
-        {
-          "headline": "BYU's Collin Chandler expected out 4-6 weeks after wrist surgery",
-          "description": "BYU guard Collin Chandler is expected to miss four to six weeks after undergoing wrist surgery.",
-          "published": "2026-12-10",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50737981/byu-collin-chandler-4-6-weeks-wrist-surgery"
-        }
-      ],
-      "has_override": false,
-      "has_news_flag": true
-    },
-    "97": {
-      "bracket_name": "Louisville",
-      "region": "East",
-      "seed": 7,
-      "adj_em_penalty": 0,
-      "players": [],
-      "notes": "",
-      "override_date": "",
-      "news_flags": [
-        {
-          "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
-          "description": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
-          "published": "2026-12-05",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
         }
       ],
       "has_override": false,
