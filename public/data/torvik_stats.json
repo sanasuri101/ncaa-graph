@@ -1,7 +1,7 @@
 {
   "season": 2027,
   "source": "ESPN box scores, computed by scripts/team_stats.py",
-  "generated_at": "2026-12-24T12:54:18.721291+00:00",
+  "generated_at": "2026-12-24T22:22:44.032462+00:00",
   "teams": {
     "356": {
       "espn_id": "356",
