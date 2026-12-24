@@ -1,44 +1,6 @@
 {
-  "generated_at": "2026-12-23T22:28:08.390619+00:00",
+  "generated_at": "2026-12-24T12:55:41.955571+00:00",
   "teams": {
-    "130": {
-      "bracket_name": "Michigan",
-      "region": "East",
-      "seed": 9,
-      "adj_em_penalty": 0,
-      "players": [],
-      "notes": "",
-      "override_date": "",
-      "news_flags": [
-        {
-          "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
-          "description": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
-          "published": "2026-12-05",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
-        }
-      ],
-      "has_override": false,
-      "has_news_flag": true
-    },
-    "252": {
-      "bracket_name": "BYU",
-      "region": "Midwest",
-      "seed": 6,
-      "adj_em_penalty": 0,
-      "players": [],
-      "notes": "",
-      "override_date": "",
-      "news_flags": [
-        {
-          "headline": "BYU's Collin Chandler expected out 4-6 weeks after wrist surgery",
-          "description": "BYU guard Collin Chandler is expected to miss four to six weeks after undergoing wrist surgery.",
-          "published": "2026-12-10",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50737981/byu-collin-chandler-4-6-weeks-wrist-surgery"
-        }
-      ],
-      "has_override": false,
-      "has_news_flag": true
-    },
     "150": {
       "bracket_name": "Duke",
       "region": "South",
@@ -64,6 +26,37 @@
       "has_override": false,
       "has_news_flag": true
     },
+    "269": {
+      "bracket_name": "Marquette",
+      "region": "East",
+      "seed": 7,
+      "adj_em_penalty": 0,
+      "players": [],
+      "notes": "",
+      "override_date": "",
+      "news_flags": [
+        {
+          "headline": "Marquette's Nigel James out with right hand injury",
+          "description": "Marquette apparently will have to make it through the holidays without point guard Nigel James Jr.",
+          "published": "2026-12-23",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50868721/marquette-nigel-james-right-hand-injury"
+        },
+        {
+          "headline": "Marquette's Nigel James out with right hand injury",
+          "description": "Marquette apparently will have to make it through the holidays without point guard Nigel James Jr.",
+          "published": "2026-12-23",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50868721/marquette-nigel-james-right-hand-injury"
+        },
+        {
+          "headline": "Marquette's Nigel James out with right hand injury",
+          "description": "Marquette apparently will have to make it through the holidays without point guard Nigel James Jr.",
+          "published": "2026-12-23",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50868721/marquette-nigel-james-right-hand-injury"
+        }
+      ],
+      "has_override": false,
+      "has_news_flag": true
+    },
     "41": {
       "bracket_name": "UConn",
       "region": "East",
@@ -74,10 +67,10 @@
       "override_date": "",
       "news_flags": [
         {
-          "headline": "UConn's Silas Demary Jr. set for hand surgery, out at least 4-6 weeks",
-          "description": "UConn guard Silas Demary Jr. will be reevaluated in four to six weeks after he suffered a left hand injury in practice that will require surgery.",
+          "headline": "Hines, Mullins star as No. 21 UConn overcomes absence of Demary to top Georgetown in Big East opener",
+          "description": "\u2014 Na'jai Hines had 23 points and seven rebounds and Braylon Mullins added 19 points as No. 21 UConn rolled to an 87-63 win over Georgetown in its Big East opener, despite playing without injured point",
           "published": "2026-12-23",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50866480/uconn-silas-demary-jr-suffers-hand-injury-practice"
+          "url": "http://www.espn.com/ncb/recap?gameId=401920578"
         },
         {
           "headline": "UConn's Silas Demary Jr. set for hand surgery, out at least 4-6 weeks",
@@ -86,41 +79,29 @@
           "url": "https://www.espn.com/mens-college-basketball/story/_/id/50866480/uconn-silas-demary-jr-suffers-hand-injury-practice"
         },
         {
-          "headline": "UConn's Silas Demary Jr. set for hand surgery, out at least 4-6 weeks",
-          "description": "UConn guard Silas Demary Jr. will be reevaluated in four to six weeks after he suffered a left hand injury in practice that will require surgery.",
+          "headline": "Hines, Mullins star as No. 21 UConn overcomes absence of Demary to top Georgetown in Big East opener",
+          "description": "\u2014 Na'jai Hines had 23 points and seven rebounds and Braylon Mullins added 19 points as No. 21 UConn rolled to an 87-63 win over Georgetown in its Big East opener, despite playing without injured point",
           "published": "2026-12-23",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50866480/uconn-silas-demary-jr-suffers-hand-injury-practice"
+          "url": "http://www.espn.com/ncb/recap?gameId=401920578"
         }
       ],
       "has_override": false,
       "has_news_flag": true
     },
-    "269": {
-      "bracket_name": "Marquette",
-      "region": "West",
-      "seed": 7,
+    "252": {
+      "bracket_name": "BYU",
+      "region": "Midwest",
+      "seed": 6,
       "adj_em_penalty": 0,
       "players": [],
       "notes": "",
       "override_date": "",
       "news_flags": [
         {
-          "headline": "Marquette's Nigel James out with right hand injury",
-          "description": "Marquette apparently will have to make it through the holidays without point guard Nigel James Jr.",
-          "published": "2026-12-23",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50868721/marquette-nigel-james-right-hand-injury"
-        },
-        {
-          "headline": "Marquette's Nigel James out with right hand injury",
-          "description": "Marquette apparently will have to make it through the holidays without point guard Nigel James Jr.",
-          "published": "2026-12-23",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50868721/marquette-nigel-james-right-hand-injury"
-        },
-        {
-          "headline": "Marquette's Nigel James out with right hand injury",
-          "description": "Marquette apparently will have to make it through the holidays without point guard Nigel James Jr.",
-          "published": "2026-12-23",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50868721/marquette-nigel-james-right-hand-injury"
+          "headline": "BYU's Collin Chandler expected out 4-6 weeks after wrist surgery",
+          "description": "BYU guard Collin Chandler is expected to miss four to six weeks after undergoing wrist surgery.",
+          "published": "2026-12-10",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50737981/byu-collin-chandler-4-6-weeks-wrist-surgery"
         }
       ],
       "has_override": false,
@@ -130,6 +111,25 @@
       "bracket_name": "Louisville",
       "region": "South",
       "seed": 7,
+      "adj_em_penalty": 0,
+      "players": [],
+      "notes": "",
+      "override_date": "",
+      "news_flags": [
+        {
+          "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
+          "description": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
+          "published": "2026-12-05",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
+        }
+      ],
+      "has_override": false,
+      "has_news_flag": true
+    },
+    "130": {
+      "bracket_name": "Michigan",
+      "region": "East",
+      "seed": 9,
       "adj_em_penalty": 0,
       "players": [],
       "notes": "",

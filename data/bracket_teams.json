@@ -80,18 +80,18 @@
     "seed": 3
   },
   {
-    "bracket_name": "Miami",
-    "espn_id": "2390",
-    "displayName": "Miami Hurricanes",
-    "location": "Miami",
-    "region": "South",
-    "seed": 3
-  },
-  {
     "bracket_name": "St John's",
     "espn_id": "2599",
     "displayName": "St. John's Red Storm",
     "location": "St. John's",
+    "region": "South",
+    "seed": 3
+  },
+  {
+    "bracket_name": "Miami",
+    "espn_id": "2390",
+    "displayName": "Miami Hurricanes",
+    "location": "Miami",
     "region": "Midwest",
     "seed": 3
   },
@@ -120,35 +120,27 @@
     "seed": 4
   },
   {
-    "bracket_name": "Nebraska",
-    "espn_id": "158",
-    "displayName": "Nebraska Cornhuskers",
-    "location": "Nebraska",
-    "region": "East",
-    "seed": 4
-  },
-  {
     "bracket_name": "Iowa State",
     "espn_id": "66",
     "displayName": "Iowa State Cyclones",
     "location": "Iowa State",
     "region": "East",
-    "seed": 5
+    "seed": 4
   },
   {
     "bracket_name": "Michigan St",
     "espn_id": "127",
     "displayName": "Michigan State Spartans",
     "location": "Michigan State",
-    "region": "West",
+    "region": "East",
     "seed": 5
   },
   {
-    "bracket_name": "LSU",
-    "espn_id": "99",
-    "displayName": "LSU Tigers",
-    "location": "LSU",
-    "region": "South",
+    "bracket_name": "Nebraska",
+    "espn_id": "158",
+    "displayName": "Nebraska Cornhuskers",
+    "location": "Nebraska",
+    "region": "West",
     "seed": 5
   },
   {
@@ -156,6 +148,14 @@
     "espn_id": "2250",
     "displayName": "Gonzaga Bulldogs",
     "location": "Gonzaga",
+    "region": "South",
+    "seed": 5
+  },
+  {
+    "bracket_name": "LSU",
+    "espn_id": "99",
+    "displayName": "LSU Tigers",
+    "location": "LSU",
     "region": "Midwest",
     "seed": 5
   },
@@ -192,18 +192,18 @@
     "seed": 6
   },
   {
-    "bracket_name": "USC",
-    "espn_id": "30",
-    "displayName": "USC Trojans",
-    "location": "USC",
-    "region": "East",
-    "seed": 7
-  },
-  {
     "bracket_name": "Marquette",
     "espn_id": "269",
     "displayName": "Marquette Golden Eagles",
     "location": "Marquette",
+    "region": "East",
+    "seed": 7
+  },
+  {
+    "bracket_name": "USC",
+    "espn_id": "30",
+    "displayName": "USC Trojans",
+    "location": "USC",
     "region": "West",
     "seed": 7
   },

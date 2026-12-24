@@ -1,10 +1,47 @@
 {
-  "generated_at": "2026-12-23T22:28:08.322355+00:00",
+  "generated_at": "2026-12-24T12:55:41.954684+00:00",
   "flagged_teams": 7,
   "teams": {
+    "41": {
+      "bracket_name": "UConn",
+      "region": "East",
+      "seed": 3,
+      "articles": [
+        {
+          "headline": "Hines, Mullins star as No. 21 UConn overcomes absence of Demary to top Georgetown in Big East opener",
+          "description": "\u2014 Na'jai Hines had 23 points and seven rebounds and Braylon Mullins added 19 points as No. 21 UConn rolled to an 87-63 win over Georgetown in its Big East opener, despite playing without injured point",
+          "published": "2026-12-23",
+          "url": "http://www.espn.com/ncb/recap?gameId=401920578"
+        },
+        {
+          "headline": "UConn's Silas Demary Jr. set for hand surgery, out at least 4-6 weeks",
+          "description": "UConn guard Silas Demary Jr. will be reevaluated in four to six weeks after he suffered a left hand injury in practice that will require surgery.",
+          "published": "2026-12-23",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50866480/uconn-silas-demary-jr-suffers-hand-injury-practice"
+        },
+        {
+          "headline": "Hines, Mullins star as No. 21 UConn overcomes absence of Demary to top Georgetown in Big East opener",
+          "description": "\u2014 Na'jai Hines had 23 points and seven rebounds and Braylon Mullins added 19 points as No. 21 UConn rolled to an 87-63 win over Georgetown in its Big East opener, despite playing without injured point",
+          "published": "2026-12-23",
+          "url": "http://www.espn.com/ncb/recap?gameId=401920578"
+        },
+        {
+          "headline": "UConn's Silas Demary Jr. set for hand surgery, out at least 4-6 weeks",
+          "description": "UConn guard Silas Demary Jr. will be reevaluated in four to six weeks after he suffered a left hand injury in practice that will require surgery.",
+          "published": "2026-12-23",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50866480/uconn-silas-demary-jr-suffers-hand-injury-practice"
+        },
+        {
+          "headline": "Hines, Mullins star as No. 21 UConn overcomes absence of Demary to top Georgetown in Big East opener",
+          "description": "\u2014 Na'jai Hines had 23 points and seven rebounds and Braylon Mullins added 19 points as No. 21 UConn rolled to an 87-63 win over Georgetown in its Big East opener, despite playing without injured point",
+          "published": "2026-12-23",
+          "url": "http://www.espn.com/ncb/recap?gameId=401920578"
+        }
+      ]
+    },
     "269": {
       "bracket_name": "Marquette",
-      "region": "West",
+      "region": "East",
       "seed": 7,
       "articles": [
         {
@@ -33,47 +70,10 @@
         }
       ]
     },
-    "41": {
-      "bracket_name": "UConn",
-      "region": "East",
-      "seed": 3,
-      "articles": [
-        {
-          "headline": "UConn's Silas Demary Jr. set for hand surgery, out at least 4-6 weeks",
-          "description": "UConn guard Silas Demary Jr. will be reevaluated in four to six weeks after he suffered a left hand injury in practice that will require surgery.",
-          "published": "2026-12-23",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50866480/uconn-silas-demary-jr-suffers-hand-injury-practice"
-        },
-        {
-          "headline": "UConn's Silas Demary Jr. set for hand surgery, out at least 4-6 weeks",
-          "description": "UConn guard Silas Demary Jr. will be reevaluated in four to six weeks after he suffered a left hand injury in practice that will require surgery.",
-          "published": "2026-12-23",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50866480/uconn-silas-demary-jr-suffers-hand-injury-practice"
-        },
-        {
-          "headline": "UConn's Silas Demary Jr. set for hand surgery, out at least 4-6 weeks",
-          "description": "UConn guard Silas Demary Jr. will be reevaluated in four to six weeks after he suffered a left hand injury in practice that will require surgery.",
-          "published": "2026-12-23",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50866480/uconn-silas-demary-jr-suffers-hand-injury-practice"
-        },
-        {
-          "headline": "UConn's Silas Demary Jr. set for hand surgery, out at least 4-6 weeks",
-          "description": "UConn guard Silas Demary Jr. will be reevaluated in four to six weeks after he suffered a left hand injury in practice that will require surgery.",
-          "published": "2026-12-23",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50866480/uconn-silas-demary-jr-suffers-hand-injury-practice"
-        },
-        {
-          "headline": "Starting center Na'jai Hines hurts ankle in latest injury concern for UConn",
-          "description": "UConn starting center Na'jai Hines sustained an ankle injury with 3:49 left in the first half Tuesday night and did not return during a 97-54 victory over Delaware State.",
-          "published": "2026-12-16",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50795524/uconn-starting-center-najai-hines-injures-ankle-win-vs-delaware-state"
-        }
-      ]
-    },
-    "130": {
-      "bracket_name": "Michigan",
-      "region": "East",
-      "seed": 9,
+    "97": {
+      "bracket_name": "Louisville",
+      "region": "South",
+      "seed": 7,
       "articles": [
         {
           "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
@@ -83,10 +83,10 @@
         }
       ]
     },
-    "97": {
-      "bracket_name": "Louisville",
-      "region": "South",
-      "seed": 7,
+    "130": {
+      "bracket_name": "Michigan",
+      "region": "East",
+      "seed": 9,
       "articles": [
         {
           "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",

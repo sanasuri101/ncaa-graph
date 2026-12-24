@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:27:42.760088+00:00",
+  "generated_at": "2026-12-24T12:55:09.064131+00:00",
   "games": {},
   "futures": {
     "western ky": {
@@ -137,6 +137,10 @@
           "moneyline": "+420",
           "implied_pct": 19.2
         },
+        "big_east_conference_winner": {
+          "moneyline": "+200",
+          "implied_pct": 33.3
+        },
         "championship": {
           "moneyline": "+2000",
           "implied_pct": 4.8
@@ -217,6 +221,10 @@
         "ncaa(b)_-_to_make_the_final_4": {
           "moneyline": "+650",
           "implied_pct": 13.3
+        },
+        "big_east_conference_winner": {
+          "moneyline": "+150",
+          "implied_pct": 40.0
         },
         "championship": {
           "moneyline": "+2500",
@@ -511,6 +519,10 @@
         "ncaa(b)_-_to_make_the_final_4": {
           "moneyline": "+3500",
           "implied_pct": 2.8
+        },
+        "big_east_conference_winner": {
+          "moneyline": "+255",
+          "implied_pct": 28.2
         },
         "championship": {
           "moneyline": "+15000",
