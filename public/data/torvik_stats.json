@@ -1,7 +1,7 @@
 {
   "season": 2027,
   "source": "ESPN box scores, computed by scripts/team_stats.py",
-  "generated_at": "2026-12-24T22:22:44.032462+00:00",
+  "generated_at": "2026-12-25T12:45:48.187222+00:00",
   "teams": {
     "356": {
       "espn_id": "356",
@@ -135,7 +135,7 @@
         "record": "13-0",
         "conf": "Southeastern",
         "wab": 2.5,
-        "sos_rank": -0.38,
+        "sos_rank": -0.39,
         "proj_barthag": null
       }
     },
@@ -455,7 +455,7 @@
         "rank": 14,
         "adj_oe": 120.3,
         "adj_de": 93.7,
-        "adj_em": 26.59,
+        "adj_em": 26.6,
         "barthag": 0.9465,
         "adj_tempo": 71.19,
         "luck": -0.058,
@@ -475,7 +475,7 @@
         "record": "12-1",
         "conf": "Big Ten",
         "wab": 2.1,
-        "sos_rank": 1.87,
+        "sos_rank": 1.88,
         "proj_barthag": null
       }
     },
@@ -489,7 +489,7 @@
         "rank": 15,
         "adj_oe": 111.6,
         "adj_de": 85.3,
-        "adj_em": 26.31,
+        "adj_em": 26.32,
         "barthag": 0.9566,
         "adj_tempo": 66.76,
         "luck": -0.209,
@@ -611,7 +611,7 @@
         "record": "12-1",
         "conf": "Big Ten",
         "wab": 2.2,
-        "sos_rank": 1.57,
+        "sos_rank": 1.56,
         "proj_barthag": null
       }
     },
@@ -660,7 +660,7 @@
         "adj_oe": 123.8,
         "adj_de": 98.6,
         "adj_em": 25.2,
-        "barthag": 0.9321,
+        "barthag": 0.932,
         "adj_tempo": 73.07,
         "luck": 0.045,
         "two_p": 61.6,
@@ -863,7 +863,7 @@
         "rank": 26,
         "adj_oe": 115.9,
         "adj_de": 91.3,
-        "adj_em": 24.57,
+        "adj_em": 24.58,
         "barthag": 0.9394,
         "adj_tempo": 71.88,
         "luck": -0.031,
@@ -1238,7 +1238,7 @@
         "adj_oe": 120.5,
         "adj_de": 99.8,
         "adj_em": 20.7,
-        "barthag": 0.8974,
+        "barthag": 0.8973,
         "adj_tempo": 72.96,
         "luck": -0.081,
         "two_p": 52.3,
@@ -2379,7 +2379,7 @@
         "record": "9-4",
         "conf": "Big Ten",
         "wab": -0.1,
-        "sos_rank": 2.96,
+        "sos_rank": 2.95,
         "proj_barthag": null
       }
     },
@@ -2585,7 +2585,7 @@
         "record": "13-0",
         "conf": "Southeastern",
         "wab": 2.5,
-        "sos_rank": -0.38,
+        "sos_rank": -0.39,
         "proj_barthag": null
       }
     },

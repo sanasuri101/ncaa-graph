@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:24:12.248068+00:00",
+  "generated_at": "2026-12-25T12:47:23.168898+00:00",
   "flagged_teams": 7,
   "teams": {
     "41": {
@@ -96,10 +96,10 @@
         }
       ]
     },
-    "150": {
-      "bracket_name": "Duke",
-      "region": "South",
-      "seed": 1,
+    "2641": {
+      "bracket_name": "Texas Tech",
+      "region": "West",
+      "seed": 4,
       "articles": [
         {
           "headline": "Texas Tech star JT Toppin's return from torn ACL pushed back",
@@ -115,10 +115,10 @@
         }
       ]
     },
-    "2641": {
-      "bracket_name": "Texas Tech",
-      "region": "West",
-      "seed": 4,
+    "150": {
+      "bracket_name": "Duke",
+      "region": "South",
+      "seed": 1,
       "articles": [
         {
           "headline": "Texas Tech star JT Toppin's return from torn ACL pushed back",
