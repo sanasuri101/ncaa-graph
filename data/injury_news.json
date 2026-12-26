@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:21:50.035076+00:00",
+  "generated_at": "2026-12-26T12:02:57.143902+00:00",
   "flagged_teams": 7,
   "teams": {
     "41": {
@@ -70,19 +70,6 @@
         }
       ]
     },
-    "97": {
-      "bracket_name": "Louisville",
-      "region": "South",
-      "seed": 7,
-      "articles": [
-        {
-          "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
-          "description": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
-          "published": "2026-12-05",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
-        }
-      ]
-    },
     "130": {
       "bracket_name": "Michigan",
       "region": "East",
@@ -96,10 +83,23 @@
         }
       ]
     },
-    "2641": {
-      "bracket_name": "Texas Tech",
-      "region": "West",
-      "seed": 4,
+    "97": {
+      "bracket_name": "Louisville",
+      "region": "South",
+      "seed": 7,
+      "articles": [
+        {
+          "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
+          "description": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
+          "published": "2026-12-05",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
+        }
+      ]
+    },
+    "150": {
+      "bracket_name": "Duke",
+      "region": "South",
+      "seed": 1,
       "articles": [
         {
           "headline": "Texas Tech star JT Toppin's return from torn ACL pushed back",
@@ -115,10 +115,10 @@
         }
       ]
     },
-    "150": {
-      "bracket_name": "Duke",
-      "region": "South",
-      "seed": 1,
+    "2641": {
+      "bracket_name": "Texas Tech",
+      "region": "West",
+      "seed": 4,
       "articles": [
         {
           "headline": "Texas Tech star JT Toppin's return from torn ACL pushed back",
