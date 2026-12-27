@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:16:42.232174+00:00",
+  "generated_at": "2026-12-27T21:46:09.337583+00:00",
   "flagged_teams": 7,
   "teams": {
     "41": {
@@ -47,39 +47,26 @@
         {
           "headline": "Marquette's Nigel James out with right hand injury",
           "description": "Marquette apparently will have to make it through the holidays without point guard Nigel James Jr.",
-          "published": "2026-12-23",
+          "published": "2026-12-27",
           "url": "https://www.espn.com/mens-college-basketball/story/_/id/50868721/marquette-nigel-james-right-hand-injury"
         },
         {
           "headline": "Marquette's Nigel James out with right hand injury",
           "description": "Marquette apparently will have to make it through the holidays without point guard Nigel James Jr.",
-          "published": "2026-12-23",
+          "published": "2026-12-27",
           "url": "https://www.espn.com/mens-college-basketball/story/_/id/50868721/marquette-nigel-james-right-hand-injury"
         },
         {
           "headline": "Marquette's Nigel James out with right hand injury",
           "description": "Marquette apparently will have to make it through the holidays without point guard Nigel James Jr.",
-          "published": "2026-12-23",
+          "published": "2026-12-27",
           "url": "https://www.espn.com/mens-college-basketball/story/_/id/50868721/marquette-nigel-james-right-hand-injury"
         },
         {
           "headline": "Marquette's Nigel James out with right hand injury",
           "description": "Marquette apparently will have to make it through the holidays without point guard Nigel James Jr.",
-          "published": "2026-12-23",
+          "published": "2026-12-27",
           "url": "https://www.espn.com/mens-college-basketball/story/_/id/50868721/marquette-nigel-james-right-hand-injury"
-        }
-      ]
-    },
-    "130": {
-      "bracket_name": "Michigan",
-      "region": "East",
-      "seed": 9,
-      "articles": [
-        {
-          "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
-          "description": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
-          "published": "2026-12-05",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
         }
       ]
     },
@@ -96,10 +83,23 @@
         }
       ]
     },
-    "150": {
-      "bracket_name": "Duke",
-      "region": "South",
-      "seed": 1,
+    "130": {
+      "bracket_name": "Michigan",
+      "region": "East",
+      "seed": 9,
+      "articles": [
+        {
+          "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
+          "description": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
+          "published": "2026-12-05",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
+        }
+      ]
+    },
+    "2641": {
+      "bracket_name": "Texas Tech",
+      "region": "West",
+      "seed": 4,
       "articles": [
         {
           "headline": "Texas Tech star JT Toppin's return from torn ACL pushed back",
@@ -115,10 +115,10 @@
         }
       ]
     },
-    "2641": {
-      "bracket_name": "Texas Tech",
-      "region": "West",
-      "seed": 4,
+    "150": {
+      "bracket_name": "Duke",
+      "region": "South",
+      "seed": 1,
       "articles": [
         {
           "headline": "Texas Tech star JT Toppin's return from torn ACL pushed back",

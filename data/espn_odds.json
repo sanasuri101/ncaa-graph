@@ -1,24 +1,7 @@
 {
-  "generated_at": "2026-12-27T12:16:20.750770+00:00",
+  "generated_at": "2026-12-27T21:45:27.769823+00:00",
   "games": {},
   "futures": {
-    "grand canyon": {
-      "espn_id": "2253",
-      "markets": {
-        "mountain_west_conference_winner": {
-          "moneyline": "+108",
-          "implied_pct": 48.1
-        },
-        "ncaa(b)_-_to_make_the_final_4": {
-          "moneyline": "+7600",
-          "implied_pct": 1.3
-        },
-        "championship": {
-          "moneyline": "+30000",
-          "implied_pct": 0.3
-        }
-      }
-    },
     "western ky": {
       "espn_id": "98",
       "markets": {
@@ -659,6 +642,19 @@
         "big_ten_conference_winner": {
           "moneyline": "+16500",
           "implied_pct": 0.6
+        },
+        "championship": {
+          "moneyline": "+30000",
+          "implied_pct": 0.3
+        }
+      }
+    },
+    "grand canyon": {
+      "espn_id": "2253",
+      "markets": {
+        "ncaa(b)_-_to_make_the_final_4": {
+          "moneyline": "+7600",
+          "implied_pct": 1.3
         },
         "championship": {
           "moneyline": "+30000",
