@@ -1,69 +1,6 @@
 {
-  "generated_at": "2026-12-27T21:46:09.338127+00:00",
+  "generated_at": "2026-12-28T14:59:44.231844+00:00",
   "teams": {
-    "150": {
-      "bracket_name": "Duke",
-      "region": "South",
-      "seed": 1,
-      "adj_em_penalty": 0,
-      "players": [],
-      "notes": "",
-      "override_date": "",
-      "news_flags": [
-        {
-          "headline": "Texas Tech star JT Toppin's return from torn ACL pushed back",
-          "description": "Texas Tech head coach Grant McCasland said star forward JT Toppin's timeline to return has been pushed back.",
-          "published": "2026-12-22",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50854543/texas-tech-star-toppin-return-torn-acl-pushed-back"
-        },
-        {
-          "headline": "Texas Tech star JT Toppin's return from torn ACL pushed back",
-          "description": "Texas Tech head coach Grant McCasland said star forward JT Toppin's timeline to return has been pushed back.",
-          "published": "2026-12-22",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50854543/texas-tech-star-toppin-return-torn-acl-pushed-back"
-        }
-      ],
-      "has_override": false,
-      "has_news_flag": true
-    },
-    "130": {
-      "bracket_name": "Michigan",
-      "region": "East",
-      "seed": 9,
-      "adj_em_penalty": 0,
-      "players": [],
-      "notes": "",
-      "override_date": "",
-      "news_flags": [
-        {
-          "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
-          "description": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
-          "published": "2026-12-05",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
-        }
-      ],
-      "has_override": false,
-      "has_news_flag": true
-    },
-    "252": {
-      "bracket_name": "BYU",
-      "region": "Midwest",
-      "seed": 6,
-      "adj_em_penalty": 0,
-      "players": [],
-      "notes": "",
-      "override_date": "",
-      "news_flags": [
-        {
-          "headline": "BYU's Collin Chandler expected out 4-6 weeks after wrist surgery",
-          "description": "BYU guard Collin Chandler is expected to miss four to six weeks after undergoing wrist surgery.",
-          "published": "2026-12-10",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50737981/byu-collin-chandler-4-6-weeks-wrist-surgery"
-        }
-      ],
-      "has_override": false,
-      "has_news_flag": true
-    },
     "269": {
       "bracket_name": "Marquette",
       "region": "East",
@@ -78,18 +15,37 @@
           "description": "Marquette apparently will have to make it through the holidays without point guard Nigel James Jr.",
           "published": "2026-12-27",
           "url": "https://www.espn.com/mens-college-basketball/story/_/id/50868721/marquette-nigel-james-right-hand-injury"
+        }
+      ],
+      "has_override": false,
+      "has_news_flag": true
+    },
+    "41": {
+      "bracket_name": "UConn",
+      "region": "East",
+      "seed": 3,
+      "adj_em_penalty": 0,
+      "players": [],
+      "notes": "",
+      "override_date": "",
+      "news_flags": [
+        {
+          "headline": "Hines, Mullins star as No. 21 UConn overcomes absence of Demary to top Georgetown in Big East opener",
+          "description": "\u2014 Na'jai Hines had 23 points and seven rebounds and Braylon Mullins added 19 points as No. 21 UConn rolled to an 87-63 win over Georgetown in its Big East opener, despite playing without injured point",
+          "published": "2026-12-23",
+          "url": "http://www.espn.com/ncb/recap?gameId=401920578"
         },
         {
-          "headline": "Marquette's Nigel James out with right hand injury",
-          "description": "Marquette apparently will have to make it through the holidays without point guard Nigel James Jr.",
-          "published": "2026-12-27",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50868721/marquette-nigel-james-right-hand-injury"
+          "headline": "UConn's Silas Demary Jr. set for hand surgery, out at least 4-6 weeks",
+          "description": "UConn guard Silas Demary Jr. will be reevaluated in four to six weeks after he suffered a left hand injury in practice that will require surgery.",
+          "published": "2026-12-23",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50866480/uconn-silas-demary-jr-suffers-hand-injury-practice"
         },
         {
-          "headline": "Marquette's Nigel James out with right hand injury",
-          "description": "Marquette apparently will have to make it through the holidays without point guard Nigel James Jr.",
-          "published": "2026-12-27",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50868721/marquette-nigel-james-right-hand-injury"
+          "headline": "Starting center Na'jai Hines hurts ankle in latest injury concern for UConn",
+          "description": "UConn starting center Na'jai Hines sustained an ankle injury with 3:49 left in the first half Tuesday night and did not return during a 97-54 victory over Delaware State.",
+          "published": "2026-12-16",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50795524/uconn-starting-center-najai-hines-injures-ankle-win-vs-delaware-state"
         }
       ],
       "has_override": false,
@@ -139,32 +95,64 @@
       "has_override": false,
       "has_news_flag": true
     },
-    "41": {
-      "bracket_name": "UConn",
-      "region": "East",
-      "seed": 3,
+    "150": {
+      "bracket_name": "Duke",
+      "region": "South",
+      "seed": 1,
       "adj_em_penalty": 0,
       "players": [],
       "notes": "",
       "override_date": "",
       "news_flags": [
         {
-          "headline": "Hines, Mullins star as No. 21 UConn overcomes absence of Demary to top Georgetown in Big East opener",
-          "description": "\u2014 Na'jai Hines had 23 points and seven rebounds and Braylon Mullins added 19 points as No. 21 UConn rolled to an 87-63 win over Georgetown in its Big East opener, despite playing without injured point",
-          "published": "2026-12-23",
-          "url": "http://www.espn.com/ncb/recap?gameId=401920578"
+          "headline": "Texas Tech star JT Toppin's return from torn ACL pushed back",
+          "description": "Texas Tech head coach Grant McCasland said star forward JT Toppin's timeline to return has been pushed back.",
+          "published": "2026-12-22",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50854543/texas-tech-star-toppin-return-torn-acl-pushed-back"
         },
         {
-          "headline": "UConn's Silas Demary Jr. set for hand surgery, out at least 4-6 weeks",
-          "description": "UConn guard Silas Demary Jr. will be reevaluated in four to six weeks after he suffered a left hand injury in practice that will require surgery.",
-          "published": "2026-12-23",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50866480/uconn-silas-demary-jr-suffers-hand-injury-practice"
-        },
+          "headline": "Texas Tech star JT Toppin's return from torn ACL pushed back",
+          "description": "Texas Tech head coach Grant McCasland said star forward JT Toppin's timeline to return has been pushed back.",
+          "published": "2026-12-22",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50854543/texas-tech-star-toppin-return-torn-acl-pushed-back"
+        }
+      ],
+      "has_override": false,
+      "has_news_flag": true
+    },
+    "252": {
+      "bracket_name": "BYU",
+      "region": "Midwest",
+      "seed": 6,
+      "adj_em_penalty": 0,
+      "players": [],
+      "notes": "",
+      "override_date": "",
+      "news_flags": [
         {
-          "headline": "Hines, Mullins star as No. 21 UConn overcomes absence of Demary to top Georgetown in Big East opener",
-          "description": "\u2014 Na'jai Hines had 23 points and seven rebounds and Braylon Mullins added 19 points as No. 21 UConn rolled to an 87-63 win over Georgetown in its Big East opener, despite playing without injured point",
-          "published": "2026-12-23",
-          "url": "http://www.espn.com/ncb/recap?gameId=401920578"
+          "headline": "BYU's Collin Chandler expected out 4-6 weeks after wrist surgery",
+          "description": "BYU guard Collin Chandler is expected to miss four to six weeks after undergoing wrist surgery.",
+          "published": "2026-12-10",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50737981/byu-collin-chandler-4-6-weeks-wrist-surgery"
+        }
+      ],
+      "has_override": false,
+      "has_news_flag": true
+    },
+    "130": {
+      "bracket_name": "Michigan",
+      "region": "East",
+      "seed": 9,
+      "adj_em_penalty": 0,
+      "players": [],
+      "notes": "",
+      "override_date": "",
+      "news_flags": [
+        {
+          "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
+          "description": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
+          "published": "2026-12-05",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
         }
       ],
       "has_override": false,
