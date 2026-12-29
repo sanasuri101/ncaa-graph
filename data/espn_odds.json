@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:59:24.025372+00:00",
+  "generated_at": "2026-12-29T01:24:20.695093+00:00",
   "games": {},
   "futures": {
     "grand canyon": {
@@ -147,6 +147,23 @@
         }
       }
     },
+    "florida": {
+      "espn_id": "57",
+      "markets": {
+        "ncaa(b)_-_to_make_the_final_4": {
+          "moneyline": "+500",
+          "implied_pct": 16.7
+        },
+        "southeastern_conference_winner": {
+          "moneyline": "+425",
+          "implied_pct": 19.0
+        },
+        "championship": {
+          "moneyline": "+2200",
+          "implied_pct": 4.3
+        }
+      }
+    },
     "uconn": {
       "espn_id": "41",
       "markets": {
@@ -195,23 +212,6 @@
         "championship": {
           "moneyline": "+2400",
           "implied_pct": 4.0
-        }
-      }
-    },
-    "florida": {
-      "espn_id": "57",
-      "markets": {
-        "ncaa(b)_-_to_make_the_final_4": {
-          "moneyline": "+550",
-          "implied_pct": 15.4
-        },
-        "southeastern_conference_winner": {
-          "moneyline": "+425",
-          "implied_pct": 19.0
-        },
-        "championship": {
-          "moneyline": "+2200",
-          "implied_pct": 4.3
         }
       }
     },

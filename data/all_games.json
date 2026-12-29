@@ -8820,6 +8820,21 @@
     "venue": "Trask Coliseum"
   },
   {
+    "id": "401926866",
+    "date": "2026-12-28",
+    "name": "Columbia (SC) Fighting Koalas at UNC Wilmington Seahawks",
+    "team1_id": "350",
+    "team1_name": "UNC Wilmington Seahawks",
+    "team1_score": "101",
+    "team1_winner": true,
+    "team2_id": "130401",
+    "team2_name": "Columbia (SC) Fighting Koalas",
+    "team2_score": "54",
+    "team2_winner": false,
+    "neutral": false,
+    "venue": "Trask Coliseum"
+  },
+  {
     "id": "401906791",
     "date": "2026-11-03",
     "name": "Tennessee Tech Golden Eagles at Mississippi State Bulldogs",
