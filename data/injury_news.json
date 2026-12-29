@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T01:24:45.856560+00:00",
+  "generated_at": "2026-12-29T14:08:34.165097+00:00",
   "flagged_teams": 7,
   "teams": {
     "130": {
@@ -31,7 +31,7 @@
     "2641": {
       "bracket_name": "Texas Tech",
       "region": "West",
-      "seed": 4,
+      "seed": 5,
       "articles": [
         {
           "headline": "Texas Tech star JT Toppin's return from torn ACL pushed back",
@@ -81,7 +81,7 @@
     },
     "269": {
       "bracket_name": "Marquette",
-      "region": "East",
+      "region": "West",
       "seed": 7,
       "articles": [
         {
