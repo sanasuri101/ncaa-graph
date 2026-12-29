@@ -198,18 +198,18 @@
       "seed": 6
     },
     {
-      "bracket_name": "USC",
-      "espn_id": "30",
-      "displayName": "USC Trojans",
-      "location": "USC",
-      "region": "East",
-      "seed": 7
-    },
-    {
       "bracket_name": "Marquette",
       "espn_id": "269",
       "displayName": "Marquette Golden Eagles",
       "location": "Marquette",
+      "region": "East",
+      "seed": 7
+    },
+    {
+      "bracket_name": "USC",
+      "espn_id": "30",
+      "displayName": "USC Trojans",
+      "location": "USC",
       "region": "West",
       "seed": 7
     },
@@ -246,18 +246,18 @@
       "seed": 8
     },
     {
-      "bracket_name": "Cincinnati",
-      "espn_id": "2132",
-      "displayName": "Cincinnati Bearcats",
-      "location": "Cincinnati",
-      "region": "West",
-      "seed": 8
-    },
-    {
       "bracket_name": "Oklahoma St",
       "espn_id": "197",
       "displayName": "Oklahoma State Cowboys",
       "location": "Oklahoma State",
+      "region": "West",
+      "seed": 8
+    },
+    {
+      "bracket_name": "Cincinnati",
+      "espn_id": "2132",
+      "displayName": "Cincinnati Bearcats",
+      "location": "Cincinnati",
       "region": "East",
       "seed": 8
     },
