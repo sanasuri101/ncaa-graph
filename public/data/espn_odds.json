@@ -1,7 +1,20 @@
 {
-  "generated_at": "2026-12-29T22:58:18.775873+00:00",
+  "generated_at": "2026-12-30T13:18:50.449043+00:00",
   "games": {},
   "futures": {
+    "grand canyon": {
+      "espn_id": "2253",
+      "markets": {
+        "mountain_west_conference_winner": {
+          "moneyline": "+108",
+          "implied_pct": 48.1
+        },
+        "championship": {
+          "moneyline": "+30000",
+          "implied_pct": 0.3
+        }
+      }
+    },
     "western ky": {
       "espn_id": "98",
       "markets": {
@@ -134,19 +147,6 @@
         "big_12_conference_winner": {
           "moneyline": "+4000",
           "implied_pct": 2.4
-        },
-        "championship": {
-          "moneyline": "+30000",
-          "implied_pct": 0.3
-        }
-      }
-    },
-    "tcu": {
-      "espn_id": "2628",
-      "markets": {
-        "big_12_conference_winner": {
-          "moneyline": "+4300",
-          "implied_pct": 2.3
         },
         "championship": {
           "moneyline": "+30000",
@@ -440,6 +440,19 @@
         }
       }
     },
+    "xavier": {
+      "espn_id": "2752",
+      "markets": {
+        "big_east_conference_winner": {
+          "moneyline": "+4800",
+          "implied_pct": 2.0
+        },
+        "championship": {
+          "moneyline": "+50000",
+          "implied_pct": 0.2
+        }
+      }
+    },
     "duke": {
       "espn_id": "150",
       "markets": {
@@ -494,15 +507,6 @@
         }
       }
     },
-    "grand canyon": {
-      "espn_id": "2253",
-      "markets": {
-        "championship": {
-          "moneyline": "+30000",
-          "implied_pct": 0.3
-        }
-      }
-    },
     "vcu": {
       "espn_id": "2670",
       "markets": {
@@ -527,10 +531,6 @@
         "championship": {
           "moneyline": "+50000",
           "implied_pct": 0.2
-        },
-        "missouri_valley_conference_winner": {
-          "moneyline": "-1000",
-          "implied_pct": 90.9
         }
       }
     },

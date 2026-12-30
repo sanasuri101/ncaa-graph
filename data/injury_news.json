@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:58:49.948194+00:00",
+  "generated_at": "2026-12-30T13:19:18.510357+00:00",
   "flagged_teams": 7,
   "teams": {
     "97": {
@@ -28,10 +28,10 @@
         }
       ]
     },
-    "2641": {
-      "bracket_name": "Texas Tech",
-      "region": "West",
-      "seed": 5,
+    "150": {
+      "bracket_name": "Duke",
+      "region": "South",
+      "seed": 1,
       "articles": [
         {
           "headline": "Texas Tech star JT Toppin's return from torn ACL pushed back",
@@ -47,10 +47,10 @@
         }
       ]
     },
-    "150": {
-      "bracket_name": "Duke",
-      "region": "South",
-      "seed": 1,
+    "2641": {
+      "bracket_name": "Texas Tech",
+      "region": "East",
+      "seed": 4,
       "articles": [
         {
           "headline": "Texas Tech star JT Toppin's return from torn ACL pushed back",
@@ -81,7 +81,7 @@
     },
     "269": {
       "bracket_name": "Marquette",
-      "region": "East",
+      "region": "West",
       "seed": 7,
       "articles": [
         {
@@ -114,12 +114,6 @@
           "description": "UConn starting center Na'jai Hines sustained an ankle injury with 3:49 left in the first half Tuesday night and did not return during a 97-54 victory over Delaware State.",
           "published": "2026-12-16",
           "url": "https://www.espn.com/mens-college-basketball/story/_/id/50795524/uconn-starting-center-najai-hines-injures-ankle-win-vs-delaware-state"
-        },
-        {
-          "headline": "Mullins, Giltay lead No. 16 UConn past Delaware State 97-54 despite injury to center Na'jai Hines",
-          "description": "\u2014 Braylon Mullins scored 19 of his 23 points in the first half and Oskar Giltay finished with a career-high 21 points to go with 13 rebounds as No. 16 UConn rolled to a 97-54 win over Delaware State o",
-          "published": "2026-12-16",
-          "url": "http://www.espn.com/ncb/recap?gameId=401920689"
         }
       ]
     }
