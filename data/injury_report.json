@@ -1,10 +1,73 @@
 {
-  "generated_at": "2026-12-30T13:19:18.511402+00:00",
+  "generated_at": "2026-12-30T23:09:39.410786+00:00",
   "teams": {
+    "130": {
+      "bracket_name": "Michigan",
+      "region": "East",
+      "seed": 8,
+      "adj_em_penalty": 0,
+      "players": [],
+      "notes": "",
+      "override_date": "",
+      "news_flags": [
+        {
+          "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
+          "description": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
+          "published": "2026-12-05",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
+        }
+      ],
+      "has_override": false,
+      "has_news_flag": true
+    },
+    "269": {
+      "bracket_name": "Marquette",
+      "region": "East",
+      "seed": 7,
+      "adj_em_penalty": 0,
+      "players": [],
+      "notes": "",
+      "override_date": "",
+      "news_flags": [
+        {
+          "headline": "Marquette's Nigel James out with right hand injury",
+          "description": "Marquette apparently will have to make it through the holidays without point guard Nigel James Jr.",
+          "published": "2026-12-27",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50868721/marquette-nigel-james-right-hand-injury"
+        }
+      ],
+      "has_override": false,
+      "has_news_flag": true
+    },
     "150": {
       "bracket_name": "Duke",
       "region": "South",
       "seed": 1,
+      "adj_em_penalty": 0,
+      "players": [],
+      "notes": "",
+      "override_date": "",
+      "news_flags": [
+        {
+          "headline": "Texas Tech star JT Toppin's return from torn ACL pushed back",
+          "description": "Texas Tech head coach Grant McCasland said star forward JT Toppin's timeline to return has been pushed back.",
+          "published": "2026-12-22",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50854543/texas-tech-star-toppin-return-torn-acl-pushed-back"
+        },
+        {
+          "headline": "Texas Tech star JT Toppin's return from torn ACL pushed back",
+          "description": "Texas Tech head coach Grant McCasland said star forward JT Toppin's timeline to return has been pushed back.",
+          "published": "2026-12-22",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50854543/texas-tech-star-toppin-return-torn-acl-pushed-back"
+        }
+      ],
+      "has_override": false,
+      "has_news_flag": true
+    },
+    "2641": {
+      "bracket_name": "Texas Tech",
+      "region": "East",
+      "seed": 4,
       "adj_em_penalty": 0,
       "players": [],
       "notes": "",
@@ -45,45 +108,20 @@
       "has_override": false,
       "has_news_flag": true
     },
-    "2641": {
-      "bracket_name": "Texas Tech",
-      "region": "East",
-      "seed": 4,
+    "252": {
+      "bracket_name": "BYU",
+      "region": "Midwest",
+      "seed": 6,
       "adj_em_penalty": 0,
       "players": [],
       "notes": "",
       "override_date": "",
       "news_flags": [
         {
-          "headline": "Texas Tech star JT Toppin's return from torn ACL pushed back",
-          "description": "Texas Tech head coach Grant McCasland said star forward JT Toppin's timeline to return has been pushed back.",
-          "published": "2026-12-22",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50854543/texas-tech-star-toppin-return-torn-acl-pushed-back"
-        },
-        {
-          "headline": "Texas Tech star JT Toppin's return from torn ACL pushed back",
-          "description": "Texas Tech head coach Grant McCasland said star forward JT Toppin's timeline to return has been pushed back.",
-          "published": "2026-12-22",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50854543/texas-tech-star-toppin-return-torn-acl-pushed-back"
-        }
-      ],
-      "has_override": false,
-      "has_news_flag": true
-    },
-    "130": {
-      "bracket_name": "Michigan",
-      "region": "East",
-      "seed": 9,
-      "adj_em_penalty": 0,
-      "players": [],
-      "notes": "",
-      "override_date": "",
-      "news_flags": [
-        {
-          "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
-          "description": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
-          "published": "2026-12-05",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
+          "headline": "BYU's Collin Chandler expected out 4-6 weeks after wrist surgery",
+          "description": "BYU guard Collin Chandler is expected to miss four to six weeks after undergoing wrist surgery.",
+          "published": "2026-12-10",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50737981/byu-collin-chandler-4-6-weeks-wrist-surgery"
         }
       ],
       "has_override": false,
@@ -115,44 +153,6 @@
           "description": "UConn starting center Na'jai Hines sustained an ankle injury with 3:49 left in the first half Tuesday night and did not return during a 97-54 victory over Delaware State.",
           "published": "2026-12-16",
           "url": "https://www.espn.com/mens-college-basketball/story/_/id/50795524/uconn-starting-center-najai-hines-injures-ankle-win-vs-delaware-state"
-        }
-      ],
-      "has_override": false,
-      "has_news_flag": true
-    },
-    "269": {
-      "bracket_name": "Marquette",
-      "region": "West",
-      "seed": 7,
-      "adj_em_penalty": 0,
-      "players": [],
-      "notes": "",
-      "override_date": "",
-      "news_flags": [
-        {
-          "headline": "Marquette's Nigel James out with right hand injury",
-          "description": "Marquette apparently will have to make it through the holidays without point guard Nigel James Jr.",
-          "published": "2026-12-27",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50868721/marquette-nigel-james-right-hand-injury"
-        }
-      ],
-      "has_override": false,
-      "has_news_flag": true
-    },
-    "252": {
-      "bracket_name": "BYU",
-      "region": "Midwest",
-      "seed": 6,
-      "adj_em_penalty": 0,
-      "players": [],
-      "notes": "",
-      "override_date": "",
-      "news_flags": [
-        {
-          "headline": "BYU's Collin Chandler expected out 4-6 weeks after wrist surgery",
-          "description": "BYU guard Collin Chandler is expected to miss four to six weeks after undergoing wrist surgery.",
-          "published": "2026-12-10",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50737981/byu-collin-chandler-4-6-weeks-wrist-surgery"
         }
       ],
       "has_override": false,
