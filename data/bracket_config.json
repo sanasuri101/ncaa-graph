@@ -230,18 +230,18 @@
       "seed": 7
     },
     {
-      "bracket_name": "Auburn",
-      "espn_id": "2",
-      "displayName": "Auburn Tigers",
-      "location": "Auburn",
-      "region": "Midwest",
-      "seed": 8
-    },
-    {
       "bracket_name": "West Virginia",
       "espn_id": "277",
       "displayName": "West Virginia Mountaineers",
       "location": "West Virginia",
+      "region": "Midwest",
+      "seed": 8
+    },
+    {
+      "bracket_name": "Auburn",
+      "espn_id": "2",
+      "displayName": "Auburn Tigers",
+      "location": "Auburn",
       "region": "South",
       "seed": 8
     },
@@ -398,18 +398,18 @@
       "seed": 13
     },
     {
-      "bracket_name": "UNC Wilmington",
-      "espn_id": "350",
-      "displayName": "UNC Wilmington Seahawks",
-      "location": "UNC Wilmington",
-      "region": "West",
-      "seed": 13
-    },
-    {
       "bracket_name": "Tennessee Tech",
       "espn_id": "2635",
       "displayName": "Tennessee Tech Golden Eagles",
       "location": "Tennessee Tech",
+      "region": "West",
+      "seed": 13
+    },
+    {
+      "bracket_name": "UNC Wilmington",
+      "espn_id": "350",
+      "displayName": "UNC Wilmington Seahawks",
+      "location": "UNC Wilmington",
       "region": "South",
       "seed": 13
     },

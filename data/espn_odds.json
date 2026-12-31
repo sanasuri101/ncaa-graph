@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:37:19.891049+00:00",
+  "generated_at": "2026-12-31T22:59:54.653218+00:00",
   "games": {},
   "futures": {
     "grand canyon": {
@@ -16,15 +16,6 @@
         "championship": {
           "moneyline": "+30000",
           "implied_pct": 0.3
-        }
-      }
-    },
-    "western ky": {
-      "espn_id": "98",
-      "markets": {
-        "conference_usa_winner": {
-          "moneyline": "+122",
-          "implied_pct": 45.0
         }
       }
     },
@@ -697,6 +688,10 @@
         "championship": {
           "moneyline": "+70000",
           "implied_pct": 0.1
+        },
+        "mid-american_conference_winner": {
+          "moneyline": "+105",
+          "implied_pct": 48.8
         }
       }
     },
@@ -710,10 +705,6 @@
         "championship": {
           "moneyline": "+100000",
           "implied_pct": 0.1
-        },
-        "big_west_conference_winner": {
-          "moneyline": "-136",
-          "implied_pct": 57.6
         }
       }
     }
