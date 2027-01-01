@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:59:54.653218+00:00",
+  "generated_at": "2027-01-01T14:04:43.644045+00:00",
   "games": {},
   "futures": {
     "grand canyon": {
@@ -519,19 +519,6 @@
         }
       }
     },
-    "iowa": {
-      "espn_id": "2294",
-      "markets": {
-        "ncaa(b)_-_to_make_the_final_4": {
-          "moneyline": "+6000",
-          "implied_pct": 1.6
-        },
-        "championship": {
-          "moneyline": "+25000",
-          "implied_pct": 0.4
-        }
-      }
-    },
     "oklahoma st": {
       "espn_id": "197",
       "markets": {
@@ -542,6 +529,19 @@
         "big_12_conference_winner": {
           "moneyline": "+3500",
           "implied_pct": 2.8
+        },
+        "championship": {
+          "moneyline": "+25000",
+          "implied_pct": 0.4
+        }
+      }
+    },
+    "creighton": {
+      "espn_id": "156",
+      "markets": {
+        "ncaa(b)_-_to_make_the_final_4": {
+          "moneyline": "+6000",
+          "implied_pct": 1.6
         },
         "championship": {
           "moneyline": "+25000",
@@ -654,10 +654,6 @@
         "ncaa(b)_-_to_make_the_final_4": {
           "moneyline": "+12500",
           "implied_pct": 0.8
-        },
-        "american_athletic_conference_winner": {
-          "moneyline": "+168",
-          "implied_pct": 37.3
         },
         "championship": {
           "moneyline": "+60000",
