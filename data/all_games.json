@@ -5370,6 +5370,21 @@
     "venue": "Dee Glen Smith Spectrum"
   },
   {
+    "id": "401929294",
+    "date": "2027-01-01",
+    "name": "Westminster (UT) Griffins at Utah State Aggies",
+    "team1_id": "328",
+    "team1_name": "Utah State Aggies",
+    "team1_score": "87",
+    "team1_winner": true,
+    "team2_id": "224",
+    "team2_name": "Westminster (UT) Griffins",
+    "team2_score": "57",
+    "team2_winner": false,
+    "neutral": false,
+    "venue": "Dee Glen Smith Spectrum"
+  },
+  {
     "id": "401921766",
     "date": "2026-11-03",
     "name": "Niagara Purple Eagles at West Virginia Mountaineers",
@@ -7435,6 +7450,21 @@
     "team2_id": "82",
     "team2_name": "UIC Flames",
     "team2_score": "64",
+    "team2_winner": false,
+    "neutral": false,
+    "venue": "CFSB Center"
+  },
+  {
+    "id": "401922526",
+    "date": "2027-01-01",
+    "name": "Drake Bulldogs at Murray State Racers",
+    "team1_id": "93",
+    "team1_name": "Murray State Racers",
+    "team1_score": "88",
+    "team1_winner": true,
+    "team2_id": "2181",
+    "team2_name": "Drake Bulldogs",
+    "team2_score": "67",
     "team2_winner": false,
     "neutral": false,
     "venue": "CFSB Center"
@@ -10933,6 +10963,21 @@
     "team2_winner": true,
     "neutral": false,
     "venue": "Leo D. Mahoney Arena"
+  },
+  {
+    "id": "401921197",
+    "date": "2027-01-01",
+    "name": "Iona Gaels at Siena Saints",
+    "team1_id": "2561",
+    "team1_name": "Siena Saints",
+    "team1_score": "84",
+    "team1_winner": true,
+    "team2_id": "314",
+    "team2_name": "Iona Gaels",
+    "team2_score": "71",
+    "team2_winner": false,
+    "neutral": false,
+    "venue": "MVP Arena"
   },
   {
     "id": "401920765",

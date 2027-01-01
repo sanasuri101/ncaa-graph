@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:04:43.644045+00:00",
+  "generated_at": "2027-01-01T23:03:57.839797+00:00",
   "games": {},
   "futures": {
     "grand canyon": {
@@ -70,16 +70,16 @@
       "espn_id": "2305",
       "markets": {
         "ncaa(b)_-_to_make_the_final_4": {
-          "moneyline": "+250",
-          "implied_pct": 28.6
+          "moneyline": "+270",
+          "implied_pct": 27.0
         },
         "big_12_conference_winner": {
           "moneyline": "+265",
           "implied_pct": 27.4
         },
         "championship": {
-          "moneyline": "+1150",
-          "implied_pct": 8.0
+          "moneyline": "+1200",
+          "implied_pct": 7.7
         }
       }
     },
@@ -117,6 +117,23 @@
         }
       }
     },
+    "florida": {
+      "espn_id": "57",
+      "markets": {
+        "ncaa(b)_-_to_make_the_final_4": {
+          "moneyline": "+460",
+          "implied_pct": 17.9
+        },
+        "southeastern_conference_winner": {
+          "moneyline": "+425",
+          "implied_pct": 19.0
+        },
+        "championship": {
+          "moneyline": "+1800",
+          "implied_pct": 5.3
+        }
+      }
+    },
     "lsu": {
       "espn_id": "99",
       "markets": {
@@ -131,23 +148,6 @@
         "championship": {
           "moneyline": "+2000",
           "implied_pct": 4.8
-        }
-      }
-    },
-    "florida": {
-      "espn_id": "57",
-      "markets": {
-        "ncaa(b)_-_to_make_the_final_4": {
-          "moneyline": "+500",
-          "implied_pct": 16.7
-        },
-        "southeastern_conference_winner": {
-          "moneyline": "+425",
-          "implied_pct": 19.0
-        },
-        "championship": {
-          "moneyline": "+2200",
-          "implied_pct": 4.3
         }
       }
     },
