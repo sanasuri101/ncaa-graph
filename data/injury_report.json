@@ -1,26 +1,20 @@
 {
-  "generated_at": "2027-01-01T23:04:27.842868+00:00",
+  "generated_at": "2027-01-02T12:45:17.144809+00:00",
   "teams": {
-    "2641": {
-      "bracket_name": "Texas Tech",
+    "97": {
+      "bracket_name": "Louisville",
       "region": "East",
-      "seed": 4,
+      "seed": 7,
       "adj_em_penalty": 0,
       "players": [],
       "notes": "",
       "override_date": "",
       "news_flags": [
         {
-          "headline": "Texas Tech star JT Toppin's return from torn ACL pushed back",
-          "description": "Texas Tech head coach Grant McCasland said star forward JT Toppin's timeline to return has been pushed back.",
-          "published": "2026-12-22",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50854543/texas-tech-star-toppin-return-torn-acl-pushed-back"
-        },
-        {
-          "headline": "Texas Tech star JT Toppin's return from torn ACL pushed back",
-          "description": "Texas Tech head coach Grant McCasland said star forward JT Toppin's timeline to return has been pushed back.",
-          "published": "2026-12-22",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50854543/texas-tech-star-toppin-return-torn-acl-pushed-back"
+          "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
+          "description": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
+          "published": "2026-12-05",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
         }
       ],
       "has_override": false,
@@ -57,25 +51,6 @@
       "has_override": false,
       "has_news_flag": true
     },
-    "269": {
-      "bracket_name": "Marquette",
-      "region": "South",
-      "seed": 7,
-      "adj_em_penalty": 0,
-      "players": [],
-      "notes": "",
-      "override_date": "",
-      "news_flags": [
-        {
-          "headline": "Marquette's Nigel James out with right hand injury",
-          "description": "Marquette apparently will have to make it through the holidays without point guard Nigel James Jr.",
-          "published": "2026-12-27",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50868721/marquette-nigel-james-right-hand-injury"
-        }
-      ],
-      "has_override": false,
-      "has_news_flag": true
-    },
     "130": {
       "bracket_name": "Michigan",
       "region": "East",
@@ -95,20 +70,26 @@
       "has_override": false,
       "has_news_flag": true
     },
-    "97": {
-      "bracket_name": "Louisville",
+    "2641": {
+      "bracket_name": "Texas Tech",
       "region": "East",
-      "seed": 7,
+      "seed": 4,
       "adj_em_penalty": 0,
       "players": [],
       "notes": "",
       "override_date": "",
       "news_flags": [
         {
-          "headline": "No. 7 Louisville loses again, awaits injury update on Seth Trimble",
-          "description": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
-          "published": "2026-12-05",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
+          "headline": "Texas Tech star JT Toppin's return from torn ACL pushed back",
+          "description": "Texas Tech head coach Grant McCasland said star forward JT Toppin's timeline to return has been pushed back.",
+          "published": "2026-12-22",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50854543/texas-tech-star-toppin-return-torn-acl-pushed-back"
+        },
+        {
+          "headline": "Texas Tech star JT Toppin's return from torn ACL pushed back",
+          "description": "Texas Tech head coach Grant McCasland said star forward JT Toppin's timeline to return has been pushed back.",
+          "published": "2026-12-22",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50854543/texas-tech-star-toppin-return-torn-acl-pushed-back"
         }
       ],
       "has_override": false,
@@ -134,6 +115,25 @@
           "description": "Texas Tech head coach Grant McCasland said star forward JT Toppin's timeline to return has been pushed back.",
           "published": "2026-12-22",
           "url": "https://www.espn.com/mens-college-basketball/story/_/id/50854543/texas-tech-star-toppin-return-torn-acl-pushed-back"
+        }
+      ],
+      "has_override": false,
+      "has_news_flag": true
+    },
+    "269": {
+      "bracket_name": "Marquette",
+      "region": "South",
+      "seed": 7,
+      "adj_em_penalty": 0,
+      "players": [],
+      "notes": "",
+      "override_date": "",
+      "news_flags": [
+        {
+          "headline": "Marquette's Nigel James out with right hand injury",
+          "description": "Marquette apparently will have to make it through the holidays without point guard Nigel James Jr.",
+          "published": "2026-12-27",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50868721/marquette-nigel-james-right-hand-injury"
         }
       ],
       "has_override": false,

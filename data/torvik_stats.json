@@ -1,7 +1,7 @@
 {
   "season": 2027,
   "source": "ESPN box scores, computed by scripts/team_stats.py",
-  "generated_at": "2027-01-01T23:03:02.032221+00:00",
+  "generated_at": "2027-01-02T12:44:26.170318+00:00",
   "teams": {
     "356": {
       "espn_id": "356",
@@ -14,7 +14,7 @@
         "adj_oe": 136.0,
         "adj_de": 98.4,
         "adj_em": 37.58,
-        "barthag": 0.9764,
+        "barthag": 0.9763,
         "adj_tempo": 77.07,
         "luck": -0.063,
         "two_p": 67.9,
@@ -33,7 +33,7 @@
         "record": "12-1",
         "conf": "Big Ten",
         "wab": 3.1,
-        "sos_rank": 5.71,
+        "sos_rank": 5.7,
         "proj_barthag": null
       }
     },
@@ -79,9 +79,9 @@
       "seed": 1,
       "torvik": {
         "rank": 3,
-        "adj_oe": 121.9,
+        "adj_oe": 121.8,
         "adj_de": 89.1,
-        "adj_em": 32.74,
+        "adj_em": 32.72,
         "barthag": 0.9733,
         "adj_tempo": 69.32,
         "luck": -0.099,
@@ -101,7 +101,7 @@
         "record": "12-2",
         "conf": "Atlantic Coast",
         "wab": 2.8,
-        "sos_rank": 6.02,
+        "sos_rank": 6.01,
         "proj_barthag": null
       }
     },
@@ -115,8 +115,8 @@
         "rank": 4,
         "adj_oe": 128.2,
         "adj_de": 96.7,
-        "adj_em": 31.45,
-        "barthag": 0.9622,
+        "adj_em": 31.46,
+        "barthag": 0.9623,
         "adj_tempo": 66.67,
         "luck": -0.074,
         "two_p": 57.7,
@@ -135,7 +135,7 @@
         "record": "12-2",
         "conf": "Southeastern",
         "wab": 2.6,
-        "sos_rank": 5.16,
+        "sos_rank": 5.17,
         "proj_barthag": null
       }
     },
@@ -251,8 +251,8 @@
         "rank": 8,
         "adj_oe": 123.5,
         "adj_de": 93.9,
-        "adj_em": 29.55,
-        "barthag": 0.9588,
+        "adj_em": 29.54,
+        "barthag": 0.9587,
         "adj_tempo": 68.78,
         "luck": -0.027,
         "two_p": 57.3,
@@ -283,10 +283,10 @@
       "seed": 3,
       "torvik": {
         "rank": 9,
-        "adj_oe": 121.6,
+        "adj_oe": 121.5,
         "adj_de": 92.7,
-        "adj_em": 28.9,
-        "barthag": 0.9577,
+        "adj_em": 28.83,
+        "barthag": 0.9574,
         "adj_tempo": 67.52,
         "luck": -0.216,
         "two_p": 56.7,
@@ -305,7 +305,7 @@
         "record": "10-4",
         "conf": "Big East",
         "wab": 1.7,
-        "sos_rank": 6.71,
+        "sos_rank": 6.66,
         "proj_barthag": null
       }
     },
@@ -319,7 +319,7 @@
         "rank": 10,
         "adj_oe": 121.2,
         "adj_de": 93.1,
-        "adj_em": 28.11,
+        "adj_em": 28.1,
         "barthag": 0.9541,
         "adj_tempo": 72.47,
         "luck": 0.02,
@@ -339,7 +339,7 @@
         "record": "14-0",
         "conf": "Southeastern",
         "wab": 3.1,
-        "sos_rank": -0.2,
+        "sos_rank": -0.21,
         "proj_barthag": null
       }
     },
@@ -353,8 +353,8 @@
         "rank": 11,
         "adj_oe": 120.5,
         "adj_de": 92.8,
-        "adj_em": 27.74,
-        "barthag": 0.953,
+        "adj_em": 27.69,
+        "barthag": 0.9527,
         "adj_tempo": 72.91,
         "luck": -0.178,
         "two_p": 59.7,
@@ -373,7 +373,7 @@
         "record": "12-3",
         "conf": "Atlantic Coast",
         "wab": 1.2,
-        "sos_rank": 1.94,
+        "sos_rank": 1.9,
         "proj_barthag": null
       }
     },
@@ -387,7 +387,7 @@
         "rank": 12,
         "adj_oe": 120.9,
         "adj_de": 93.9,
-        "adj_em": 26.99,
+        "adj_em": 27.0,
         "barthag": 0.9481,
         "adj_tempo": 72.81,
         "luck": -0.1,
@@ -407,7 +407,7 @@
         "record": "12-3",
         "conf": "Big East",
         "wab": 1.9,
-        "sos_rank": 6.74,
+        "sos_rank": 6.75,
         "proj_barthag": null
       }
     },
@@ -455,7 +455,7 @@
         "rank": 14,
         "adj_oe": 121.2,
         "adj_de": 94.4,
-        "adj_em": 26.85,
+        "adj_em": 26.86,
         "barthag": 0.9468,
         "adj_tempo": 69.1,
         "luck": -0.022,
@@ -488,9 +488,9 @@
       "torvik": {
         "rank": 15,
         "adj_oe": 112.1,
-        "adj_de": 85.7,
-        "adj_em": 26.36,
-        "barthag": 0.9562,
+        "adj_de": 85.8,
+        "adj_em": 26.35,
+        "barthag": 0.9561,
         "adj_tempo": 69.0,
         "luck": -0.191,
         "two_p": 52.6,
@@ -509,7 +509,7 @@
         "record": "11-3",
         "conf": "Big 12",
         "wab": 0.2,
-        "sos_rank": 0.03,
+        "sos_rank": 0.02,
         "proj_barthag": null
       }
     },
@@ -558,7 +558,7 @@
         "adj_oe": 123.4,
         "adj_de": 97.2,
         "adj_em": 26.15,
-        "barthag": 0.9393,
+        "barthag": 0.9394,
         "adj_tempo": 70.42,
         "luck": -0.046,
         "two_p": 62.5,
@@ -693,7 +693,7 @@
         "rank": 21,
         "adj_oe": 121.2,
         "adj_de": 96.0,
-        "adj_em": 25.18,
+        "adj_em": 25.19,
         "barthag": 0.9357,
         "adj_tempo": 72.31,
         "luck": -0.155,
@@ -713,7 +713,7 @@
         "record": "11-3",
         "conf": "Big 12",
         "wab": 0.4,
-        "sos_rank": 3.94,
+        "sos_rank": 3.95,
         "proj_barthag": null
       }
     },
@@ -781,7 +781,7 @@
         "record": "13-1",
         "conf": "Southeastern",
         "wab": 2.0,
-        "sos_rank": -0.76,
+        "sos_rank": -0.75,
         "proj_barthag": null
       }
     },
@@ -795,7 +795,7 @@
         "rank": 24,
         "adj_oe": 125.0,
         "adj_de": 100.3,
-        "adj_em": 24.68,
+        "adj_em": 24.67,
         "barthag": 0.9262,
         "adj_tempo": 75.44,
         "luck": -0.07,
@@ -815,7 +815,7 @@
         "record": "9-5",
         "conf": "Southeastern",
         "wab": 0.3,
-        "sos_rank": 9.09,
+        "sos_rank": 9.08,
         "proj_barthag": null
       }
     },
@@ -849,7 +849,7 @@
         "record": "10-4",
         "conf": "Atlantic Coast",
         "wab": 1.5,
-        "sos_rank": 7.47,
+        "sos_rank": 7.48,
         "proj_barthag": null
       }
     },
@@ -864,7 +864,7 @@
         "adj_oe": 116.3,
         "adj_de": 92.1,
         "adj_em": 24.25,
-        "barthag": 0.9364,
+        "barthag": 0.9363,
         "adj_tempo": 71.53,
         "luck": -0.081,
         "two_p": 52.1,
@@ -883,7 +883,7 @@
         "record": "13-2",
         "conf": "Big Ten",
         "wab": 2.2,
-        "sos_rank": 3.37,
+        "sos_rank": 3.36,
         "proj_barthag": null
       }
     },
@@ -898,7 +898,7 @@
         "adj_oe": 117.0,
         "adj_de": 92.9,
         "adj_em": 24.17,
-        "barthag": 0.9347,
+        "barthag": 0.9346,
         "adj_tempo": 67.32,
         "luck": -0.283,
         "two_p": 53.6,
@@ -931,7 +931,7 @@
         "rank": 28,
         "adj_oe": 122.7,
         "adj_de": 98.6,
-        "adj_em": 24.1,
+        "adj_em": 24.11,
         "barthag": 0.9252,
         "adj_tempo": 72.67,
         "luck": -0.115,
@@ -985,7 +985,7 @@
         "record": "12-2",
         "conf": "Big 12",
         "wab": 1.9,
-        "sos_rank": 2.96,
+        "sos_rank": 2.95,
         "proj_barthag": null
       }
     },
@@ -999,7 +999,7 @@
         "rank": 30,
         "adj_oe": 118.8,
         "adj_de": 95.4,
-        "adj_em": 23.34,
+        "adj_em": 23.35,
         "barthag": 0.9253,
         "adj_tempo": 68.76,
         "luck": -0.244,
@@ -1034,7 +1034,7 @@
         "adj_oe": 119.6,
         "adj_de": 96.3,
         "adj_em": 23.26,
-        "barthag": 0.9233,
+        "barthag": 0.9232,
         "adj_tempo": 72.65,
         "luck": -0.157,
         "two_p": 57.4,
@@ -1067,8 +1067,8 @@
         "rank": 32,
         "adj_oe": 120.8,
         "adj_de": 97.5,
-        "adj_em": 23.25,
-        "barthag": 0.9212,
+        "adj_em": 23.24,
+        "barthag": 0.9211,
         "adj_tempo": 75.39,
         "luck": -0.158,
         "two_p": 62.2,
@@ -1087,7 +1087,7 @@
         "record": "9-5",
         "conf": "Big Ten",
         "wab": -0.3,
-        "sos_rank": 6.09,
+        "sos_rank": 6.08,
         "proj_barthag": null
       }
     },
@@ -1134,9 +1134,9 @@
       "torvik": {
         "rank": 34,
         "adj_oe": 116.7,
-        "adj_de": 94.3,
+        "adj_de": 94.4,
         "adj_em": 22.32,
-        "barthag": 0.9199,
+        "barthag": 0.92,
         "adj_tempo": 71.56,
         "luck": -0.206,
         "two_p": 55.1,
@@ -1155,7 +1155,7 @@
         "record": "9-3",
         "conf": "Big 12",
         "wab": 0.2,
-        "sos_rank": 2.46,
+        "sos_rank": 2.47,
         "proj_barthag": null
       }
     },
@@ -1170,7 +1170,7 @@
         "adj_oe": 114.2,
         "adj_de": 92.4,
         "adj_em": 21.81,
-        "barthag": 0.9195,
+        "barthag": 0.9196,
         "adj_tempo": 66.63,
         "luck": -0.102,
         "two_p": 57.7,
@@ -1237,7 +1237,7 @@
         "rank": 37,
         "adj_oe": 118.7,
         "adj_de": 97.8,
-        "adj_em": 20.96,
+        "adj_em": 20.95,
         "barthag": 0.9032,
         "adj_tempo": 72.71,
         "luck": -0.029,
@@ -1271,8 +1271,8 @@
         "rank": 38,
         "adj_oe": 123.0,
         "adj_de": 102.3,
-        "adj_em": 20.67,
-        "barthag": 0.8924,
+        "adj_em": 20.66,
+        "barthag": 0.8923,
         "adj_tempo": 70.02,
         "luck": -0.208,
         "two_p": 63.7,
@@ -1336,11 +1336,11 @@
       "region": "East",
       "seed": 10,
       "torvik": {
-        "rank": 54,
-        "adj_oe": 116.9,
-        "adj_de": 99.2,
-        "adj_em": 17.69,
-        "barthag": 0.8685,
+        "rank": 53,
+        "adj_oe": 116.8,
+        "adj_de": 99.1,
+        "adj_em": 17.67,
+        "barthag": 0.8684,
         "adj_tempo": 73.84,
         "luck": -0.024,
         "two_p": 58.6,
@@ -1359,7 +1359,7 @@
         "record": "15-1",
         "conf": "Missouri Valley",
         "wab": 1.0,
-        "sos_rank": -2.16,
+        "sos_rank": -2.18,
         "proj_barthag": null
       }
     },
@@ -1373,8 +1373,8 @@
         "rank": 66,
         "adj_oe": 118.0,
         "adj_de": 102.7,
-        "adj_em": 15.34,
-        "barthag": 0.8322,
+        "adj_em": 15.35,
+        "barthag": 0.8323,
         "adj_tempo": 69.17,
         "luck": -0.149,
         "two_p": 56.5,
@@ -1393,7 +1393,7 @@
         "record": "10-4",
         "conf": "Atlantic 10",
         "wab": -1.2,
-        "sos_rank": -1.11,
+        "sos_rank": -1.1,
         "proj_barthag": null
       }
     },
@@ -1405,10 +1405,10 @@
       "seed": 11,
       "torvik": {
         "rank": 69,
-        "adj_oe": 122.4,
+        "adj_oe": 122.3,
         "adj_de": 108.1,
-        "adj_em": 14.23,
-        "barthag": 0.8056,
+        "adj_em": 14.22,
+        "barthag": 0.8055,
         "adj_tempo": 71.32,
         "luck": -0.049,
         "two_p": 56.9,
@@ -1427,7 +1427,7 @@
         "record": "11-4",
         "conf": "West Coast",
         "wab": -0.2,
-        "sos_rank": 4.53,
+        "sos_rank": 4.52,
         "proj_barthag": null
       }
     },
@@ -1438,11 +1438,11 @@
       "region": "South",
       "seed": 11,
       "torvik": {
-        "rank": 75,
+        "rank": 76,
         "adj_oe": 111.0,
         "adj_de": 97.4,
-        "adj_em": 13.59,
-        "barthag": 0.8179,
+        "adj_em": 13.58,
+        "barthag": 0.8177,
         "adj_tempo": 70.6,
         "luck": 0.032,
         "two_p": 56.9,
@@ -1461,7 +1461,7 @@
         "record": "13-1",
         "conf": "Big South",
         "wab": 1.1,
-        "sos_rank": -2.29,
+        "sos_rank": -2.3,
         "proj_barthag": null
       }
     },
@@ -1475,8 +1475,8 @@
         "rank": 78,
         "adj_oe": 117.9,
         "adj_de": 104.5,
-        "adj_em": 13.35,
-        "barthag": 0.7993,
+        "adj_em": 13.36,
+        "barthag": 0.7994,
         "adj_tempo": 71.25,
         "luck": -0.056,
         "two_p": 52.1,
@@ -1495,7 +1495,7 @@
         "record": "10-3",
         "conf": "American",
         "wab": -0.4,
-        "sos_rank": 2.29,
+        "sos_rank": 2.3,
         "proj_barthag": null
       }
     },
@@ -1542,9 +1542,9 @@
       "torvik": {
         "rank": 104,
         "adj_oe": 108.5,
-        "adj_de": 101.4,
-        "adj_em": 7.14,
-        "barthag": 0.6862,
+        "adj_de": 101.3,
+        "adj_em": 7.18,
+        "barthag": 0.6871,
         "adj_tempo": 73.38,
         "luck": 0.033,
         "two_p": 49.9,
@@ -1563,7 +1563,7 @@
         "record": "8-4",
         "conf": "Conference USA",
         "wab": -1.4,
-        "sos_rank": 1.61,
+        "sos_rank": 1.64,
         "proj_barthag": null
       }
     },
@@ -1575,7 +1575,7 @@
       "seed": 12,
       "torvik": {
         "rank": 109,
-        "adj_oe": 113.1,
+        "adj_oe": 113.2,
         "adj_de": 107.2,
         "adj_em": 5.97,
         "barthag": 0.651,
@@ -1609,10 +1609,10 @@
       "seed": 12,
       "torvik": {
         "rank": 112,
-        "adj_oe": 109.4,
+        "adj_oe": 109.3,
         "adj_de": 103.9,
-        "adj_em": 5.42,
-        "barthag": 0.6421,
+        "adj_em": 5.45,
+        "barthag": 0.6429,
         "adj_tempo": 65.87,
         "luck": -0.084,
         "two_p": 55.6,
@@ -1631,7 +1631,7 @@
         "record": "7-3",
         "conf": "Mid-American",
         "wab": -2.1,
-        "sos_rank": -3.21,
+        "sos_rank": -3.19,
         "proj_barthag": null
       }
     },
@@ -1646,7 +1646,7 @@
         "adj_oe": 114.1,
         "adj_de": 109.0,
         "adj_em": 5.07,
-        "barthag": 0.6278,
+        "barthag": 0.6279,
         "adj_tempo": 65.99,
         "luck": 0.106,
         "two_p": 49.0,
@@ -1679,8 +1679,8 @@
         "rank": 115,
         "adj_oe": 116.2,
         "adj_de": 111.5,
-        "adj_em": 4.69,
-        "barthag": 0.6162,
+        "adj_em": 4.71,
+        "barthag": 0.6167,
         "adj_tempo": 78.43,
         "luck": 0.004,
         "two_p": 56.2,
@@ -1699,7 +1699,7 @@
         "record": "10-3",
         "conf": "Southern",
         "wab": -0.2,
-        "sos_rank": 0.07,
+        "sos_rank": 0.09,
         "proj_barthag": null
       }
     },
@@ -1745,10 +1745,10 @@
       "seed": 13,
       "torvik": {
         "rank": 130,
-        "adj_oe": 111.1,
-        "adj_de": 109.3,
+        "adj_oe": 111.2,
+        "adj_de": 109.4,
         "adj_em": 1.82,
-        "barthag": 0.5475,
+        "barthag": 0.5472,
         "adj_tempo": 67.58,
         "luck": -0.034,
         "two_p": 51.1,
@@ -1767,7 +1767,7 @@
         "record": "10-4",
         "conf": "Sun Belt",
         "wab": -2.5,
-        "sos_rank": -2.96,
+        "sos_rank": -2.97,
         "proj_barthag": null
       }
     },
@@ -1835,7 +1835,7 @@
         "record": "7-5",
         "conf": "United Athletic",
         "wab": -1.2,
-        "sos_rank": 3.35,
+        "sos_rank": 3.36,
         "proj_barthag": null
       }
     },
@@ -1884,7 +1884,7 @@
         "adj_oe": 109.0,
         "adj_de": 109.5,
         "adj_em": -0.49,
-        "barthag": 0.4872,
+        "barthag": 0.4871,
         "adj_tempo": 72.0,
         "luck": 0.152,
         "two_p": 45.5,
@@ -1915,10 +1915,10 @@
       "seed": 15,
       "torvik": {
         "rank": 161,
-        "adj_oe": 112.1,
+        "adj_oe": 112.2,
         "adj_de": 113.3,
-        "adj_em": -1.18,
-        "barthag": 0.4701,
+        "adj_em": -1.11,
+        "barthag": 0.4718,
         "adj_tempo": 76.58,
         "luck": 0.148,
         "two_p": 55.2,
@@ -1937,7 +1937,7 @@
         "record": "12-4",
         "conf": "Metro",
         "wab": -1.7,
-        "sos_rank": -2.7,
+        "sos_rank": -2.65,
         "proj_barthag": null
       }
     },
@@ -1952,7 +1952,7 @@
         "adj_oe": 99.9,
         "adj_de": 101.2,
         "adj_em": -1.29,
-        "barthag": 0.4631,
+        "barthag": 0.4632,
         "adj_tempo": 74.53,
         "luck": -0.005,
         "two_p": 50.1,
@@ -1985,8 +1985,8 @@
         "rank": 176,
         "adj_oe": 112.6,
         "adj_de": 115.1,
-        "adj_em": -2.5,
-        "barthag": 0.4371,
+        "adj_em": -2.49,
+        "barthag": 0.4373,
         "adj_tempo": 73.12,
         "luck": 0.175,
         "two_p": 57.4,
@@ -2005,7 +2005,7 @@
         "record": "9-8",
         "conf": "Atlantic Sun",
         "wab": -3.3,
-        "sos_rank": 0.97,
+        "sos_rank": 0.98,
         "proj_barthag": null
       }
     },
@@ -2019,8 +2019,8 @@
         "rank": 185,
         "adj_oe": 102.8,
         "adj_de": 105.8,
-        "adj_em": -3.05,
-        "barthag": 0.4167,
+        "adj_em": -3.03,
+        "barthag": 0.4173,
         "adj_tempo": 65.58,
         "luck": 0.029,
         "two_p": 49.8,
@@ -2039,7 +2039,7 @@
         "record": "6-7",
         "conf": "Patriot League",
         "wab": -4.2,
-        "sos_rank": 0.05,
+        "sos_rank": 0.07,
         "proj_barthag": null
       }
     },
@@ -2088,7 +2088,7 @@
         "adj_oe": 97.9,
         "adj_de": 104.1,
         "adj_em": -6.18,
-        "barthag": 0.3308,
+        "barthag": 0.3309,
         "adj_tempo": 70.56,
         "luck": 0.041,
         "two_p": 48.0,
@@ -2120,9 +2120,9 @@
       "torvik": {
         "rank": 229,
         "adj_oe": 111.7,
-        "adj_de": 118.5,
-        "adj_em": -6.8,
-        "barthag": 0.3363,
+        "adj_de": 118.4,
+        "adj_em": -6.72,
+        "barthag": 0.338,
         "adj_tempo": 62.24,
         "luck": -0.094,
         "two_p": 54.6,
@@ -2141,7 +2141,7 @@
         "record": "4-10",
         "conf": "America East",
         "wab": -8.2,
-        "sos_rank": -2.77,
+        "sos_rank": -2.72,
         "proj_barthag": null
       }
     },
@@ -2155,8 +2155,8 @@
         "rank": 297,
         "adj_oe": 97.3,
         "adj_de": 109.6,
-        "adj_em": -12.33,
-        "barthag": 0.2023,
+        "adj_em": -12.34,
+        "barthag": 0.2021,
         "adj_tempo": 67.74,
         "luck": 0.281,
         "two_p": 45.4,
@@ -2175,7 +2175,7 @@
         "record": "5-8",
         "conf": "Northeast",
         "wab": -4.3,
-        "sos_rank": -0.3,
+        "sos_rank": -0.31,
         "proj_barthag": null
       }
     },
@@ -2189,7 +2189,7 @@
         "rank": 39,
         "adj_oe": 121.6,
         "adj_de": 101.1,
-        "adj_em": 20.49,
+        "adj_em": 20.48,
         "barthag": 0.893,
         "adj_tempo": 62.6,
         "luck": -0.197,
@@ -2209,7 +2209,7 @@
         "record": "10-4",
         "conf": "Big Ten",
         "wab": 0.2,
-        "sos_rank": 3.14,
+        "sos_rank": 3.13,
         "proj_barthag": null
       }
     },
@@ -2223,8 +2223,8 @@
         "rank": 40,
         "adj_oe": 120.0,
         "adj_de": 99.6,
-        "adj_em": 20.36,
-        "barthag": 0.8946,
+        "adj_em": 20.35,
+        "barthag": 0.8945,
         "adj_tempo": 72.51,
         "luck": -0.067,
         "two_p": 53.6,
@@ -2243,7 +2243,7 @@
         "record": "12-2",
         "conf": "Big 12",
         "wab": 1.2,
-        "sos_rank": 1.03,
+        "sos_rank": 1.02,
         "proj_barthag": null
       }
     },
@@ -2258,7 +2258,7 @@
         "adj_oe": 113.0,
         "adj_de": 92.8,
         "adj_em": 20.27,
-        "barthag": 0.9066,
+        "barthag": 0.9065,
         "adj_tempo": 74.07,
         "luck": -0.18,
         "two_p": 54.4,
@@ -2277,7 +2277,7 @@
         "record": "10-5",
         "conf": "Big East",
         "wab": -0.3,
-        "sos_rank": 4.16,
+        "sos_rank": 4.15,
         "proj_barthag": null
       }
     },
@@ -2291,8 +2291,8 @@
         "rank": 42,
         "adj_oe": 110.2,
         "adj_de": 90.5,
-        "adj_em": 19.68,
-        "barthag": 0.9057,
+        "adj_em": 19.74,
+        "barthag": 0.9064,
         "adj_tempo": 70.76,
         "luck": -0.193,
         "two_p": 54.9,
@@ -2311,7 +2311,7 @@
         "record": "9-6",
         "conf": "Big East",
         "wab": -1.1,
-        "sos_rank": 5.39,
+        "sos_rank": 5.43,
         "proj_barthag": null
       }
     },
@@ -2325,8 +2325,8 @@
         "rank": 43,
         "adj_oe": 118.9,
         "adj_de": 99.6,
-        "adj_em": 19.32,
-        "barthag": 0.8849,
+        "adj_em": 19.33,
+        "barthag": 0.885,
         "adj_tempo": 67.65,
         "luck": -0.052,
         "two_p": 59.2,
@@ -2359,7 +2359,7 @@
         "rank": 44,
         "adj_oe": 118.6,
         "adj_de": 99.5,
-        "adj_em": 19.1,
+        "adj_em": 19.09,
         "barthag": 0.8827,
         "adj_tempo": 66.96,
         "luck": -0.201,
@@ -2393,7 +2393,7 @@
         "rank": 45,
         "adj_oe": 122.3,
         "adj_de": 103.3,
-        "adj_em": 18.98,
+        "adj_em": 18.99,
         "barthag": 0.8743,
         "adj_tempo": 64.36,
         "luck": -0.192,
@@ -2464,7 +2464,7 @@
         "adj_oe": 136.0,
         "adj_de": 98.4,
         "adj_em": 37.58,
-        "barthag": 0.9764,
+        "barthag": 0.9763,
         "adj_tempo": 77.07,
         "luck": -0.063,
         "two_p": 67.9,
@@ -2483,7 +2483,7 @@
         "record": "12-1",
         "conf": "Big Ten",
         "wab": 3.1,
-        "sos_rank": 5.71,
+        "sos_rank": 5.7,
         "proj_barthag": null
       }
     },
@@ -2529,9 +2529,9 @@
       "seed": 1,
       "torvik": {
         "rank": 3,
-        "adj_oe": 121.9,
+        "adj_oe": 121.8,
         "adj_de": 89.1,
-        "adj_em": 32.74,
+        "adj_em": 32.72,
         "barthag": 0.9733,
         "adj_tempo": 69.32,
         "luck": -0.099,
@@ -2551,7 +2551,7 @@
         "record": "12-2",
         "conf": "Atlantic Coast",
         "wab": 2.8,
-        "sos_rank": 6.02,
+        "sos_rank": 6.01,
         "proj_barthag": null
       }
     },
@@ -2565,8 +2565,8 @@
         "rank": 4,
         "adj_oe": 128.2,
         "adj_de": 96.7,
-        "adj_em": 31.45,
-        "barthag": 0.9622,
+        "adj_em": 31.46,
+        "barthag": 0.9623,
         "adj_tempo": 66.67,
         "luck": -0.074,
         "two_p": 57.7,
@@ -2585,7 +2585,7 @@
         "record": "12-2",
         "conf": "Southeastern",
         "wab": 2.6,
-        "sos_rank": 5.16,
+        "sos_rank": 5.17,
         "proj_barthag": null
       }
     },
@@ -2701,8 +2701,8 @@
         "rank": 8,
         "adj_oe": 123.5,
         "adj_de": 93.9,
-        "adj_em": 29.55,
-        "barthag": 0.9588,
+        "adj_em": 29.54,
+        "barthag": 0.9587,
         "adj_tempo": 68.78,
         "luck": -0.027,
         "two_p": 57.3,
@@ -2733,10 +2733,10 @@
       "seed": 3,
       "torvik": {
         "rank": 9,
-        "adj_oe": 121.6,
+        "adj_oe": 121.5,
         "adj_de": 92.7,
-        "adj_em": 28.9,
-        "barthag": 0.9577,
+        "adj_em": 28.83,
+        "barthag": 0.9574,
         "adj_tempo": 67.52,
         "luck": -0.216,
         "two_p": 56.7,
@@ -2755,7 +2755,7 @@
         "record": "10-4",
         "conf": "Big East",
         "wab": 1.7,
-        "sos_rank": 6.71,
+        "sos_rank": 6.66,
         "proj_barthag": null
       }
     },
@@ -2769,7 +2769,7 @@
         "rank": 10,
         "adj_oe": 121.2,
         "adj_de": 93.1,
-        "adj_em": 28.11,
+        "adj_em": 28.1,
         "barthag": 0.9541,
         "adj_tempo": 72.47,
         "luck": 0.02,
@@ -2789,7 +2789,7 @@
         "record": "14-0",
         "conf": "Southeastern",
         "wab": 3.1,
-        "sos_rank": -0.2,
+        "sos_rank": -0.21,
         "proj_barthag": null
       }
     }
